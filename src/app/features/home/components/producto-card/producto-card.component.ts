@@ -10,13 +10,13 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
   imports: [RouterLink, BadgeModalidadComponent, ArsCurrencyPipe],
   template: `
     <article class="group flex flex-col overflow-hidden rounded-2xl bg-white transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
-      <a [routerLink]="['/camiseta', producto().slug]" class="relative block aspect-[4/5] overflow-hidden bg-neutral-100">
+      <a [routerLink]="['/camiseta', producto().slug]" class="relative block aspect-square overflow-hidden bg-white p-3">
         @if (!imagenConError() && producto().imagenes.frente) {
           <img
             [src]="producto().imagenes.frente"
             [alt]="producto().nombre"
             (error)="imagenConError.set(true)"
-            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            class="h-full w-full object-contain transition duration-500 group-hover:scale-105"
           />
         } @else {
           <div class="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-brand-dark via-brand-surface to-neutral-900 p-6 text-center">

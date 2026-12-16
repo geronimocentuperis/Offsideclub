@@ -83,68 +83,65 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 
       @if (producto(); as prod) {
         <div class="mt-8 grid gap-10 lg:grid-cols-12">
-          <div class="space-y-4 lg:col-span-6">
-            <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-white">
-              @if (!imagenConError() && imagenActiva()) {
-                <img
-                  [src]="imagenActiva()"
-                  [alt]="prod.nombre"
-                  (error)="imagenConError.set(true)"
-                  class="h-full w-full object-cover"
-                />
-              } @else {
-                <div class="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-brand-dark via-brand-surface to-neutral-900 p-8 text-center">
-                  <span class="text-xs font-bold uppercase tracking-[0.22em] text-brand-mint">
-                    {{ prod.equipo }} · {{ prod.temporada }}
-                  </span>
-                  <span class="mt-2 text-2xl font-black text-white">{{ prod.nombre }}</span>
-                  <span class="mt-2 text-xs text-neutral-400">
-                    Consultá fotos reales por WhatsApp
-                  </span>
+          <div class="lg:col-span-6">
+            <div class="flex flex-col-reverse gap-3 sm:flex-row sm:items-start">
+              @if (galeria().length > 1) {
+                <div class="flex gap-2.5 sm:w-20 sm:shrink-0 sm:flex-col">
+                  @for (img of galeria(); track img.label) {
+                    <button
+                      type="button"
+                      (click)="seleccionarImagen(img.url)"
+                      [class]="
+                        imagenActiva() === img.url
+                          ? 'aspect-square w-16 overflow-hidden rounded-xl border-2 border-brand-dark bg-white p-1 sm:w-full'
+                          : 'aspect-square w-16 overflow-hidden rounded-xl border border-neutral-200 bg-white p-1 opacity-75 hover:opacity-100 sm:w-full'
+                      "
+                    >
+                      <img
+                        [src]="img.url"
+                        [alt]="img.label"
+                        class="h-full w-full object-contain"
+                      />
+                    </button>
+                  }
                 </div>
               }
-            </div>
 
-            @if (prod.variantesDorsal?.length) {
-              <div class="grid grid-cols-4 gap-2.5 sm:grid-cols-5">
-                @for (variante of prod.variantesDorsal!; track variante.dorsal) {
-                  <button
-                    type="button"
-                    (click)="seleccionarDorsal(variante)"
+              <div
+                class="relative aspect-square w-full flex-1 cursor-zoom-in overflow-hidden rounded-2xl border border-neutral-200 bg-white p-4"
+                (mouseenter)="zoomActivo.set(true)"
+                (mouseleave)="zoomActivo.set(false)"
+                (mousemove)="actualizarOrigenZoom($event)"
+                (click)="imagenActiva() && lightboxAbierto.set(true)"
+              >
+                @if (!imagenConError() && imagenActiva()) {
+                  <img
+                    [src]="imagenActiva()"
+                    [alt]="prod.nombre"
+                    (error)="imagenConError.set(true)"
+                    [style.transform-origin]="zoomOrigin()"
                     [class]="
-                      !usarDorsalCustom() && dorsalActivo()?.dorsal === variante.dorsal
-                        ? 'overflow-hidden rounded-xl border-2 border-brand-dark bg-white p-1 text-left'
-                        : 'overflow-hidden rounded-xl border border-neutral-200 bg-white p-1 text-left opacity-80 hover:opacity-100'
+                      zoomActivo()
+                        ? 'h-full w-full scale-[2] object-contain transition-transform duration-150 ease-out'
+                        : 'h-full w-full scale-100 object-contain transition-transform duration-200 ease-out'
                     "
-                  >
-                    <img
-                      [src]="variante.imagen"
-                      [alt]="variante.dorsal"
-                      class="aspect-square w-full rounded-lg object-cover"
-                    />
-                    <span class="mt-1 block truncate px-0.5 text-[10px] font-semibold text-neutral-800">
-                      {{ variante.dorsal }}
+                  />
+                  <span class="pointer-events-none absolute bottom-3 right-3 rounded-full bg-brand-dark/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
+                    Zoom · Clic para ampliar
+                  </span>
+                } @else {
+                  <div class="flex h-full w-full flex-col items-center justify-center rounded-xl bg-gradient-to-br from-brand-dark via-brand-surface to-neutral-900 p-8 text-center">
+                    <span class="text-xs font-bold uppercase tracking-[0.22em] text-brand-mint">
+                      {{ prod.equipo }} · {{ prod.temporada }}
                     </span>
-                  </button>
+                    <span class="mt-2 text-2xl font-black text-white">{{ prod.nombre }}</span>
+                    <span class="mt-2 text-xs text-neutral-400">
+                      Consultá fotos reales por WhatsApp
+                    </span>
+                  </div>
                 }
               </div>
-            } @else if (galeria().length > 1) {
-              <div class="flex gap-3">
-                @for (img of galeria(); track img.label) {
-                  <button
-                    type="button"
-                    (click)="seleccionarImagen(img.url)"
-                    [class]="
-                      imagenActiva() === img.url
-                        ? 'rounded-xl border-2 border-neutral-900 bg-white px-4 py-2 text-xs font-semibold text-neutral-900'
-                        : 'rounded-xl border border-neutral-200 bg-white px-4 py-2 text-xs font-medium text-neutral-600 hover:border-neutral-400'
-                    "
-                  >
-                    {{ img.label }}
-                  </button>
-                }
-              </div>
-            }
+            </div>
           </div>
 
           <div class="lg:col-span-6">
@@ -388,6 +385,31 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
         (cerrar)="mostrarGuiaTalles.set(false)"
       />
     }
+
+    @if (lightboxAbierto() && imagenActiva()) {
+      <div
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+        (click)="lightboxAbierto.set(false)"
+      >
+        <div
+          class="relative max-h-[90vh] max-w-3xl overflow-hidden rounded-2xl bg-white p-4 shadow-2xl"
+          (click)="$event.stopPropagation()"
+        >
+          <button
+            type="button"
+            (click)="lightboxAbierto.set(false)"
+            class="absolute right-3 top-3 z-10 rounded-full bg-brand-dark px-3 py-1 text-xs font-bold text-white hover:bg-neutral-800"
+          >
+            ✕ Cerrar
+          </button>
+          <img
+            [src]="imagenActiva()"
+            [alt]="producto()?.nombre"
+            class="max-h-[82vh] w-auto object-contain"
+          />
+        </div>
+      </div>
+    }
   `,
 })
 export class ProductoDetalleComponent {
@@ -408,6 +430,9 @@ export class ProductoDetalleComponent {
   protected readonly mostrarGuiaTalles = signal(false);
   protected readonly imagenConError = signal(false);
   protected readonly imagenPersonalizada = signal<string | null>(null);
+  protected readonly zoomActivo = signal(false);
+  protected readonly zoomOrigin = signal('50% 50%');
+  protected readonly lightboxAbierto = signal(false);
 
   protected readonly parchesDisponibles = computed(() => {
     const liga = this.producto()?.liga ?? 'OTRAS_LIGAS';
@@ -481,6 +506,15 @@ export class ProductoDetalleComponent {
 
   activarDorsalCustom(): void {
     this.usarDorsalCustom.set(true);
+  }
+
+  actualizarOrigenZoom(event: MouseEvent): void {
+    const el = event.currentTarget as HTMLElement | null;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const x = ((event.clientX - rect.left) / rect.width) * 100;
+    const y = ((event.clientY - rect.top) / rect.height) * 100;
+    this.zoomOrigin.set(`${x.toFixed(1)}% ${y.toFixed(1)}%`);
   }
 
   seleccionarImagen(url: string): void {
