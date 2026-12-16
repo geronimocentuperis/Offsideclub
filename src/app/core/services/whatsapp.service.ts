@@ -27,20 +27,27 @@ export class WhatsappService {
     const tieneEncargue = data.items.some((i) => i.modalidad === 'ENCARGUE');
     const encabezado =
       data.tipo === 'PEDIDO'
-        ? 'Hola! Quiero hacer el siguiente *PEDIDO / ENCARGUE*:'
-        : 'Hola! Quiero hacer una *CONSULTA* sobre estos productos:';
+        ? '👋 ¡Hola! Quiero hacer el siguiente *PEDIDO / ENCARGUE*:'
+        : '👋 ¡Hola! Quiero hacer una *CONSULTA* sobre estos productos:';
 
     const lineasItems = data.items.map((item, idx) => {
       const etiquetaModalidad =
         item.modalidad === 'STOCK'
-          ? 'Stock inmediato (3 a 4 días)'
-          : `Por encargue (${item.demoraEstimada ?? '10 a 15 días hábiles'})`;
+          ? 'Stock inmediato (3-4 días)'
+          : `Por encargue (${item.demoraEstimada ?? '10-15 días hábiles'})`;
+
+      const extras = [
+        item.dorsal ? `Dorsal: ${item.dorsal}` : null,
+        item.parche ? item.parche : null,
+      ]
+        .filter(Boolean)
+        .join(' | ');
 
       return [
         `${idx + 1}. *${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
-        `    - Talle: ${item.talle}${item.version ? ` | Versión: ${item.version}` : ''}${item.dorsal ? ` | Dorsal: ${item.dorsal}` : ''}${item.parche ? ` | ${item.parche}` : ''}`,
-        `    - Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
-        `    - Subtotal prenda: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
+        `• Talle: ${item.talle} | ${item.version}${extras ? ` | ${extras}` : ''}`,
+        `• Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
+        `• Subtotal: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña 70%: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
       ].join('\n');
     });
 
@@ -53,11 +60,10 @@ export class WhatsappService {
           : 'Campana';
 
     const lineaEntrega = esEncuentro
-      ? `    *Entrega:* Encuentro sin cargo | *Localidad:* ${nombreZona}`
+      ? `• Encuentro sin cargo en *${nombreZona}*`
       : [
-          `    *Entrega:* Envío a domicilio | *Destino:* ${data.entrega.localidadDestino || 'A confirmar'}${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
-          data.entrega.direccion ? `    *Dirección:* ${data.entrega.direccion}` : null,
-          `    *Costo de envío:* ${formatearPesos(data.entrega.costoEnvio)} (incluido en el pago de hoy)`,
+          `• Envío a domicilio: *${data.entrega.localidadDestino || 'A confirmar'}*${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
+          data.entrega.direccion ? `• Dirección: ${data.entrega.direccion}` : null,
         ]
           .filter((linea): linea is string => Boolean(linea))
           .join('\n');
@@ -68,31 +74,36 @@ export class WhatsappService {
         : '$0 (Encuentro)';
 
     const lineasResumen = [
-      `    *Total prendas:* ${formatearPesos(totalPrendas)} | *Seña de prendas:* ${formatearPesos(totalSenias)} | *Envío:* ${envioTexto}`,
-      `    *TOTAL A TRANSFERIR HOY:* ${formatearPesos(totalHoy)} | *Saldo restante pendiente:* ${formatearPesos(totalSaldoPendiente)}`,
+      `• Prendas: ${formatearPesos(totalPrendas)} | Envío: ${envioTexto}`,
+      `• *A transferir hoy (Seña 70%${data.entrega.costoEnvio > 0 ? ' + envío' : ''}): ${formatearPesos(totalHoy)}*`,
+      `• Saldo al recibir: ${formatearPesos(totalSaldoPendiente)}`,
     ];
 
     const bloques = [
       encabezado,
-      '*DETALLE:*',
+      '',
+      '👕 *DETALLE*',
       lineasItems.join('\n'),
-      '*ENTREGA:*',
+      '',
+      '📍 *ENTREGA*',
       lineaEntrega,
-      '*RESUMEN DE VALORES:*',
+      '',
+      '💳 *RESUMEN*',
       lineasResumen.join('\n'),
     ];
 
     if (tieneEncargue) {
       bloques.push(
-        '_Nota: Entiendo que las prendas por encargue tienen tiempo estimado de demora y que el plazo corre al acreditar la seña._'
+        '',
+        '⏳ _Entiendo que el plazo por encargue corre desde que se acredita la seña._'
       );
     }
 
     if (data.notaCliente?.trim()) {
-      bloques.push(`*Comentario / Consulta:* ${data.notaCliente.trim()}`);
+      bloques.push('', `💬 *Nota:* ${data.notaCliente.trim()}`);
     }
 
-    bloques.push('Quedo atento para coordinar el pago y el comprobante.');
+    bloques.push('', '🙏 Quedo atento para coordinar el pago y enviarte el comprobante.');
 
     return bloques.join('\n');
   }
