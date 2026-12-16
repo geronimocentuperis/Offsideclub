@@ -1,11 +1,13 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { CatalogoService } from '../../core/services/catalogo.service';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
+import { ProductoCardComponent } from '../home/components/producto-card/producto-card.component';
 
 @Component({
   selector: 'app-inicio',
   standalone: true,
-  imports: [RouterLink, ArsCurrencyPipe],
+  imports: [RouterLink, ArsCurrencyPipe, ProductoCardComponent],
   template: `
     <section class="relative overflow-hidden border-b border-white/10 bg-brand-dark text-white">
       <div
@@ -17,13 +19,13 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
 
       <div class="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
         <div class="grid items-center gap-10 lg:grid-cols-12">
-          <div class="lg:col-span-7">
+          <div class="lg:col-span-6">
             <div class="inline-flex items-center gap-2 rounded-full border border-brand-mint/30 bg-brand-mint/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-mint">
               <span class="h-2 w-2 rounded-full bg-brand-mint"></span>
               Lima · Zárate · Campana + Envíos a todo el país
             </div>
 
-            <h1 class="mt-5 text-4xl font-black leading-[1.08] tracking-tight text-white sm:text-6xl">
+            <h1 class="mt-5 text-4xl font-black leading-[1.06] tracking-tight text-white sm:text-6xl">
               Vestí la camiseta con
               <span class="bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan bg-clip-text text-transparent">
                 estilo de cancha.
@@ -31,8 +33,8 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
             </h1>
 
             <p class="mt-5 max-w-xl text-base leading-relaxed text-neutral-300">
-              Selecciones, clubes europeos y sudamericanos, ediciones retro y shorts.
-              Stock inmediato y encargues a pedido con seña del 70%.
+              Selecciones, clubes europeos y sudamericanos, ediciones retro, shorts, buzos y camperas.
+              Stock inmediato y encargues a pedido con seña transparente del 70%.
             </p>
 
             <div class="mt-8 flex flex-wrap gap-3">
@@ -43,10 +45,10 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
                 Elegir categoría ↓
               </a>
               <a
-                href="#metodologia"
+                routerLink="/catalogo"
                 class="rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-white transition hover:border-brand-mint hover:text-brand-mint"
               >
-                Cómo funciona
+                Ver todo el catálogo
               </a>
             </div>
 
@@ -66,51 +68,26 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
             </div>
           </div>
 
-          <div class="lg:col-span-5">
-            <div class="rounded-3xl bg-gradient-to-br from-brand-mint/40 via-brand-teal/20 to-brand-cyan/40 p-[1px] shadow-2xl">
-              <div class="rounded-3xl bg-brand-surface p-6 sm:p-7">
-                <div class="border-b border-white/10 pb-4">
-                  <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-brand-cyan">
-                    Valores oficiales
-                  </p>
-                  <h2 class="text-xl font-black text-white">Lista de precios</h2>
-                </div>
-
-                <dl class="mt-5 space-y-2.5 text-sm">
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Camiseta Aficionado</dt>
-                    <dd class="font-extrabold text-white">$ 55.000</dd>
+          <div class="lg:col-span-6">
+            <div class="grid grid-cols-2 gap-3.5">
+              @for (prod of destacadasHero(); track prod.id) {
+                <a
+                  [routerLink]="['/camiseta', prod.slug]"
+                  class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white p-3 transition hover:-translate-y-1 hover:border-brand-mint"
+                >
+                  <div class="aspect-square overflow-hidden">
+                    <img
+                      [src]="prod.imagenes.frente"
+                      [alt]="prod.nombre"
+                      class="h-full w-full object-contain transition duration-300 group-hover:scale-105"
+                    />
                   </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Jugador Manga Corta</dt>
-                    <dd class="font-extrabold text-white">$ 60.000</dd>
+                  <div class="mt-2 flex items-center justify-between gap-2 border-t border-neutral-100 pt-2">
+                    <span class="truncate text-xs font-bold text-neutral-900">{{ prod.equipo }}</span>
+                    <span class="shrink-0 text-xs font-black text-brand-teal">{{ prod.precio | arsCurrency }}</span>
                   </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Jugador Manga Larga</dt>
-                    <dd class="font-extrabold text-white">$ 65.000</dd>
-                  </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Camiseta Retro</dt>
-                    <dd class="font-extrabold text-white">$ 65.000</dd>
-                  </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Short Versión Jugador</dt>
-                    <dd class="font-extrabold text-white">$ 45.000</dd>
-                  </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Buzo de Entrenamiento</dt>
-                    <dd class="font-extrabold text-white">$ 75.000</dd>
-                  </div>
-                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
-                    <dt class="text-neutral-200">Camperas</dt>
-                    <dd class="font-extrabold text-white">$ 80.000</dd>
-                  </div>
-                  <div class="flex items-center justify-between rounded-xl border border-brand-mint/30 bg-brand-mint/10 px-3.5 py-2.5">
-                    <dt class="font-semibold text-brand-mint">Dorsal y/o Parche</dt>
-                    <dd class="font-black text-brand-mint">+ $ 5.000</dd>
-                  </div>
-                </dl>
-              </div>
+                </a>
+              }
             </div>
           </div>
         </div>
@@ -176,10 +153,10 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
             </a>
           </div>
 
-          <div class="mt-6 grid gap-3 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-10">
+          <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
             <a
               routerLink="/selecciones"
-              class="rounded-2xl border border-brand-mint/40 bg-brand-mint/10 px-3 py-3.5 text-center text-brand-mint transition hover:bg-brand-mint hover:text-brand-dark"
+              class="rounded-2xl border border-brand-mint/40 bg-brand-mint/10 px-4 py-3.5 text-center text-brand-mint transition hover:bg-brand-mint hover:text-brand-dark"
             >
               <span class="block text-xs font-extrabold uppercase tracking-wider">
                 Selecciones
@@ -191,7 +168,7 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
             @for (liga of ligasHome; track liga.slug) {
               <a
                 [routerLink]="['/clubes', liga.slug]"
-                class="rounded-2xl border border-white/10 bg-brand-surface px-3 py-3.5 text-center transition hover:border-brand-mint hover:bg-brand-mint hover:text-brand-dark"
+                class="rounded-2xl border border-white/10 bg-brand-surface px-4 py-3.5 text-center transition hover:border-brand-mint hover:bg-brand-mint hover:text-brand-dark"
               >
                 <span class="block text-xs font-extrabold uppercase tracking-wider">
                   {{ liga.titulo }}
@@ -206,199 +183,226 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
       </div>
     </section>
 
-    <section id="metodologia" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-      <div class="max-w-3xl">
-        <p class="text-xs font-bold uppercase tracking-[0.22em] text-brand-teal">
-          Metodología de compra y entrega
-        </p>
-        <h2 class="mt-2 text-3xl font-black tracking-tight text-neutral-900 sm:text-4xl">
-          Comprá tranquilo, sabiendo cada paso
-        </h2>
-        <p class="mt-3 text-base leading-relaxed text-neutral-600">
-          Tocá cada paso para ver el detalle o usá el simulador para calcular exactamente cuánto abonás de seña (70%) y cuánto al recibir.
-        </p>
+    <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-brand-teal">
+            Stock inmediato · 3 a 4 días
+          </p>
+          <h2 class="mt-1.5 text-2xl font-black tracking-tight text-neutral-900 sm:text-3xl">
+            Camisetas destacadas
+          </h2>
+        </div>
+        <a
+          routerLink="/camisetas"
+          class="text-xs font-bold uppercase tracking-[0.16em] text-neutral-900 underline underline-offset-4 hover:text-brand-teal"
+        >
+          Ver todas las camisetas →
+        </a>
       </div>
 
-      <div class="mt-10 grid gap-8 lg:grid-cols-12">
-        <div class="space-y-4 lg:col-span-7">
-          @for (paso of pasosMetodologia; track paso.id) {
-            <button
-              type="button"
-              (click)="pasoActivo.set(paso.id)"
-              [class]="
-                pasoActivo() === paso.id
-                  ? 'w-full rounded-3xl border-2 border-brand-dark bg-brand-dark p-6 text-left text-white shadow-xl transition'
-                  : 'w-full rounded-3xl border border-neutral-200 bg-white p-6 text-left text-neutral-900 transition hover:border-brand-teal'
-              "
-            >
-              <div class="flex items-start justify-between gap-4">
-                <div class="flex items-center gap-3.5">
-                  <span
-                    [class]="
-                      pasoActivo() === paso.id
-                        ? 'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-mint to-brand-cyan text-sm font-black text-brand-dark'
-                        : 'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-neutral-100 text-sm font-black text-neutral-700'
-                    "
-                  >
-                    {{ paso.numero }}
-                  </span>
-                  <div>
-                    <p
-                      [class]="
-                        pasoActivo() === paso.id
-                          ? 'text-[11px] font-bold uppercase tracking-[0.18em] text-brand-mint'
-                          : 'text-[11px] font-bold uppercase tracking-[0.18em] text-brand-teal'
-                      "
-                    >
-                      {{ paso.subtitulo }}
-                    </p>
-                    <h3 class="text-lg font-black sm:text-xl">{{ paso.titulo }}</h3>
-                  </div>
-                </div>
-                <span class="text-xs font-bold opacity-70">
-                  {{ pasoActivo() === paso.id ? 'Activo' : 'Ver +' }}
-                </span>
-              </div>
+      <div class="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        @for (producto of destacadasGrilla(); track producto.id) {
+          <app-producto-card [producto]="producto" />
+        }
+      </div>
+    </section>
 
-              <p
-                [class]="
-                  pasoActivo() === paso.id
-                    ? 'mt-4 text-sm leading-relaxed text-neutral-200'
-                    : 'mt-3 text-sm leading-relaxed text-neutral-600'
-                "
-              >
-                {{ paso.resumen }}
-              </p>
-
-              @if (pasoActivo() === paso.id) {
-                <ul class="mt-4 space-y-2 border-t border-white/10 pt-4 text-xs text-neutral-300">
-                  @for (punto of paso.detalles; track punto) {
-                    <li class="flex items-start gap-2">
-                      <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-mint"></span>
-                      <span>{{ punto }}</span>
-                    </li>
-                  }
-                </ul>
-              }
-            </button>
-          }
+    <section id="metodologia" class="border-t border-neutral-200 bg-white py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-3xl">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-brand-teal">
+            Metodología de compra y entrega
+          </p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-neutral-900 sm:text-4xl">
+            Comprá tranquilo, sabiendo cada paso
+          </h2>
+          <p class="mt-3 text-base leading-relaxed text-neutral-600">
+            Tocá cada paso para ver el detalle o usá el simulador de precios para calcular exactamente cuánto abonás de seña (70%) y cuánto al recibir.
+          </p>
         </div>
 
-        <div class="lg:col-span-5">
-          <div class="sticky top-28 rounded-3xl border border-neutral-200 bg-white p-6 shadow-lg sm:p-7">
-            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-teal">
-              Simulador interactivo
-            </p>
-            <h3 class="mt-1 text-xl font-black text-neutral-900">
-              Calculá tu seña (70%) al instante
-            </h3>
-
-            <div class="mt-5 space-y-4">
-              <div>
-                <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                  1. Elegí la versión
-                </p>
-                <div class="mt-2 grid grid-cols-2 gap-2">
-                  @for (op of opcionesSimulador; track op.label) {
-                    <button
-                      type="button"
-                      (click)="simPrecioBase.set(op.precio); simLabel.set(op.label)"
+        <div class="mt-10 grid gap-8 lg:grid-cols-12">
+          <div class="space-y-4 lg:col-span-6">
+            @for (paso of pasosMetodologia; track paso.id) {
+              <button
+                type="button"
+                (click)="pasoActivo.set(paso.id)"
+                [class]="
+                  pasoActivo() === paso.id
+                    ? 'w-full rounded-3xl border-2 border-brand-dark bg-brand-dark p-6 text-left text-white shadow-xl transition'
+                    : 'w-full rounded-3xl border border-neutral-200 bg-[#F8F8F6] p-6 text-left text-neutral-900 transition hover:border-brand-teal'
+                "
+              >
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex items-center gap-3.5">
+                    <span
                       [class]="
-                        simLabel() === op.label
-                          ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2 text-left text-xs font-bold text-brand-mint'
-                          : 'rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2 text-left text-xs font-semibold text-neutral-700 hover:border-neutral-400'
+                        pasoActivo() === paso.id
+                          ? 'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-mint to-brand-cyan text-sm font-black text-brand-dark'
+                          : 'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white text-sm font-black text-neutral-700'
                       "
                     >
-                      <span class="block">{{ op.label }}</span>
-                      <span class="text-[11px] opacity-80">{{ op.precio | arsCurrency }}</span>
+                      {{ paso.numero }}
+                    </span>
+                    <div>
+                      <p
+                        [class]="
+                          pasoActivo() === paso.id
+                            ? 'text-[11px] font-bold uppercase tracking-[0.18em] text-brand-mint'
+                            : 'text-[11px] font-bold uppercase tracking-[0.18em] text-brand-teal'
+                        "
+                      >
+                        {{ paso.subtitulo }}
+                      </p>
+                      <h3 class="text-lg font-black sm:text-xl">{{ paso.titulo }}</h3>
+                    </div>
+                  </div>
+                  <span class="text-xs font-bold opacity-70">
+                    {{ pasoActivo() === paso.id ? 'Activo' : 'Ver +' }}
+                  </span>
+                </div>
+
+                <p
+                  [class]="
+                    pasoActivo() === paso.id
+                      ? 'mt-4 text-sm leading-relaxed text-neutral-200'
+                      : 'mt-3 text-sm leading-relaxed text-neutral-600'
+                  "
+                >
+                  {{ paso.resumen }}
+                </p>
+
+                @if (pasoActivo() === paso.id) {
+                  <ul class="mt-4 space-y-2 border-t border-white/10 pt-4 text-xs text-neutral-300">
+                    @for (punto of paso.detalles; track punto) {
+                      <li class="flex items-start gap-2">
+                        <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-mint"></span>
+                        <span>{{ punto }}</span>
+                      </li>
+                    }
+                  </ul>
+                }
+              </button>
+            }
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="sticky top-28 rounded-3xl border border-neutral-200 bg-[#F8F8F6] p-6 shadow-lg sm:p-7">
+              <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-teal">
+                Lista de precios & Simulador
+              </p>
+              <h3 class="mt-1 text-xl font-black text-neutral-900">
+                Elegí la prenda y calculá tu seña (70%)
+              </h3>
+
+              <div class="mt-5 space-y-4">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
+                    1. Lista de precios por tipo de prenda
+                  </p>
+                  <div class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3">
+                    @for (op of opcionesSimulador; track op.label) {
+                      <button
+                        type="button"
+                        (click)="simPrecioBase.set(op.precio); simLabel.set(op.label)"
+                        [class]="
+                          simLabel() === op.label
+                            ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2.5 text-left text-xs font-bold text-brand-mint'
+                            : 'rounded-xl border border-neutral-200 bg-white px-3 py-2.5 text-left text-xs font-semibold text-neutral-700 hover:border-neutral-400'
+                        "
+                      >
+                        <span class="block">{{ op.label }}</span>
+                        <span class="text-[11px] opacity-80">{{ op.precio | arsCurrency }}</span>
+                      </button>
+                    }
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
+                    2. Dorsal y/o Parche (+$5.000 total, solo camisetas/retro)
+                  </p>
+                  <div class="mt-2 flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      (click)="simConDorsal.set(!simConDorsal())"
+                      [class]="
+                        simConDorsal()
+                          ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
+                          : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
+                      "
+                    >
+                      {{ simConDorsal() ? '✓ Con dorsal' : '+ Dorsal' }}
                     </button>
-                  }
+                    <button
+                      type="button"
+                      (click)="simConParche.set(!simConParche())"
+                      [class]="
+                        simConParche()
+                          ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
+                          : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
+                      "
+                    >
+                      {{ simConParche() ? '✓ Con parche' : '+ Parche' }}
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
+                    3. Entrega
+                  </p>
+                  <div class="mt-2 grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      (click)="simEnvioDomicilio.set(false)"
+                      [class]="
+                        !simEnvioDomicilio()
+                          ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2 text-left text-xs font-bold text-brand-mint'
+                          : 'rounded-xl border border-neutral-200 bg-white px-3 py-2 text-left text-xs font-medium text-neutral-700'
+                      "
+                    >
+                      Lima / Zárate / Campana
+                      <span class="block text-[10px] opacity-80">$0 · Encuentro</span>
+                    </button>
+                    <button
+                      type="button"
+                      (click)="simEnvioDomicilio.set(true)"
+                      [class]="
+                        simEnvioDomicilio()
+                          ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2 text-left text-xs font-bold text-brand-mint'
+                          : 'rounded-xl border border-neutral-200 bg-white px-3 py-2 text-left text-xs font-medium text-neutral-700'
+                      "
+                    >
+                      Envío a domicilio
+                      <span class="block text-[10px] opacity-80">$7.500 estimado</span>
+                    </button>
+                  </div>
                 </div>
               </div>
 
-              <div>
-                <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                  2. Dorsal y/o Parche (+$5.000 total)
-                </p>
-                <div class="mt-2 flex flex-wrap gap-2">
-                  <button
-                    type="button"
-                    (click)="simConDorsal.set(!simConDorsal())"
-                    [class]="
-                      simConDorsal()
-                        ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
-                        : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
-                    "
-                  >
-                    {{ simConDorsal() ? '✓ Con dorsal' : '+ Dorsal' }}
-                  </button>
-                  <button
-                    type="button"
-                    (click)="simConParche.set(!simConParche())"
-                    [class]="
-                      simConParche()
-                        ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
-                        : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
-                    "
-                  >
-                    {{ simConParche() ? '✓ Con parche' : '+ Parche' }}
-                  </button>
+              <div class="mt-6 space-y-2 rounded-2xl bg-brand-dark p-5 text-sm text-white">
+                <div class="flex justify-between text-neutral-300">
+                  <span>Valor de la prenda</span>
+                  <span>{{ simTotalPrenda() | arsCurrency }}</span>
                 </div>
-              </div>
-
-              <div>
-                <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                  3. Entrega
-                </p>
-                <div class="mt-2 grid grid-cols-2 gap-2">
-                  <button
-                    type="button"
-                    (click)="simEnvioDomicilio.set(false)"
-                    [class]="
-                      !simEnvioDomicilio()
-                        ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2 text-left text-xs font-bold text-brand-mint'
-                        : 'rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2 text-left text-xs font-medium text-neutral-700'
-                    "
-                  >
-                    Lima / Zárate / Campana
-                    <span class="block text-[10px] opacity-80">$0 · Encuentro</span>
-                  </button>
-                  <button
-                    type="button"
-                    (click)="simEnvioDomicilio.set(true)"
-                    [class]="
-                      simEnvioDomicilio()
-                        ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2 text-left text-xs font-bold text-brand-mint'
-                        : 'rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2 text-left text-xs font-medium text-neutral-700'
-                    "
-                  >
-                    Envío a domicilio
-                    <span class="block text-[10px] opacity-80">$7.500 estimado</span>
-                  </button>
+                <div class="flex justify-between text-neutral-300">
+                  <span>Seña (70%)</span>
+                  <span>{{ simSenia() | arsCurrency }}</span>
                 </div>
-              </div>
-            </div>
-
-            <div class="mt-6 space-y-2 rounded-2xl bg-brand-dark p-5 text-sm text-white">
-              <div class="flex justify-between text-neutral-300">
-                <span>Valor de la prenda</span>
-                <span>{{ simTotalPrenda() | arsCurrency }}</span>
-              </div>
-              <div class="flex justify-between text-neutral-300">
-                <span>Seña (70%)</span>
-                <span>{{ simSenia() | arsCurrency }}</span>
-              </div>
-              <div class="flex justify-between text-neutral-300">
-                <span>Envío</span>
-                <span>{{ simEnvio() > 0 ? (simEnvio() | arsCurrency) : '$ 0 (Encuentro)' }}</span>
-              </div>
-              <div class="flex justify-between border-t border-white/15 pt-2.5 text-base font-black text-brand-mint">
-                <span>Abonás hoy para reservar</span>
-                <span>{{ simTotalHoy() | arsCurrency }}</span>
-              </div>
-              <div class="flex justify-between text-xs text-neutral-400">
-                <span>Saldo restante al recibir</span>
-                <span>{{ simSaldo() | arsCurrency }}</span>
+                <div class="flex justify-between text-neutral-300">
+                  <span>Envío</span>
+                  <span>{{ simEnvio() > 0 ? (simEnvio() | arsCurrency) : '$ 0 (Encuentro)' }}</span>
+                </div>
+                <div class="flex justify-between border-t border-white/15 pt-2.5 text-base font-black text-brand-mint">
+                  <span>Abonás hoy para reservar</span>
+                  <span>{{ simTotalHoy() | arsCurrency }}</span>
+                </div>
+                <div class="flex justify-between text-xs text-neutral-400">
+                  <span>Saldo restante al recibir</span>
+                  <span>{{ simSaldo() | arsCurrency }}</span>
+                </div>
               </div>
             </div>
           </div>
@@ -408,7 +412,40 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
   `,
 })
 export class InicioComponent {
+  private readonly catalogo = inject(CatalogoService);
+
   protected readonly pasoActivo = signal<number>(1);
+
+  private readonly slugsDestacados = [
+    'river-plate-icons-2026',
+    'real-madrid-icons-azul-2026',
+    'barcelona-match-titular-26-27',
+    'liverpool-icons-verde-2026',
+    'arsenal-match-titular-26-27',
+    'chelsea-match-titular-26-27',
+    'flamengo-match-titular-26-27',
+    'bayern-munich-icons-2026',
+  ];
+
+  protected readonly destacadasHero = computed(() => {
+    const elegidas = this.slugsDestacados
+      .slice(0, 4)
+      .map((s) => this.catalogo.obtenerPorSlug(s))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p && p.imagenes.frente));
+    return elegidas.length === 4
+      ? elegidas
+      : this.catalogo.productos().filter((p) => p.imagenes.frente).slice(0, 4);
+  });
+
+  protected readonly destacadasGrilla = computed(() => {
+    const elegidas = this.slugsDestacados
+      .slice(4, 8)
+      .map((s) => this.catalogo.obtenerPorSlug(s))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p && p.imagenes.frente));
+    return elegidas.length === 4
+      ? elegidas
+      : this.catalogo.productos().filter((p) => p.imagenes.frente).slice(4, 8);
+  });
 
   protected readonly pasosMetodologia = [
     {
@@ -419,9 +456,9 @@ export class InicioComponent {
       resumen:
         'Cada camiseta indica si está en stock inmediato (3 a 4 días) o por encargue directo (10 a 15 días hábiles).',
       detalles: [
-        'Stock inmediato: son las camisetas y shorts publicados en nuestro catálogo con entrega en 3 a 4 días.',
+        'Stock inmediato: son las prendas publicadas en nuestro catálogo con entrega en 3 a 4 días.',
         'Por encargue: podés pedir modelos o talles especiales con una demora estimada de 10 a 15 días hábiles.',
-        'En ambos casos podés sumar dorsal y/o parche por $5.000 adicionales.',
+        'En camisetas y retro podés sumar dorsal personalizado y/o parche por $5.000 adicionales.',
       ],
     },
     {
@@ -452,7 +489,7 @@ export class InicioComponent {
   ];
 
   protected readonly opcionesSimulador = [
-    { label: 'Aficionado', precio: 55000 },
+    { label: 'Aficionado / ICONS', precio: 55000 },
     { label: 'Jugador', precio: 60000 },
     { label: 'Manga Larga', precio: 65000 },
     { label: 'Retro', precio: 65000 },
@@ -517,14 +554,14 @@ export class InicioComponent {
   ];
 
   protected readonly ligasHome = [
-    { slug: 'liga-argentina', titulo: 'Liga Arg.', subtitulo: 'Argentina' },
+    { slug: 'liga-argentina', titulo: 'Liga Argentina', subtitulo: 'Argentina' },
     { slug: 'brasileirao', titulo: 'Brasileirão', subtitulo: 'Brasil' },
-    { slug: 'premier-league', titulo: 'Premier', subtitulo: 'Inglaterra' },
+    { slug: 'premier-league', titulo: 'Premier League', subtitulo: 'Inglaterra' },
     { slug: 'laliga', titulo: 'LaLiga', subtitulo: 'España' },
     { slug: 'serie-a', titulo: 'Serie A', subtitulo: 'Italia' },
     { slug: 'bundesliga', titulo: 'Bundesliga', subtitulo: 'Alemania' },
     { slug: 'ligue-1', titulo: 'Ligue 1', subtitulo: 'Francia' },
-    { slug: 'icons', titulo: 'ICONS', subtitulo: 'Edición especial' },
-    { slug: 'otras-ligas', titulo: 'Otras', subtitulo: 'Europa' },
+    { slug: 'icons', titulo: 'Edición ICONS', subtitulo: 'Especiales' },
+    { slug: 'otras-ligas', titulo: 'Otras Ligas', subtitulo: 'Europa' },
   ];
 }
