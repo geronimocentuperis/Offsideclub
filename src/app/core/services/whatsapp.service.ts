@@ -27,9 +27,10 @@ export class WhatsappService {
     const tieneEncargue = data.items.some((i) => i.modalidad === 'ENCARGUE');
     const encabezado =
       data.tipo === 'PEDIDO'
-        ? '👋 ¡Hola! Quiero hacer el siguiente *PEDIDO / ENCARGUE*:'
-        : '👋 ¡Hola! Quiero hacer una *CONSULTA* sobre estos productos:';
+        ? '\u{1F44B} ¡Hola! Quiero hacer el siguiente *PEDIDO / ENCARGUE*:'
+        : '\u{1F44B} ¡Hola! Quiero hacer una *CONSULTA* sobre estos productos:';
 
+    const variosItems = data.items.length > 1;
     const lineasItems = data.items.map((item, idx) => {
       const etiquetaModalidad =
         item.modalidad === 'STOCK'
@@ -43,8 +44,10 @@ export class WhatsappService {
         .filter(Boolean)
         .join(' | ');
 
+      const prefijo = variosItems ? `${idx + 1}. ` : '';
+
       return [
-        `${idx + 1}. *${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
+        `${prefijo}*${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
         `• Talle: ${item.talle} | ${item.version}${extras ? ` | ${extras}` : ''}`,
         `• Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
         `• Subtotal: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña 70%: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
@@ -82,34 +85,34 @@ export class WhatsappService {
     const bloques = [
       encabezado,
       '',
-      '👕 *DETALLE*',
+      '\u{1F455} *DETALLE*',
       lineasItems.join('\n'),
       '',
-      '📍 *ENTREGA*',
+      '\u{1F4CD} *ENTREGA*',
       lineaEntrega,
       '',
-      '💳 *RESUMEN*',
+      '\u{1F4B3} *RESUMEN*',
       lineasResumen.join('\n'),
     ];
 
     if (tieneEncargue) {
       bloques.push(
         '',
-        '⏳ _Entiendo que el plazo por encargue corre desde que se acredita la seña._'
+        '\u{23F3} _Entiendo que el plazo por encargue corre desde que se acredita la seña._'
       );
     }
 
     if (data.notaCliente?.trim()) {
-      bloques.push('', `💬 *Nota:* ${data.notaCliente.trim()}`);
+      bloques.push('', `\u{1F4AC} *Nota:* ${data.notaCliente.trim()}`);
     }
 
-    bloques.push('', '🙏 Quedo atento para coordinar el pago y enviarte el comprobante.');
+    bloques.push('', '\u{1F64F} Quedo atento para coordinar el pago y enviarte el comprobante.');
 
     return bloques.join('\n');
   }
 
   generarUrl(payload: CheckoutPayload, numeroTienda = this.NUMERO_TIENDA): string {
     const mensaje = this.construirMensaje(payload);
-    return `https://wa.me/${numeroTienda}?text=${encodeURIComponent(mensaje)}`;
+    return `https://api.whatsapp.com/send?phone=${numeroTienda}&text=${encodeURIComponent(mensaje)}`;
   }
 }
