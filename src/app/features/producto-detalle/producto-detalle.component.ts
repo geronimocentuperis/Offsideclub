@@ -108,11 +108,11 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               }
 
               <div
-                class="relative aspect-square w-full flex-1 cursor-zoom-in overflow-hidden rounded-2xl border border-neutral-200 bg-white p-4"
-                (mouseenter)="zoomActivo.set(true)"
-                (mouseleave)="zoomActivo.set(false)"
-                (mousemove)="actualizarOrigenZoom($event)"
-                (click)="imagenActiva() && lightboxAbierto.set(true)"
+                class="relative aspect-square w-full flex-1 overflow-hidden rounded-2xl border border-neutral-200 bg-white p-4"
+                [class.cursor-zoom-in]="!zoomActivo()"
+                [class.cursor-zoom-out]="zoomActivo()"
+                (click)="toggleZoom($event)"
+                (mousemove)="zoomActivo() && actualizarOrigenZoom($event)"
               >
                 @if (!imagenConError() && imagenActiva()) {
                   <img
@@ -127,7 +127,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     "
                   />
                   <span class="pointer-events-none absolute bottom-3 right-3 rounded-full bg-brand-dark/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
-                    Zoom · Clic para ampliar
+                    {{ zoomActivo() ? 'Clic para alejar' : 'Clic para hacer zoom' }}
                   </span>
                 } @else {
                   <div class="flex h-full w-full flex-col items-center justify-center rounded-xl bg-gradient-to-br from-brand-dark via-brand-surface to-neutral-900 p-8 text-center">
@@ -385,31 +385,6 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
         (cerrar)="mostrarGuiaTalles.set(false)"
       />
     }
-
-    @if (lightboxAbierto() && imagenActiva()) {
-      <div
-        class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
-        (click)="lightboxAbierto.set(false)"
-      >
-        <div
-          class="relative max-h-[90vh] max-w-3xl overflow-hidden rounded-2xl bg-white p-4 shadow-2xl"
-          (click)="$event.stopPropagation()"
-        >
-          <button
-            type="button"
-            (click)="lightboxAbierto.set(false)"
-            class="absolute right-3 top-3 z-10 rounded-full bg-brand-dark px-3 py-1 text-xs font-bold text-white hover:bg-neutral-800"
-          >
-            ✕ Cerrar
-          </button>
-          <img
-            [src]="imagenActiva()"
-            [alt]="producto()?.nombre"
-            class="max-h-[82vh] w-auto object-contain"
-          />
-        </div>
-      </div>
-    }
   `,
 })
 export class ProductoDetalleComponent {
@@ -432,7 +407,6 @@ export class ProductoDetalleComponent {
   protected readonly imagenPersonalizada = signal<string | null>(null);
   protected readonly zoomActivo = signal(false);
   protected readonly zoomOrigin = signal('50% 50%');
-  protected readonly lightboxAbierto = signal(false);
 
   protected readonly parchesDisponibles = computed(() => {
     const liga = this.producto()?.liga ?? 'OTRAS_LIGAS';
@@ -506,6 +480,16 @@ export class ProductoDetalleComponent {
 
   activarDorsalCustom(): void {
     this.usarDorsalCustom.set(true);
+  }
+
+  toggleZoom(event: MouseEvent): void {
+    if (!this.imagenActiva() || this.imagenConError()) return;
+    if (!this.zoomActivo()) {
+      this.actualizarOrigenZoom(event);
+      this.zoomActivo.set(true);
+    } else {
+      this.zoomActivo.set(false);
+    }
   }
 
   actualizarOrigenZoom(event: MouseEvent): void {
