@@ -21,8 +21,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/fb206c7e5888.png",
-      "espalda": "assets/stock/fb206c7e5888.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894195420550a954401959597ee697e78284ad65.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894195420550a954401959597ee697e78284ad65.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -47,8 +47,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8f39919141aa.png",
-      "espalda": "assets/stock/8f39919141aa.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789583020a7255a6e3af4a193bb36e9f3d8af1e5b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583020a7255a6e3af4a193bb36e9f3d8af1e5b.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -99,8 +99,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/878265aacd76.png",
-      "espalda": "assets/stock/878265aacd76.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941466211d60392ddf57877dc27d0bc795dcc36.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941466211d60392ddf57877dc27d0bc795dcc36.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -151,8 +151,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1e412918907a.png",
-      "espalda": "assets/stock/1e412918907a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894163288b4a311fe62df30b7c18ebc6cf57146e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894163288b4a311fe62df30b7c18ebc6cf57146e.jpeg"
     },
     "stockCantidad": 45,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -177,8 +177,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2061b5f6619e.png",
-      "espalda": "assets/stock/2061b5f6619e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789416492653e39ff78cf5fb3a47725724e5db326.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789416492653e39ff78cf5fb3a47725724e5db326.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -229,8 +229,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/617a07e9a370.png",
-      "espalda": "assets/stock/617a07e9a370.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789417144f05cf0649527e513c223a3c43f5f117e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789417144f05cf0649527e513c223a3c43f5f117e.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -255,8 +255,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8fc7d8300774.png",
-      "espalda": "assets/stock/8fc7d8300774.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941658811a411118115ae0ecbfb722542d7b725.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941658811a411118115ae0ecbfb722542d7b725.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -281,8 +281,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2f55410c1191.png",
-      "espalda": "assets/stock/2f55410c1191.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894166055103cf86f02ed7d385e48f735573fdf0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894166055103cf86f02ed7d385e48f735573fdf0.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Adidas · Parche campeom · Stock inmediato (3 a 4 días)."
@@ -307,8 +307,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c6f6bdf692f0.png",
-      "espalda": "assets/stock/c6f6bdf692f0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789414349e9948886097220791bd7a83e99c34c68.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414349e9948886097220791bd7a83e99c34c68.jpeg"
     },
     "stockCantidad": 99,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -333,8 +333,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ce274bb72a59.png",
-      "espalda": "assets/stock/ce274bb72a59.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894143342f289270597c420930c04a17ead4f0bc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894143342f289270597c420930c04a17ead4f0bc.jpeg"
     },
     "stockCantidad": 96,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -385,8 +385,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/13ea910a505e.png",
-      "espalda": "assets/stock/13ea910a505e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894171640073eb6a8310c21e3cd68788c6d32391.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894171640073eb6a8310c21e3cd68788c6d32391.jpeg"
     },
     "stockCantidad": 33,
     "descripcionCorta": "Adidas · Parche campeon · Stock inmediato (3 a 4 días)."
@@ -411,8 +411,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/226bb476df7f.png",
-      "espalda": "assets/stock/226bb476df7f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894961568f152c6107fe440f612de07d91d4c2f8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894961568f152c6107fe440f612de07d91d4c2f8.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Parche Campeon · Stock inmediato (3 a 4 días)."
@@ -437,8 +437,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/72472cad308d.png",
-      "espalda": "assets/stock/72472cad308d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941955245861289fbf7a73c438c18531f88911c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941955245861289fbf7a73c438c18531f88911c.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -463,8 +463,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8b738a71126a.png",
-      "espalda": "assets/stock/8b738a71126a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198059a834f6fd1021aa411c4f93034ba1d74.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198059a834f6fd1021aa411c4f93034ba1d74.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -567,8 +567,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/db538b1d6312.png",
-      "espalda": "assets/stock/db538b1d6312.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788196235f8cb6f153541ee91c2e26c7498421465.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196235f8cb6f153541ee91c2e26c7498421465.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Parche Liga española · Stock inmediato (3 a 4 días)."
@@ -593,8 +593,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/358bf1caa31d.png",
-      "espalda": "assets/stock/358bf1caa31d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582916fe786185000c70965b5a45ef3f6263d5.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582916fe786185000c70965b5a45ef3f6263d5.jpeg"
     },
     "stockCantidad": 32,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -619,8 +619,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0d66ffc14682.png",
-      "espalda": "assets/stock/0d66ffc14682.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582958f0247eefea822afe3d7b90ef218ce16e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582958f0247eefea822afe3d7b90ef218ce16e.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -671,8 +671,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3243c9477fe8.png",
-      "espalda": "assets/stock/3243c9477fe8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582984e3847c853343043e99f831692a7fad26.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582984e3847c853343043e99f831692a7fad26.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -723,8 +723,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e8eb6715b793.png",
-      "espalda": "assets/stock/e8eb6715b793.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/17881902209cc94ef326e0145f128f60b3df042b94.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17881902209cc94ef326e0145f128f60b3df042b94.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
@@ -749,8 +749,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8b95cea6587f.png",
-      "espalda": "assets/stock/8b95cea6587f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788198973f2728076043ffce6d5482d7f7332798e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788198973f2728076043ffce6d5482d7f7332798e.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
@@ -775,8 +775,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8d5826cc3d8b.png",
-      "espalda": "assets/stock/8d5826cc3d8b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198191f5c1ea341aef3fd5bfa5d234c2d022a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198191f5c1ea341aef3fd5bfa5d234c2d022a.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -853,8 +853,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/41544e73bd5f.png",
-      "espalda": "assets/stock/41544e73bd5f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894172118af80b7992d87a6a440354ed3c1c541f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894172118af80b7992d87a6a440354ed3c1c541f.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
@@ -879,8 +879,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/9f3c1b4ba457.png",
-      "espalda": "assets/stock/9f3c1b4ba457.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582904550a8d4270e3514891b1f108d35c29fb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582904550a8d4270e3514891b1f108d35c29fb.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Parche Mundial de clubes · Stock inmediato (3 a 4 días)."
@@ -905,8 +905,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f25f41a70d12.png",
-      "espalda": "assets/stock/f25f41a70d12.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788199374192cefb03450bcc966576bb991c573f9.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788199374192cefb03450bcc966576bb991c573f9.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Parche Europa League · Stock inmediato (3 a 4 días)."
@@ -957,8 +957,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f1248506485c.png",
-      "espalda": "assets/stock/f1248506485c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/17882016283e2f487da096cca9757ddbae1a5bbea4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17882016283e2f487da096cca9757ddbae1a5bbea4.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1009,8 +1009,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3048354ea1a3.png",
-      "espalda": "assets/stock/3048354ea1a3.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496138806040926700d6c56bb2ed94427499f7.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496138806040926700d6c56bb2ed94427499f7.jpeg"
     },
     "stockCantidad": 47,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1035,8 +1035,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b6b35fd3d495.png",
-      "espalda": "assets/stock/b6b35fd3d495.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/17882018926cefb7852b8e818841283a203657c584.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17882018926cefb7852b8e818841283a203657c584.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1087,8 +1087,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d8311a26d7a7.png",
-      "espalda": "assets/stock/d8311a26d7a7.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791565007436d79f089781cc542be36ffe742859d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791565007436d79f089781cc542be36ffe742859d.jpeg"
     },
     "stockCantidad": 51,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1113,8 +1113,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/90e4f7773d04.png",
-      "espalda": "assets/stock/90e4f7773d04.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791565657ae4cff136ffec80d786e1e2d442f2559.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791565657ae4cff136ffec80d786e1e2d442f2559.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1139,8 +1139,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e0d38bb3c700.png",
-      "espalda": "assets/stock/e0d38bb3c700.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179133276983be6847ef8ef0f49acacd966d8518bb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179133276983be6847ef8ef0f49acacd966d8518bb.jpeg"
     },
     "stockCantidad": 55,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1165,8 +1165,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b9943a9a2d31.png",
-      "espalda": "assets/stock/b9943a9a2d31.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793296643ab06b39e47a7fa09aa58599c78871bc9.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296643ab06b39e47a7fa09aa58599c78871bc9.jpeg"
     },
     "stockCantidad": 34,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1191,8 +1191,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/12ad53110928.png",
-      "espalda": "assets/stock/12ad53110928.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17906311288cc7c5eb7956f56b1e988fa96f20de17.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17906311288cc7c5eb7956f56b1e988fa96f20de17.jpeg"
     },
     "stockCantidad": 104,
     "descripcionCorta": "Hummel · Stock inmediato (3 a 4 días)."
@@ -1217,8 +1217,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/430a3df196a5.png",
-      "espalda": "assets/stock/430a3df196a5.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17926064404830f77f31c0a3bd6b8a08a796e04494.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17926064404830f77f31c0a3bd6b8a08a796e04494.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1243,8 +1243,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/57ffd0fd5749.png",
-      "espalda": "assets/stock/57ffd0fd5749.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17913329350fa42f7a4386918202ba10ebb11f1557.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17913329350fa42f7a4386918202ba10ebb11f1557.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1269,8 +1269,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/36f77a4aa103.png",
-      "espalda": "assets/stock/36f77a4aa103.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329746234b2c2143ba060cafa3880f165a89848.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329746234b2c2143ba060cafa3880f165a89848.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Joma · Stock inmediato (3 a 4 días)."
@@ -1295,8 +1295,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/dd25f4991d99.png",
-      "espalda": "assets/stock/dd25f4991d99.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793296754a1b722e1561a5cb9fb8c87d8717fb30a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296754a1b722e1561a5cb9fb8c87d8717fb30a.jpeg"
     },
     "stockCantidad": 43,
     "descripcionCorta": "Castore · Stock inmediato (3 a 4 días)."
@@ -1321,8 +1321,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/32a4d69d9777.png",
-      "espalda": "assets/stock/32a4d69d9777.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048137e19c2f0f3f5f30f3ba3909767b37fe02.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048137e19c2f0f3f5f30f3ba3909767b37fe02.jpg"
     },
     "stockCantidad": 138,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1347,8 +1347,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0b1f7577be0d.png",
-      "espalda": "assets/stock/0b1f7577be0d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922756145ec9fd12c4cf4a6a429fa75651df5b9d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922756145ec9fd12c4cf4a6a429fa75651df5b9d.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1373,8 +1373,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b1640b86e673.png",
-      "espalda": "assets/stock/b1640b86e673.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796047856cfe2242b48ca37d746d0407529a072ab.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047856cfe2242b48ca37d746d0407529a072ab.jpg"
     },
     "stockCantidad": 1074,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1399,8 +1399,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a28a77b29378.png",
-      "espalda": "assets/stock/a28a77b29378.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275025aae3d213cb14209246e4051063c4e617.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275025aae3d213cb14209246e4051063c4e617.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1425,8 +1425,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1937093d45ed.png",
-      "espalda": "assets/stock/1937093d45ed.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17901976709de9da96e43b8b2dc23f60ad7130e116.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901976709de9da96e43b8b2dc23f60ad7130e116.jpeg"
     },
     "stockCantidad": 72,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1451,8 +1451,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3cb29e9f3cb0.png",
-      "espalda": "assets/stock/3cb29e9f3cb0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17897717270ba7c210f7a9ab0ec54408eb4dd63806.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897717270ba7c210f7a9ab0ec54408eb4dd63806.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
@@ -1477,8 +1477,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/df26699ebd0d.png",
-      "espalda": "assets/stock/df26699ebd0d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922754074218ba45b4e000c0c2629a0ccc973551.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922754074218ba45b4e000c0c2629a0ccc973551.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
@@ -1503,8 +1503,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/db2635f44b5f.png",
-      "espalda": "assets/stock/db2635f44b5f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791332838accdc36705ebc61da16a7e7582caad43.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791332838accdc36705ebc61da16a7e7582caad43.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
@@ -1529,8 +1529,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/23d94f985a5b.png",
-      "espalda": "assets/stock/23d94f985a5b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789574527cdc59e33849dd0d78a0a41542eedf108.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789574527cdc59e33849dd0d78a0a41542eedf108.jpeg"
     },
     "stockCantidad": 38,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1555,8 +1555,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/cf317cc146d9.png",
-      "espalda": "assets/stock/cf317cc146d9.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791333073a7a0d7a7e7f8b28aae9264204df0323a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791333073a7a0d7a7e7f8b28aae9264204df0323a.jpeg"
     },
     "stockCantidad": 59,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1581,8 +1581,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/dd9135ce031e.png",
-      "espalda": "assets/stock/dd9135ce031e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17913331533bec7289114d4859a62acaa2eaeceb9b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17913331533bec7289114d4859a62acaa2eaeceb9b.jpeg"
     },
     "stockCantidad": 25,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1607,8 +1607,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2ca3c4a19e06.png",
-      "espalda": "assets/stock/2ca3c4a19e06.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791240916ce99327b256438d55dcb5b61718eb723.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791240916ce99327b256438d55dcb5b61718eb723.jpeg"
     },
     "stockCantidad": 35,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1633,8 +1633,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/62e0fc4c2798.png",
-      "espalda": "assets/stock/62e0fc4c2798.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791333284536451623073a4a0b2b99eea33bba943.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791333284536451623073a4a0b2b99eea33bba943.jpeg"
     },
     "stockCantidad": 299,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1659,8 +1659,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/cbfb0844b8d3.png",
-      "espalda": "assets/stock/cbfb0844b8d3.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895755158324b54d7590b4bda33d78f978eec19a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895755158324b54d7590b4bda33d78f978eec19a.jpeg"
     },
     "stockCantidad": 35,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1685,8 +1685,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/119a71f04f36.png",
-      "espalda": "assets/stock/119a71f04f36.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179124095106b08b0fd2f85635b13d6d5ff42de558.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179124095106b08b0fd2f85635b13d6d5ff42de558.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1711,8 +1711,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5fdd4101c28b.png",
-      "espalda": "assets/stock/5fdd4101c28b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895757307221666bb1e7af2d55a31caa8b5899ea.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895757307221666bb1e7af2d55a31caa8b5899ea.jpeg"
     },
     "stockCantidad": 57,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1737,8 +1737,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/069e5e76611a.png",
-      "espalda": "assets/stock/069e5e76611a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895760925ac5917a8d03c943870229882fe72a9f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895760925ac5917a8d03c943870229882fe72a9f.jpeg"
     },
     "stockCantidad": 100,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -1763,8 +1763,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/58955af7410e.png",
-      "espalda": "assets/stock/58955af7410e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275676e12c73eb0e5e46de080da4c12f94e01c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275676e12c73eb0e5e46de080da4c12f94e01c.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1789,8 +1789,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e121cb41c37d.png",
-      "espalda": "assets/stock/e121cb41c37d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789576548d8e08b1a4c0e491dcd84b30f91476236.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576548d8e08b1a4c0e491dcd84b30f91476236.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1815,8 +1815,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/46fea04a8a9d.png",
-      "espalda": "assets/stock/46fea04a8a9d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789576606269a960c565e48f10022340029d58a7a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576606269a960c565e48f10022340029d58a7a.jpeg"
     },
     "stockCantidad": 23,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1841,8 +1841,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7c80071775ab.png",
-      "espalda": "assets/stock/7c80071775ab.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275361fa7c06d4e8a18816d6d9827ecec12277.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275361fa7c06d4e8a18816d6d9827ecec12277.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -1867,8 +1867,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8e9acee777fa.png",
-      "espalda": "assets/stock/8e9acee777fa.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789576703ee5a93b424278505ffb765e74d1f1739.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576703ee5a93b424278505ffb765e74d1f1739.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1893,8 +1893,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8e91ebacb682.png",
-      "espalda": "assets/stock/8e91ebacb682.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275481376bf4901b94fa59ec4413f46ff2734b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275481376bf4901b94fa59ec4413f46ff2734b.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1919,8 +1919,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ed7ac9be2f73.png",
-      "espalda": "assets/stock/ed7ac9be2f73.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789576830c67bad05ed14444f174cce5b8988af01.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576830c67bad05ed14444f174cce5b8988af01.jpeg"
     },
     "stockCantidad": 46,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1945,8 +1945,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/85c1a1fd8f17.png",
-      "espalda": "assets/stock/85c1a1fd8f17.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895768632b447be08af1417583c7381b7eeaad5c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895768632b447be08af1417583c7381b7eeaad5c.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Kappa · Stock inmediato (3 a 4 días)."
@@ -1971,8 +1971,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/60b6fbf6ea05.png",
-      "espalda": "assets/stock/60b6fbf6ea05.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789576908accf51cebd173121ed07212e3b8a9743.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576908accf51cebd173121ed07212e3b8a9743.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -1997,8 +1997,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ba216cc0cbd3.png",
-      "espalda": "assets/stock/ba216cc0cbd3.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178957693607e3206074128c297f3033facb8244a7.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957693607e3206074128c297f3033facb8244a7.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2023,8 +2023,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0f411fa8b6c1.png",
-      "espalda": "assets/stock/0f411fa8b6c1.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178957696462493b44c72f4cdf499103b7e5b0d58d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957696462493b44c72f4cdf499103b7e5b0d58d.jpeg"
     },
     "stockCantidad": 29,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2049,8 +2049,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/67631261f991.png",
-      "espalda": "assets/stock/67631261f991.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178957715716f6819faa96dd6131717843afa94e25.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957715716f6819faa96dd6131717843afa94e25.jpeg"
     },
     "stockCantidad": 27,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2075,8 +2075,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/867f55fff60f.png",
-      "espalda": "assets/stock/867f55fff60f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/179060535258cd1ce0aad671e93855f069441a1ab4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179060535258cd1ce0aad671e93855f069441a1ab4.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2101,8 +2101,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6e16402b2258.png",
-      "espalda": "assets/stock/6e16402b2258.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789577382f31bcf4e825d24c5d42ae12819e9c6ba.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789577382f31bcf4e825d24c5d42ae12819e9c6ba.jpeg"
     },
     "stockCantidad": 46,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2127,8 +2127,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8822b29d2868.png",
-      "espalda": "assets/stock/8822b29d2868.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791568489633ac19c96d28b6e9fb2ea4cfda1122e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791568489633ac19c96d28b6e9fb2ea4cfda1122e.jpeg"
     },
     "stockCantidad": 39,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2153,8 +2153,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2e6ec973793f.png",
-      "espalda": "assets/stock/2e6ec973793f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792414316f27ddb267b024dda17a93cc6d2b4f128.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414316f27ddb267b024dda17a93cc6d2b4f128.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2179,8 +2179,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/87c1e4a5c226.png",
-      "espalda": "assets/stock/87c1e4a5c226.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275267ce18d8908b85f71ab077512e7df6feef.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275267ce18d8908b85f71ab077512e7df6feef.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2205,8 +2205,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b4ae269b1a9a.png",
-      "espalda": "assets/stock/b4ae269b1a9a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792276107c277d5204e5b48a88e5532df9b8884bb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792276107c277d5204e5b48a88e5532df9b8884bb.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2231,8 +2231,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3da659b8baef.png",
-      "espalda": "assets/stock/3da659b8baef.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932977869bbf6771f1248a7d0c082bc06f23ef29.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932977869bbf6771f1248a7d0c082bc06f23ef29.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2257,8 +2257,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1a7f6a19963a.png",
-      "espalda": "assets/stock/1a7f6a19963a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329783726b5eb71b3baaa9f58a1acbcfb5a4ee0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329783726b5eb71b3baaa9f58a1acbcfb5a4ee0.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2283,8 +2283,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8529f02d4968.png",
-      "espalda": "assets/stock/8529f02d4968.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922752096d217f1d517cfc28b1f423d5a7ef9ccc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922752096d217f1d517cfc28b1f423d5a7ef9ccc.jpeg"
     },
     "stockCantidad": 32,
     "descripcionCorta": "Asics · Stock inmediato (3 a 4 días)."
@@ -2309,8 +2309,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d35375c78421.png",
-      "espalda": "assets/stock/d35375c78421.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793296784f04132f7f9860b2e059881bf265603cd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296784f04132f7f9860b2e059881bf265603cd.jpeg"
     },
     "stockCantidad": 28,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2335,8 +2335,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/98d63c31028c.png",
-      "espalda": "assets/stock/98d63c31028c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297576e6fb5cbe0f56c1afc7cf67a130f38c3c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297576e6fb5cbe0f56c1afc7cf67a130f38c3c.jpeg"
     },
     "stockCantidad": 30,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2361,8 +2361,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5c7e57e676cc.png",
-      "espalda": "assets/stock/5c7e57e676cc.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932967069db26b66104f4e442b64f9eef56f8ecf.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932967069db26b66104f4e442b64f9eef56f8ecf.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2387,8 +2387,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/bdbfd7a73e44.png",
-      "espalda": "assets/stock/bdbfd7a73e44.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932966750f2be1412d73af824bdeb46f8a5a6134.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932966750f2be1412d73af824bdeb46f8a5a6134.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2413,8 +2413,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b2f86117e9ed.png",
-      "espalda": "assets/stock/b2f86117e9ed.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932982139bb2b16968575410c4f035f893afeab0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932982139bb2b16968575410c4f035f893afeab0.jpeg"
     },
     "stockCantidad": 77,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2439,8 +2439,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8cbe5c8a6d21.png",
-      "espalda": "assets/stock/8cbe5c8a6d21.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928404f8fdb8eca0702a47a5eccfda2ddef75c.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928404f8fdb8eca0702a47a5eccfda2ddef75c.jpg"
     },
     "stockCantidad": 34,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2465,8 +2465,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/4070ade6d4f1.png",
-      "espalda": "assets/stock/4070ade6d4f1.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1790177070741c8c5e19928c46cdf48bceb120d1a4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790177070741c8c5e19928c46cdf48bceb120d1a4.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -2491,8 +2491,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/9856d7e7d637.png",
-      "espalda": "assets/stock/9856d7e7d637.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179227558112782c9bffa9cf1e1dbef0b47abe6cb2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227558112782c9bffa9cf1e1dbef0b47abe6cb2.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2517,8 +2517,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a68332be81c1.png",
-      "espalda": "assets/stock/a68332be81c1.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789573593004c9684191d749e7d564efc9f16e18d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789573593004c9684191d749e7d564efc9f16e18d.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2543,8 +2543,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/08430cbc3525.png",
-      "espalda": "assets/stock/08430cbc3525.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17897690884654459132372f3fee71cf46493455e8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897690884654459132372f3fee71cf46493455e8.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2569,8 +2569,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e68739654ef8.png",
-      "espalda": "assets/stock/e68739654ef8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178957371977f58c6756f352acf60e4799350c483c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957371977f58c6756f352acf60e4799350c483c.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2595,8 +2595,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b377cc0a13e4.png",
-      "espalda": "assets/stock/b377cc0a13e4.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329735572a86acf0b4742e3a015165db9d8b290.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329735572a86acf0b4742e3a015165db9d8b290.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Fila · Stock inmediato (3 a 4 días)."
@@ -2621,8 +2621,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7330ad118e9a.png",
-      "espalda": "assets/stock/7330ad118e9a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922748811c1706ed39fead144216dfdf36abd136.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922748811c1706ed39fead144216dfdf36abd136.jpeg"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Fila · Stock inmediato (3 a 4 días)."
@@ -2647,8 +2647,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/51f91f884ba0.png",
-      "espalda": "assets/stock/51f91f884ba0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297962b0a3b5f658cd9ea954d5ca3f59d65a26.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297962b0a3b5f658cd9ea954d5ca3f59d65a26.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2673,8 +2673,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2f6f38214bc7.png",
-      "espalda": "assets/stock/2f6f38214bc7.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793298244788449a0767389942261e01fd7c91dd5.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298244788449a0767389942261e01fd7c91dd5.jpeg"
     },
     "stockCantidad": 61,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2699,8 +2699,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/92f7f390ef85.png",
-      "espalda": "assets/stock/92f7f390ef85.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17906315796b3ae4a9219a0fd0a406a852b23d6829.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17906315796b3ae4a9219a0fd0a406a852b23d6829.jpeg"
     },
     "stockCantidad": 34,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2725,8 +2725,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/29fa0974bcaf.png",
-      "espalda": "assets/stock/29fa0974bcaf.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179227571665800bc92687418eb64843b5d19abdc7.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227571665800bc92687418eb64843b5d19abdc7.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2751,8 +2751,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2d62adb9e806.png",
-      "espalda": "assets/stock/2d62adb9e806.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922753101a5bb5909572e07008decc0de213d868.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922753101a5bb5909572e07008decc0de213d868.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2777,8 +2777,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7b734faa0559.png",
-      "espalda": "assets/stock/7b734faa0559.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297401e45e1c0721f7235346a61a77374ef9f3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297401e45e1c0721f7235346a61a77374ef9f3.jpeg"
     },
     "stockCantidad": 14,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2803,8 +2803,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f7907b1c2116.png",
-      "espalda": "assets/stock/f7907b1c2116.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329761776608cc8777ea8aa05513f9e1541fdcd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329761776608cc8777ea8aa05513f9e1541fdcd.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -2829,8 +2829,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/06831cc12d7f.png",
-      "espalda": "assets/stock/06831cc12d7f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932977168e1e72adef28959b8c321c549a8154f2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932977168e1e72adef28959b8c321c549a8154f2.jpeg"
     },
     "stockCantidad": 19,
     "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
@@ -2855,8 +2855,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/22ce734fac04.png",
-      "espalda": "assets/stock/22ce734fac04.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932976654c6e9e049c65303021426abc4c14a11c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932976654c6e9e049c65303021426abc4c14a11c.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2881,8 +2881,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e5bbeda98f91.png",
-      "espalda": "assets/stock/e5bbeda98f91.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932970089b37fc33b3eefec1c76b4c238f51372b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932970089b37fc33b3eefec1c76b4c238f51372b.jpeg"
     },
     "stockCantidad": 59,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2907,8 +2907,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b9ad09c2f2ba.png",
-      "espalda": "assets/stock/b9ad09c2f2ba.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297691ea0d6d909aa871abd934eb920f2de6fe.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297691ea0d6d909aa871abd934eb920f2de6fe.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -2933,8 +2933,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/97b6556da884.png",
-      "espalda": "assets/stock/97b6556da884.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791240896aee3b17e89837cda041683eaeb0e1174.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791240896aee3b17e89837cda041683eaeb0e1174.jpeg"
     },
     "stockCantidad": 29,
     "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
@@ -2959,8 +2959,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/609c8aa4443d.png",
-      "espalda": "assets/stock/609c8aa4443d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793298136c4beddfa42f9c710e66c3adcf4e89cff.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298136c4beddfa42f9c710e66c3adcf4e89cff.jpeg"
     },
     "stockCantidad": 96,
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
@@ -2985,8 +2985,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/4aacad040dd7.png",
-      "espalda": "assets/stock/4aacad040dd7.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895739633f6751b9800478f4770934aadbe6e490.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895739633f6751b9800478f4770934aadbe6e490.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -3011,8 +3011,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0ff8b8aa1857.png",
-      "espalda": "assets/stock/0ff8b8aa1857.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922755056dec0ac277436251f6f05b1cf8114747.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922755056dec0ac277436251f6f05b1cf8114747.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -3037,8 +3037,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2b92d3263334.png",
-      "espalda": "assets/stock/2b92d3263334.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922757558fbdface86c4f197e85e084bcbbbda1c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922757558fbdface86c4f197e85e084bcbbbda1c.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -3063,8 +3063,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c3ac77b5e6f7.png",
-      "espalda": "assets/stock/c3ac77b5e6f7.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275523382602d1fdbb79fca53679b496899fdd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275523382602d1fdbb79fca53679b496899fdd.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -3089,8 +3089,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/41afe2545c83.png",
-      "espalda": "assets/stock/41afe2545c83.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275700fbba297f6787a1d75c4bc148001b2912.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275700fbba297f6787a1d75c4bc148001b2912.jpeg"
     },
     "stockCantidad": 19,
     "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
@@ -3115,8 +3115,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1f6ce4ca7df9.png",
-      "espalda": "assets/stock/1f6ce4ca7df9.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275388000914c51765d68270a2d61da4bb5549.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275388000914c51765d68270a2d61da4bb5549.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
@@ -3141,8 +3141,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/560fbcba0004.png",
-      "espalda": "assets/stock/560fbcba0004.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932969678928f968160947b63e1afac3f54e0049.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932969678928f968160947b63e1afac3f54e0049.jpeg"
     },
     "stockCantidad": 36,
     "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
@@ -3167,8 +3167,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/abbbfe48cbc1.png",
-      "espalda": "assets/stock/abbbfe48cbc1.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17912404388f450664fddaa9d0609fde00533aad39.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17912404388f450664fddaa9d0609fde00533aad39.jpeg"
     },
     "stockCantidad": 23,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3193,8 +3193,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e38f3a7508d2.png",
-      "espalda": "assets/stock/e38f3a7508d2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17897712859f355f460304a039a801620b2b0c6876.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897712859f355f460304a039a801620b2b0c6876.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -3219,8 +3219,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6bf8fc16e74f.png",
-      "espalda": "assets/stock/6bf8fc16e74f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329724866a9d4d357b5065035564bc952cb7160.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329724866a9d4d357b5065035564bc952cb7160.jpeg"
     },
     "stockCantidad": 49,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3245,8 +3245,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/59dce357a31b.png",
-      "espalda": "assets/stock/59dce357a31b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922747786a32e45c95270bacbdb58cfd3aa29860.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922747786a32e45c95270bacbdb58cfd3aa29860.jpeg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3271,8 +3271,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b7e651d566f5.png",
-      "espalda": "assets/stock/b7e651d566f5.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/179060531386bad70043bf541f01d943c9d7a58a6e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179060531386bad70043bf541f01d943c9d7a58a6e.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "NR · Stock inmediato (3 a 4 días)."
@@ -3297,8 +3297,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f6e6c00004e0.png",
-      "espalda": "assets/stock/f6e6c00004e0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792274947848cee1f797c1abb5c476ccde347f6d4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792274947848cee1f797c1abb5c476ccde347f6d4.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "NR · Stock inmediato (3 a 4 días)."
@@ -3323,8 +3323,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/4d4c794f6b1e.png",
-      "espalda": "assets/stock/4d4c794f6b1e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329732373be6d7782711764063518eda1a4055d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329732373be6d7782711764063518eda1a4055d.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3349,8 +3349,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/26e2d942f4ed.png",
-      "espalda": "assets/stock/26e2d942f4ed.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178976911993e849ea5dd50cdba2cbe1b9b67830d7.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178976911993e849ea5dd50cdba2cbe1b9b67830d7.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
@@ -3375,8 +3375,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b92d0b459f7f.png",
-      "espalda": "assets/stock/b92d0b459f7f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793296938e52d82796867d2a84a0d92df36d99c3b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296938e52d82796867d2a84a0d92df36d99c3b.jpeg"
     },
     "stockCantidad": 21,
     "descripcionCorta": "Champions · Stock inmediato (3 a 4 días)."
@@ -3401,8 +3401,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c1258be54f09.png",
-      "espalda": "assets/stock/c1258be54f09.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297549490431ca7c7bc250926b3d6ea87a4549.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297549490431ca7c7bc250926b3d6ea87a4549.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Galex · Stock inmediato (3 a 4 días)."
@@ -3427,8 +3427,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5851ef527ad8.png",
-      "espalda": "assets/stock/5851ef527ad8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789769142d376baf1854b784c5983873e48ebc47d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789769142d376baf1854b784c5983873e48ebc47d.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -3453,8 +3453,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/de840e5c1dc8.png",
-      "espalda": "assets/stock/de840e5c1dc8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895733939dbc50d6646e9ff43f231524ac71ac65.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895733939dbc50d6646e9ff43f231524ac71ac65.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -3479,8 +3479,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/325d232e9e51.png",
-      "espalda": "assets/stock/325d232e9e51.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17897694244976b7c991376cf81aa15c5a7a74377d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897694244976b7c991376cf81aa15c5a7a74377d.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -3505,8 +3505,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f7ba3ea052db.png",
-      "espalda": "assets/stock/f7ba3ea052db.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792275331362d1776581be7f404077f042d547d23.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275331362d1776581be7f404077f042d547d23.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -3531,8 +3531,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ebab7cedc0f6.png",
-      "espalda": "assets/stock/ebab7cedc0f6.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792274845c51d59c3b782f13bf902b4f484eae709.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792274845c51d59c3b782f13bf902b4f484eae709.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
@@ -3557,8 +3557,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/efe6fd957ca5.png",
-      "espalda": "assets/stock/efe6fd957ca5.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932971046a4ba8b92afc491bbe62b7cb4fdb7ff8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932971046a4ba8b92afc491bbe62b7cb4fdb7ff8.jpeg"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3583,8 +3583,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/71ae4ebb0a86.png",
-      "espalda": "assets/stock/71ae4ebb0a86.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789771269f22ec356706b63c46508a21977b947c3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771269f22ec356706b63c46508a21977b947c3.jpeg"
     },
     "stockCantidad": 46,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3609,8 +3609,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/95f010700034.png",
-      "espalda": "assets/stock/95f010700034.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17924142913980b5c933076d5cec9d7feecf3b5836.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924142913980b5c933076d5cec9d7feecf3b5836.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3635,8 +3635,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/74a56b5b625c.png",
-      "espalda": "assets/stock/74a56b5b625c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297860216083022a0b5cc272cc29d59d34cbab.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297860216083022a0b5cc272cc29d59d34cbab.jpeg"
     },
     "stockCantidad": 63,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3661,8 +3661,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d0b4fa77711f.png",
-      "espalda": "assets/stock/d0b4fa77711f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792414229d872b2024d1aa1133029e0055231213d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414229d872b2024d1aa1133029e0055231213d.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3687,8 +3687,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/43d2731c1ebf.png",
-      "espalda": "assets/stock/43d2731c1ebf.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17901773762fbd6cf13f6cabef48a6df8e2ca9afdb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901773762fbd6cf13f6cabef48a6df8e2ca9afdb.jpeg"
     },
     "stockCantidad": 24,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3713,8 +3713,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/28a03c1da42d.png",
-      "espalda": "assets/stock/28a03c1da42d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297519b508336e5d141de00eac8ab6886f3b50.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297519b508336e5d141de00eac8ab6886f3b50.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3739,8 +3739,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1e422ccf8642.png",
-      "espalda": "assets/stock/1e422ccf8642.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297754b9e65e5fbd4c6e39eb2e2458c124a5c8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297754b9e65e5fbd4c6e39eb2e2458c124a5c8.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3765,8 +3765,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/50baeec14167.png",
-      "espalda": "assets/stock/50baeec14167.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793297147401873dfdf325d409025f1ee26fea5e2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297147401873dfdf325d409025f1ee26fea5e2.jpeg"
     },
     "stockCantidad": 50,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3791,8 +3791,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/efffb5eb661d.png",
-      "espalda": "assets/stock/efffb5eb661d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932978880cb037120b3c639ccd737f87fb193dac.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932978880cb037120b3c639ccd737f87fb193dac.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3817,8 +3817,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8a960c11de6a.png",
-      "espalda": "assets/stock/8a960c11de6a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1790177307c2209bade9e4b8b0d19fba6cdb23c54e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790177307c2209bade9e4b8b0d19fba6cdb23c54e.jpeg"
     },
     "stockCantidad": 51,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3843,8 +3843,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/eb4a6e9f1b98.png",
-      "espalda": "assets/stock/eb4a6e9f1b98.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1793298101cbdd6fe9c02f4f9e66e5e72d6713070e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298101cbdd6fe9c02f4f9e66e5e72d6713070e.jpeg"
     },
     "stockCantidad": 17,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3869,8 +3869,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/912b4c8ba001.png",
-      "espalda": "assets/stock/912b4c8ba001.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179329794543db25ba07e19b2142357711b96e60eb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329794543db25ba07e19b2142357711b96e60eb.jpeg"
     },
     "stockCantidad": 37,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3895,8 +3895,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b053ec246916.png",
-      "espalda": "assets/stock/b053ec246916.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1790631364f72f18c4ba638165d29b958e5372f296.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790631364f72f18c4ba638165d29b958e5372f296.jpeg"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -3921,8 +3921,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f1048d43c418.png",
-      "espalda": "assets/stock/f1048d43c418.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932978094e0346cdb1e183fd3fc3be0489a2e3c3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932978094e0346cdb1e183fd3fc3be0489a2e3c3.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -3947,8 +3947,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/795a402d140d.png",
-      "espalda": "assets/stock/795a402d140d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582581070e60ff9328350509e384c3cdc432c8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582581070e60ff9328350509e384c3cdc432c8.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Parche UCL + campeon · Stock inmediato (3 a 4 días)."
@@ -3973,8 +3973,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/06fe78d6d59f.png",
-      "espalda": "assets/stock/06fe78d6d59f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895828059f802a53025dc95963ace5368df51a1a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895828059f802a53025dc95963ace5368df51a1a.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -4025,8 +4025,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e6f58f7c3f57.png",
-      "espalda": "assets/stock/e6f58f7c3f57.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895828858d1a0cf25ee2fc1238356efe6b3f2bb2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895828858d1a0cf25ee2fc1238356efe6b3f2bb2.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -4077,8 +4077,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6be872f88731.png",
-      "espalda": "assets/stock/6be872f88731.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582815e7accc65412109ed7c46de92c7ff6f96.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582815e7accc65412109ed7c46de92c7ff6f96.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Nike · Parches final MDC · Stock inmediato (3 a 4 días)."
@@ -4155,8 +4155,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/75cd310a6878.png",
-      "espalda": "assets/stock/75cd310a6878.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/178819614869c29f2c8fa0d5544c9579290d1c1948.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/178819614869c29f2c8fa0d5544c9579290d1c1948.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Parche mundial 2002 · Stock inmediato (3 a 4 días)."
@@ -4181,8 +4181,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7dbddac96841.png",
-      "espalda": "assets/stock/7dbddac96841.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582543962ef83d5a0a9dee62239e7bfa985225.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582543962ef83d5a0a9dee62239e7bfa985225.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Parche Brasileirao · Stock inmediato (3 a 4 días)."
@@ -4207,8 +4207,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/aef832c2b38e.png",
-      "espalda": "assets/stock/aef832c2b38e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582508b8edb442033852dfe07d62468c4e654c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582508b8edb442033852dfe07d62468c4e654c.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Parche Serie A · Stock inmediato (3 a 4 días)."
@@ -4285,8 +4285,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/846aedb2fe5c.png",
-      "espalda": "assets/stock/846aedb2fe5c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582480b9142079e1863792f2cbc985e1df5e6f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582480b9142079e1863792f2cbc985e1df5e6f.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
@@ -4311,8 +4311,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1d0462baf237.png",
-      "espalda": "assets/stock/1d0462baf237.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958249306350fd9786880713d8e60f82f9d7ba3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958249306350fd9786880713d8e60f82f9d7ba3.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
@@ -4363,8 +4363,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/60a92e4ea069.png",
-      "espalda": "assets/stock/60a92e4ea069.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941730821379aee05494b8935fed41f7975e01e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941730821379aee05494b8935fed41f7975e01e.jpeg"
     },
     "stockCantidad": 73,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -4415,8 +4415,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a142726ee428.png",
-      "espalda": "assets/stock/a142726ee428.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789493922da6f984761a7c5353e4ea8ab3ba9abd2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789493922da6f984761a7c5353e4ea8ab3ba9abd2.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -4467,8 +4467,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/fa2d1d4febbc.png",
-      "espalda": "assets/stock/fa2d1d4febbc.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895824706ca5ddc16ec6a076c24aa21f6b481b53.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895824706ca5ddc16ec6a076c24aa21f6b481b53.jpeg"
     },
     "stockCantidad": 17,
     "descripcionCorta": "Adidas · Parche final Libertadores · Stock inmediato (3 a 4 días)."
@@ -4571,8 +4571,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/30c6a622d022.png",
-      "espalda": "assets/stock/30c6a622d022.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789585421831ab335483a9fb664afb865caf7dd67.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585421831ab335483a9fb664afb865caf7dd67.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Adidas · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
@@ -4597,8 +4597,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/df56f32ea645.png",
-      "espalda": "assets/stock/df56f32ea645.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941755122176b782b01d16fad57821036327c71.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941755122176b782b01d16fad57821036327c71.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
@@ -4623,8 +4623,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a11ce83093da.png",
-      "espalda": "assets/stock/a11ce83093da.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789419120d477bfd831638921a6160d3e4a55f8e2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789419120d477bfd831638921a6160d3e4a55f8e2.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -4649,8 +4649,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ea9a836677d6.png",
-      "espalda": "assets/stock/ea9a836677d6.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788196126ba45353b3b8c124035146587059c4ea9.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196126ba45353b3b8c124035146587059c4ea9.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Parche Eurocopa 2004 · Stock inmediato (3 a 4 días)."
@@ -4675,8 +4675,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/85edf246cbee.png",
-      "espalda": "assets/stock/85edf246cbee.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789493531f633e1479e380c20e177054619588dd6.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789493531f633e1479e380c20e177054619588dd6.jpeg"
     },
     "stockCantidad": 62,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -4727,8 +4727,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8f366691e75c.png",
-      "espalda": "assets/stock/8f366691e75c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958539708dbd4bfa6f5c4eba35585cbd536cddb.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958539708dbd4bfa6f5c4eba35585cbd536cddb.jpeg"
     },
     "stockCantidad": 14,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -4753,8 +4753,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7c25dd7700c7.png",
-      "espalda": "assets/stock/7c25dd7700c7.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958537779186103b79f7b8e3187f5d699d33a5f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958537779186103b79f7b8e3187f5d699d33a5f.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Nike · Parche Euro 2004 · Stock inmediato (3 a 4 días)."
@@ -4779,8 +4779,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a8f25dceb130.png",
-      "espalda": "assets/stock/a8f25dceb130.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941785435bb808014d30ccf36d62c9014a3a42e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941785435bb808014d30ccf36d62c9014a3a42e.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -4805,8 +4805,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a775e735d861.png",
-      "espalda": "assets/stock/a775e735d861.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894926264806c3c17af168118ac815c95d0a85c2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894926264806c3c17af168118ac815c95d0a85c2.jpeg"
     },
     "stockCantidad": 22,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -4831,8 +4831,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b5086ef92dbc.png",
-      "espalda": "assets/stock/b5086ef92dbc.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788196051c6143c4381bfed2bf97dc1e3044fb2cc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196051c6143c4381bfed2bf97dc1e3044fb2cc.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Umbro · Parche Eurocopa · Stock inmediato (3 a 4 días)."
@@ -4857,8 +4857,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f9e9568ac473.png",
-      "espalda": "assets/stock/f9e9568ac473.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788196022cea9da2c69b54cbbcee0d19b4c2899db.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196022cea9da2c69b54cbbcee0d19b4c2899db.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Parche Eurocopa · Stock inmediato (3 a 4 días)."
@@ -4883,8 +4883,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/310b84fdc56e.png",
-      "espalda": "assets/stock/310b84fdc56e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895852482751428a55b24d027f7bdeeb22ebdafc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852482751428a55b24d027f7bdeeb22ebdafc.jpeg"
     },
     "stockCantidad": 14,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -4909,8 +4909,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/da09bcc43981.png",
-      "espalda": "assets/stock/da09bcc43981.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895852662751428a55b24d027f7bdeeb22ebdafc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852662751428a55b24d027f7bdeeb22ebdafc.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -4987,8 +4987,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f01dd70f7817.png",
-      "espalda": "assets/stock/f01dd70f7817.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895853280907299cc752b45c0b823727ac144491.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895853280907299cc752b45c0b823727ac144491.jpeg"
     },
     "stockCantidad": 28,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -5013,8 +5013,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/eeebb55aa12d.png",
-      "espalda": "assets/stock/eeebb55aa12d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941431571e2049a9faaaac11b30e30a320c1011.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941431571e2049a9faaaac11b30e30a320c1011.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5039,8 +5039,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5d45e7580120.png",
-      "espalda": "assets/stock/5d45e7580120.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894183134b226bb896b0e7eb8623004c6a7a37cd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894183134b226bb896b0e7eb8623004c6a7a37cd.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
@@ -5065,8 +5065,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a18003ceee47.png",
-      "espalda": "assets/stock/a18003ceee47.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789585206036fdfe6bfb0c94f2caa94f5a0accd9f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585206036fdfe6bfb0c94f2caa94f5a0accd9f.jpeg"
     },
     "stockCantidad": 21,
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
@@ -5091,8 +5091,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/122135b589a0.png",
-      "espalda": "assets/stock/122135b589a0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895852208d17e66cbabfd211b7d113bebf692f96.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852208d17e66cbabfd211b7d113bebf692f96.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
@@ -5117,8 +5117,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b27006c6b03f.png",
-      "espalda": "assets/stock/b27006c6b03f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789585171c965f4f8c623195e70a8678a61022d28.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585171c965f4f8c623195e70a8678a61022d28.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Puma · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
@@ -5143,8 +5143,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2836bd835b5d.png",
-      "espalda": "assets/stock/2836bd835b5d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895824426e908825c8cb18f612d738abd1ed5c5e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895824426e908825c8cb18f612d738abd1ed5c5e.jpeg"
     },
     "stockCantidad": 13,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5169,8 +5169,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/af1b7b5d0b8f.png",
-      "espalda": "assets/stock/af1b7b5d0b8f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941985512e2db1af4c0e2a19b0f06ae4c03e922.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941985512e2db1af4c0e2a19b0f06ae4c03e922.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5195,8 +5195,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/dac6c37e041f.png",
-      "espalda": "assets/stock/dac6c37e041f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789419843cabcc6018ba7301d90dc1e38264d9ee0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789419843cabcc6018ba7301d90dc1e38264d9ee0.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5221,8 +5221,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a8f6b54b7091.png",
-      "espalda": "assets/stock/a8f6b54b7091.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894984582ec10657328b15d22b2cc11b9005f7f4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894984582ec10657328b15d22b2cc11b9005f7f4.jpeg"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -5247,8 +5247,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/57e725d39d9d.png",
-      "espalda": "assets/stock/57e725d39d9d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949849533d88e0083de546d041215a0ecdacc29.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949849533d88e0083de546d041215a0ecdacc29.jpeg"
     },
     "stockCantidad": 39,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -5273,8 +5273,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/346b9f2f0a6d.png",
-      "espalda": "assets/stock/346b9f2f0a6d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/17881959287da25efee86126c827d4e39ba95b68e4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17881959287da25efee86126c827d4e39ba95b68e4.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Reebock · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -5299,8 +5299,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ca0da1eb6c1d.png",
-      "espalda": "assets/stock/ca0da1eb6c1d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17897715070584ddbf99029ca2ab5081a84885a8fa.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897715070584ddbf99029ca2ab5081a84885a8fa.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
@@ -5325,8 +5325,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c6e4ccfbdc65.png",
-      "espalda": "assets/stock/c6e4ccfbdc65.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895850685148ea4bfd45707d8e1d8c866a1bc369.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895850685148ea4bfd45707d8e1d8c866a1bc369.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Reebock · Final UCL · Stock inmediato (3 a 4 días)."
@@ -5351,8 +5351,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a8404b9fd782.png",
-      "espalda": "assets/stock/a8404b9fd782.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895849895c9e14006fe9dbb8cc7bda5f0f7f3bac.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895849895c9e14006fe9dbb8cc7bda5f0f7f3bac.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -5377,8 +5377,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/30bbedbf704d.png",
-      "espalda": "assets/stock/30bbedbf704d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584957ba711f2cd462e8e75e82619aef8cd92e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584957ba711f2cd462e8e75e82619aef8cd92e.jpeg"
     },
     "stockCantidad": 14,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -5403,8 +5403,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/669c35a0bbf4.png",
-      "espalda": "assets/stock/669c35a0bbf4.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198694c526bb0aca392db5c422e577433e791.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198694c526bb0aca392db5c422e577433e791.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5429,8 +5429,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c27b769a50e2.png",
-      "espalda": "assets/stock/c27b769a50e2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941988887c38a3bd408cb0a19096c582d6a1caa.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941988887c38a3bd408cb0a19096c582d6a1caa.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5481,8 +5481,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5d9449666f4d.png",
-      "espalda": "assets/stock/5d9449666f4d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895850182352081b2057e94657c5fcd120bc50d7.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895850182352081b2057e94657c5fcd120bc50d7.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -5507,8 +5507,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3aae2a4cd707.png",
-      "espalda": "assets/stock/3aae2a4cd707.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789771397220cb05f54df200e18d2c07fa61f1120.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771397220cb05f54df200e18d2c07fa61f1120.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -5533,8 +5533,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/fcc745f5c346.png",
-      "espalda": "assets/stock/fcc745f5c346.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584563e676a6c366bd3e7919788236a6ee11dc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584563e676a6c366bd3e7919788236a6ee11dc.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
@@ -5559,8 +5559,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0e9b3ae50d37.png",
-      "espalda": "assets/stock/0e9b3ae50d37.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/08/1788195634d2630105a720d21eac97d44d6d3b76e4.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788195634d2630105a720d21eac97d44d6d3b76e4.jpeg"
     },
     "stockCantidad": 41,
     "descripcionCorta": "Umbro · Parche FA CUP · Stock inmediato (3 a 4 días)."
@@ -5585,8 +5585,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/dd7cdee34637.png",
-      "espalda": "assets/stock/dd7cdee34637.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895845907d2a00324c89fa9d36669c82f66e9b74.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895845907d2a00324c89fa9d36669c82f66e9b74.jpeg"
     },
     "stockCantidad": 19,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -5611,8 +5611,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/dc1617ebfcd6.png",
-      "espalda": "assets/stock/dc1617ebfcd6.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958452826f02091c47b8fbd889822af12863c5c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958452826f02091c47b8fbd889822af12863c5c.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
@@ -5663,8 +5663,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/fa1e7d6db786.png",
-      "espalda": "assets/stock/fa1e7d6db786.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789771425f5b3a2b3b5161e63f4a463af2af25f28.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771425f5b3a2b3b5161e63f4a463af2af25f28.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -5689,8 +5689,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6eff0c2c3850.png",
-      "espalda": "assets/stock/6eff0c2c3850.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789771415c7c33fad43d882e8a84b832cd5651d05.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771415c7c33fad43d882e8a84b832cd5651d05.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -5715,8 +5715,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e59bdfe3d027.png",
-      "espalda": "assets/stock/e59bdfe3d027.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958451152ac53fc4e92069831259c48d5e95925.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958451152ac53fc4e92069831259c48d5e95925.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Final UCL · Stock inmediato (3 a 4 días)."
@@ -5741,8 +5741,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/49f8b5ac3138.png",
-      "espalda": "assets/stock/49f8b5ac3138.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958447512c491d9c91fb1942259faa8dc55be32.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958447512c491d9c91fb1942259faa8dc55be32.jpeg"
     },
     "stockCantidad": 24,
     "descripcionCorta": "Adidas · Final UCL · Stock inmediato (3 a 4 días)."
@@ -5767,8 +5767,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c31357446684.png",
-      "espalda": "assets/stock/c31357446684.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584455b311f9f6d3520cbacccad155f46be712.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584455b311f9f6d3520cbacccad155f46be712.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -5793,8 +5793,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/93a0eb2c2d3a.png",
-      "espalda": "assets/stock/93a0eb2c2d3a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498415135185246179b4bf817aa1f356254c6d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498415135185246179b4bf817aa1f356254c6d.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Mizuno · Stock inmediato (3 a 4 días)."
@@ -5819,8 +5819,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/247dbf14db49.png",
-      "espalda": "assets/stock/247dbf14db49.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894199099c3fb8ffa6bda56ca5b30cbf076de835.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199099c3fb8ffa6bda56ca5b30cbf076de835.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -5845,8 +5845,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c1f4c771a908.png",
-      "espalda": "assets/stock/c1f4c771a908.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498395276f0ec34a2ab7f7c6b7d77c85d393d1.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498395276f0ec34a2ab7f7c6b7d77c85d393d1.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Parche Premier Laegue · Stock inmediato (3 a 4 días)."
@@ -5871,8 +5871,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/08a4a403efc2.png",
-      "espalda": "assets/stock/08a4a403efc2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584186d77364f570d8c64701a77c2deb7387f0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584186d77364f570d8c64701a77c2deb7387f0.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -5897,8 +5897,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1f9ba86322b2.png",
-      "espalda": "assets/stock/1f9ba86322b2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584429d0ec9b1cc7b52f414bf6f1207c5bcfea.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584429d0ec9b1cc7b52f414bf6f1207c5bcfea.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -5923,8 +5923,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2260223e3a71.png",
-      "espalda": "assets/stock/2260223e3a71.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498379d3a21a52309ae3027be1841b05f84ef3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498379d3a21a52309ae3027be1841b05f84ef3.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Kappa · Stock inmediato (3 a 4 días)."
@@ -6001,8 +6001,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d82aac41aae3.png",
-      "espalda": "assets/stock/d82aac41aae3.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415956882bc14ad36217c72e8d15c8c2344d4c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415956882bc14ad36217c72e8d15c8c2344d4c.jpeg"
     },
     "stockCantidad": 46,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -6027,8 +6027,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3680efd4a579.png",
-      "espalda": "assets/stock/3680efd4a579.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498362e63bc7bdcbe3e7bf1bbde4a1acc585ed.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498362e63bc7bdcbe3e7bf1bbde4a1acc585ed.jpeg"
     },
     "stockCantidad": 17,
     "descripcionCorta": "Adidas · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -6079,8 +6079,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2fc2811eb540.png",
-      "espalda": "assets/stock/2fc2811eb540.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894156825036c23444196943aca891c57091302e.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894156825036c23444196943aca891c57091302e.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -6105,8 +6105,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ee5c92f8cc74.png",
-      "espalda": "assets/stock/ee5c92f8cc74.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894182355d8746559b16d78cd6773981ed3cdefd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894182355d8746559b16d78cd6773981ed3cdefd.jpeg"
     },
     "stockCantidad": 21,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -6157,8 +6157,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1cd177393fd2.png",
-      "espalda": "assets/stock/1cd177393fd2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498339013ad0c1cd40e6cf4873bf7904ab3248.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498339013ad0c1cd40e6cf4873bf7904ab3248.jpeg"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -6183,8 +6183,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/db92923c6a6f.png",
-      "espalda": "assets/stock/db92923c6a6f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415427d35ce46f0e527a05c33af8110afb997a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415427d35ce46f0e527a05c33af8110afb997a.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6209,8 +6209,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6280a8fb3aa1.png",
-      "espalda": "assets/stock/6280a8fb3aa1.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895840717af89fb2754b963e65ab902a1e1b4554.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895840717af89fb2754b963e65ab902a1e1b4554.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6235,8 +6235,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7d78911767b4.png",
-      "espalda": "assets/stock/7d78911767b4.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789584058f5b11f3cd0243be32ad05c96606885c6.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584058f5b11f3cd0243be32ad05c96606885c6.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
@@ -6261,8 +6261,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a269ae32e903.png",
-      "espalda": "assets/stock/a269ae32e903.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958400606ce92c77d2426becbfab1802a5cc667.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958400606ce92c77d2426becbfab1802a5cc667.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
@@ -6287,8 +6287,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5c4b0a335b1c.png",
-      "espalda": "assets/stock/5c4b0a335b1c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895840833671ee4d6c05baa009b9bfcde0d45478.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895840833671ee4d6c05baa009b9bfcde0d45478.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6313,8 +6313,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1d014751a102.png",
-      "espalda": "assets/stock/1d014751a102.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894199487c25f00e9b75459ab6b06c40ada5d764.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199487c25f00e9b75459ab6b06c40ada5d764.jpeg"
     },
     "stockCantidad": 22,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6339,8 +6339,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1d4dad3c3ac2.png",
-      "espalda": "assets/stock/1d4dad3c3ac2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894970117cc69231f13198289106b5ac6fa9a510.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894970117cc69231f13198289106b5ac6fa9a510.jpeg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -6365,8 +6365,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/11d31791c83d.png",
-      "espalda": "assets/stock/11d31791c83d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498249f99692bc0b3db70e1405c93519e7121d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498249f99692bc0b3db70e1405c93519e7121d.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
@@ -6391,8 +6391,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0a51809761c8.png",
-      "espalda": "assets/stock/0a51809761c8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789498287051402413094bf19977e0f7e2ff1e0f0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498287051402413094bf19977e0f7e2ff1e0f0.jpeg"
     },
     "stockCantidad": 16,
     "descripcionCorta": "Adidas · Patche UCL · Stock inmediato (3 a 4 días)."
@@ -6443,8 +6443,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/90b3a2bfba55.png",
-      "espalda": "assets/stock/90b3a2bfba55.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949694698996b33b68286b0f105290271a23170.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949694698996b33b68286b0f105290271a23170.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Adidas · Parche La Liga · Stock inmediato (3 a 4 días)."
@@ -6469,8 +6469,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d6bb0d64238c.png",
-      "espalda": "assets/stock/d6bb0d64238c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789769754e8775d7a511daac9384706cbf60abf96.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789769754e8775d7a511daac9384706cbf60abf96.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6495,8 +6495,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/494528ff931e.png",
-      "espalda": "assets/stock/494528ff931e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789583936ba60a49cb34aa528b8da207dda0432ed.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583936ba60a49cb34aa528b8da207dda0432ed.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Diadora · Parche Calcio · Stock inmediato (3 a 4 días)."
@@ -6521,8 +6521,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/b5a84b12af18.png",
-      "espalda": "assets/stock/b5a84b12af18.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17901770920b36b5b89ac9975e9f5736a9bebd9d72.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901770920b36b5b89ac9975e9f5736a9bebd9d72.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6547,8 +6547,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6304d2657e32.png",
-      "espalda": "assets/stock/6304d2657e32.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789583915ced35b3c562979183699e31169c34fca.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583915ced35b3c562979183699e31169c34fca.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -6573,8 +6573,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/55b348371726.png",
-      "espalda": "assets/stock/55b348371726.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949683214f1f5818b5a85d4713d48201f795ee3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949683214f1f5818b5a85d4713d48201f795ee3.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "New Balance · Stock inmediato (3 a 4 días)."
@@ -6599,8 +6599,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a63eeaeaf52d.png",
-      "espalda": "assets/stock/a63eeaeaf52d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949684763fb9190709c08f317d2d36209e3128b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949684763fb9190709c08f317d2d36209e3128b.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "New Balance · Stock inmediato (3 a 4 días)."
@@ -6625,20 +6625,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/baef190b7436.png",
-      "espalda": "assets/stock/baef190b7436.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg"
     },
     "stockCantidad": 54,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/baef190b7436.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg",
         "stockCantidad": 45
       },
       {
         "dorsal": "N° 17",
-        "imagen": "assets/stock/8ba3afc63da7.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415100111b78ba58e5010ef4dfbd5c6dfde545.jpeg",
         "stockCantidad": 9
       }
     ]
@@ -6663,30 +6663,30 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/cc1c1b381cbf.png",
-      "espalda": "assets/stock/cc1c1b381cbf.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg"
     },
     "stockCantidad": 95,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/cc1c1b381cbf.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg",
         "stockCantidad": 59
       },
       {
         "dorsal": "N° 13",
-        "imagen": "assets/stock/2efed926faae.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg",
         "stockCantidad": 15
       },
       {
         "dorsal": "N° 22",
-        "imagen": "assets/stock/8d3257eb888d.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178941481953897c3ccb2463c008f9841d2433eee0.jpeg",
         "stockCantidad": 5
       },
       {
         "dorsal": "N° 9",
-        "imagen": "assets/stock/b52a9b6b3ec5.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894148984a169db48ca9fb54654eceac98ad1912.jpeg",
         "stockCantidad": 16
       }
     ]
@@ -6711,30 +6711,30 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2dc90c212a75.png",
-      "espalda": "assets/stock/2dc90c212a75.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg"
     },
     "stockCantidad": 72,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/2dc90c212a75.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg",
         "stockCantidad": 35
       },
       {
         "dorsal": "N° 20",
-        "imagen": "assets/stock/b53e87f5dc84.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg",
         "stockCantidad": 4
       },
       {
         "dorsal": "N° 8",
-        "imagen": "assets/stock/ac27785dd8ce.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894150155b1a4660a49e8c1d1049fd07cdd56f56.jpeg",
         "stockCantidad": 21
       },
       {
         "dorsal": "N° 9",
-        "imagen": "assets/stock/8301d0f8ea5c.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894150010f5d1eac1b71b1b20feb38a84b566ffd.jpeg",
         "stockCantidad": 12
       }
     ]
@@ -6759,25 +6759,25 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a2709c9f1ac0.png",
-      "espalda": "assets/stock/a2709c9f1ac0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg"
     },
     "stockCantidad": 15,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/a2709c9f1ac0.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg",
         "stockCantidad": 1
       },
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/4d0d4b33912b.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg",
         "stockCantidad": 6
       },
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/87de3e23bee9.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894147760f3d105c1652f351073b033624f00681.jpeg",
         "stockCantidad": 8
       }
     ]
@@ -6802,20 +6802,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/148b5c3d17e0.png",
-      "espalda": "assets/stock/148b5c3d17e0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg"
     },
     "stockCantidad": 83,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
-        "imagen": "assets/stock/148b5c3d17e0.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg",
         "stockCantidad": 36
       },
       {
         "dorsal": "N° 17",
-        "imagen": "assets/stock/c75ff5c8bd6e.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789581817d90625d53dd54fe1c5a4b0ac49912fff.jpeg",
         "stockCantidad": 47
       }
     ]
@@ -6840,8 +6840,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/860d58764f29.png",
-      "espalda": "assets/stock/860d58764f29.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415087a593efae6b30a913fc7380f7a04827b0.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415087a593efae6b30a913fc7380f7a04827b0.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6866,15 +6866,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/de336a440c57.png",
-      "espalda": "assets/stock/de336a440c57.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg"
     },
     "stockCantidad": 24,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/de336a440c57.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg",
         "stockCantidad": 24
       }
     ]
@@ -6899,8 +6899,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/643a6f1ccca8.png",
-      "espalda": "assets/stock/643a6f1ccca8.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894142874daef8862823a247f84ed8e60500298f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894142874daef8862823a247f84ed8e60500298f.jpeg"
     },
     "stockCantidad": 64,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -6925,15 +6925,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ff21124dd0e4.png",
-      "espalda": "assets/stock/ff21124dd0e4.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
-        "imagen": "assets/stock/ff21124dd0e4.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg",
         "stockCantidad": 3
       }
     ]
@@ -6996,8 +6996,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/9a8167f83002.png",
-      "espalda": "assets/stock/9a8167f83002.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496578ce84e3349026a573e28a42d6908ca15d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496578ce84e3349026a573e28a42d6908ca15d.jpeg"
     },
     "stockCantidad": 2,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -7022,15 +7022,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f55716c4b93b.png",
-      "espalda": "assets/stock/f55716c4b93b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 49",
-        "imagen": "assets/stock/f55716c4b93b.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg",
         "stockCantidad": 1
       }
     ]
@@ -7055,15 +7055,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c1360e3fd96b.png",
-      "espalda": "assets/stock/c1360e3fd96b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/c1360e3fd96b.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg",
         "stockCantidad": 4
       }
     ]
@@ -7088,15 +7088,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/2ffc453943ae.png",
-      "espalda": "assets/stock/2ffc453943ae.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 19",
-        "imagen": "assets/stock/2ffc453943ae.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg",
         "stockCantidad": 6
       }
     ]
@@ -7121,20 +7121,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f85848ff514e.png",
-      "espalda": "assets/stock/f85848ff514e.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
-        "imagen": "assets/stock/f85848ff514e.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg",
         "stockCantidad": 8
       },
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/50f65aa19859.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894965474ee909635e7aa49ad3175629e99ccb8f.jpeg",
         "stockCantidad": 2
       }
     ]
@@ -7159,15 +7159,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/988d794df866.png",
-      "espalda": "assets/stock/988d794df866.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 8",
-        "imagen": "assets/stock/988d794df866.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg",
         "stockCantidad": 6
       }
     ]
@@ -7192,15 +7192,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/248406c0bd68.png",
-      "espalda": "assets/stock/248406c0bd68.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg"
     },
     "stockCantidad": 43,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 2",
-        "imagen": "assets/stock/248406c0bd68.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg",
         "stockCantidad": 43
       }
     ]
@@ -7225,8 +7225,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/49d0443cd0b9.png",
-      "espalda": "assets/stock/49d0443cd0b9.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050797837478c8363382278f71acab0eff2bbd.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050797837478c8363382278f71acab0eff2bbd.jpg"
     },
     "stockCantidad": 48,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7251,8 +7251,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1fdcb9431485.png",
-      "espalda": "assets/stock/1fdcb9431485.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1790176982e7e89a0f392c791aaa08e839102e50ec.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790176982e7e89a0f392c791aaa08e839102e50ec.jpeg"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7277,20 +7277,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5b2b9d8bc042.png",
-      "espalda": "assets/stock/5b2b9d8bc042.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg"
     },
     "stockCantidad": 51,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/5b2b9d8bc042.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg",
         "stockCantidad": 24
       },
       {
         "dorsal": "N° 8",
-        "imagen": "assets/stock/09776cb9c472.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960477913c2ce9aa5c9b7cf9acbf8ca9a411f8ca.jpg",
         "stockCantidad": 27
       }
     ]
@@ -7315,8 +7315,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/9b77bd098e48.png",
-      "espalda": "assets/stock/9b77bd098e48.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/17969283453e690eb49e988917ba799fda725c870b.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/17969283453e690eb49e988917ba799fda725c870b.jpg"
     },
     "stockCantidad": 36,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7341,8 +7341,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/116e806191ce.png",
-      "espalda": "assets/stock/116e806191ce.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928225dce5bef42912c4f6358dd56c50e433c1.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928225dce5bef42912c4f6358dd56c50e433c1.jpg"
     },
     "stockCantidad": 48,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -7367,8 +7367,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0cfb3c510d15.png",
-      "espalda": "assets/stock/0cfb3c510d15.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/179604801567f99c818fbbb398630190f49f5abd7e.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/179604801567f99c818fbbb398630190f49f5abd7e.jpg"
     },
     "stockCantidad": 9,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -7393,15 +7393,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/85bc4d44d550.png",
-      "espalda": "assets/stock/85bc4d44d550.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg"
     },
     "stockCantidad": 31,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
-        "imagen": "assets/stock/85bc4d44d550.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg",
         "stockCantidad": 31
       }
     ]
@@ -7426,20 +7426,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/73d0919bd87b.png",
-      "espalda": "assets/stock/73d0919bd87b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg"
     },
     "stockCantidad": 51,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/73d0919bd87b.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg",
         "stockCantidad": 28
       },
       {
         "dorsal": "N° 17",
-        "imagen": "assets/stock/be59563e3e54.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/1796928380d53e752f7244b3d7b940c5a9869d559d.jpg",
         "stockCantidad": 23
       }
     ]
@@ -7464,8 +7464,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/70699ac6cc54.png",
-      "espalda": "assets/stock/70699ac6cc54.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050909843abe7daec71bdae45d547319ebfddf.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050909843abe7daec71bdae45d547319ebfddf.jpg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7490,8 +7490,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/913073a7f50a.png",
-      "espalda": "assets/stock/913073a7f50a.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/179604822913134fa98726214e65898e2a438b751e.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/179604822913134fa98726214e65898e2a438b751e.jpg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7516,20 +7516,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/06911ce7a4d3.png",
-      "espalda": "assets/stock/06911ce7a4d3.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg"
     },
     "stockCantidad": 87,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/06911ce7a4d3.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg",
         "stockCantidad": 48
       },
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/898410f50823.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/179692830150c2da40e1cab89d20869c59df51540d.jpg",
         "stockCantidad": 39
       }
     ]
@@ -7554,20 +7554,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d7eb5f220e59.png",
-      "espalda": "assets/stock/d7eb5f220e59.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg"
     },
     "stockCantidad": 97,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/d7eb5f220e59.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg",
         "stockCantidad": 74
       },
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/b2c427afc0e0.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048179f4e4b83843705c70aa9883fddb4d9b35.jpg",
         "stockCantidad": 23
       }
     ]
@@ -7592,8 +7592,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/f692696c056f.png",
-      "espalda": "assets/stock/f692696c056f.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791561669554e7c9ec1741b0ea3e4a76fe84b51a8.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791561669554e7c9ec1741b0ea3e4a76fe84b51a8.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -7618,8 +7618,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/98fddd638184.png",
-      "espalda": "assets/stock/98fddd638184.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/179227504595f0bbfca8f3ece3677d310240551313.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227504595f0bbfca8f3ece3677d310240551313.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -7644,20 +7644,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3366eb405cca.png",
-      "espalda": "assets/stock/3366eb405cca.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg"
     },
     "stockCantidad": 42,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 17",
-        "imagen": "assets/stock/3366eb405cca.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg",
         "stockCantidad": 18
       },
       {
         "dorsal": "N° 9",
-        "imagen": "assets/stock/1b634f6f9d89.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/179604803258b3fb0fa49879d99ebb127f414961cf.jpg",
         "stockCantidad": 24
       }
     ]
@@ -7682,15 +7682,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/d94a0d2b4c36.png",
-      "espalda": "assets/stock/d94a0d2b4c36.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 6",
-        "imagen": "assets/stock/d94a0d2b4c36.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg",
         "stockCantidad": 20
       }
     ]
@@ -7715,15 +7715,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3a922ead0ec2.png",
-      "espalda": "assets/stock/3a922ead0ec2.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 6",
-        "imagen": "assets/stock/3a922ead0ec2.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg",
         "stockCantidad": 11
       }
     ]
@@ -7748,8 +7748,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/13ddc301cc1b.png",
-      "espalda": "assets/stock/13ddc301cc1b.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1791561613e17d02f9656d6eabd49585a6437eb703.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791561613e17d02f9656d6eabd49585a6437eb703.jpeg"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7774,20 +7774,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/6cdc4c010e54.png",
-      "espalda": "assets/stock/6cdc4c010e54.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg"
     },
     "stockCantidad": 67,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
-        "imagen": "assets/stock/6cdc4c010e54.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg",
         "stockCantidad": 50
       },
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/859bd99df88e.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047771b4b952f1def28a22d2b7f0adaff60b95.jpg",
         "stockCantidad": 17
       }
     ]
@@ -7812,15 +7812,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/31de22f24353.png",
-      "espalda": "assets/stock/31de22f24353.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg"
     },
     "stockCantidad": 20,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/31de22f24353.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg",
         "stockCantidad": 20
       }
     ]
@@ -7845,8 +7845,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/84a633aa7e07.png",
-      "espalda": "assets/stock/84a633aa7e07.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960479996346f8f4ae2ed2824372032b38b4ccd1.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960479996346f8f4ae2ed2824372032b38b4ccd1.jpg"
     },
     "stockCantidad": 14,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7871,20 +7871,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/4ddc45a5b5eb.png",
-      "espalda": "assets/stock/4ddc45a5b5eb.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg"
     },
     "stockCantidad": 34,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/4ddc45a5b5eb.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg",
         "stockCantidad": 15
       },
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/75f0421d6437.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048080907439a1ea18a5b9bc19b0ecded35998.jpg",
         "stockCantidad": 19
       }
     ]
@@ -7909,8 +7909,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e6581678cad0.png",
-      "espalda": "assets/stock/e6581678cad0.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960508948cadf38973a6eebfeaaaf8623c1d832e.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960508948cadf38973a6eebfeaaaf8623c1d832e.jpg"
     },
     "stockCantidad": 35,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -7935,15 +7935,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/13958de0e427.png",
-      "espalda": "assets/stock/13958de0e427.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg"
     },
     "stockCantidad": 12,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/13958de0e427.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg",
         "stockCantidad": 12
       }
     ]
@@ -7968,8 +7968,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e383466b23f5.png",
-      "espalda": "assets/stock/e383466b23f5.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/179017702091c526e1aa57597668f04b43640135ab.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179017702091c526e1aa57597668f04b43640135ab.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -7994,8 +7994,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/da5c6206a237.png",
-      "espalda": "assets/stock/da5c6206a237.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928279ac1d0d1c5ba5fb3cdedf31d7d75ea15c.jpg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928279ac1d0d1c5ba5fb3cdedf31d7d75ea15c.jpg"
     },
     "stockCantidad": 28,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -8020,20 +8020,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ddfc135d2402.png",
-      "espalda": "assets/stock/ddfc135d2402.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg"
     },
     "stockCantidad": 19,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/ddfc135d2402.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg",
         "stockCantidad": 8
       },
       {
         "dorsal": "N° 14",
-        "imagen": "assets/stock/c2bd58f68ff9.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178949637760d197d0550762535b3b1608c05d40db.jpeg",
         "stockCantidad": 11
       }
     ]
@@ -8058,15 +8058,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/27ade96cdf59.png",
-      "espalda": "assets/stock/27ade96cdf59.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg"
     },
     "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/27ade96cdf59.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg",
         "stockCantidad": 4
       }
     ]
@@ -8091,15 +8091,15 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/52ed2f350f54.png",
-      "espalda": "assets/stock/52ed2f350f54.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg"
     },
     "stockCantidad": 6,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
-        "imagen": "assets/stock/52ed2f350f54.png",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg",
         "stockCantidad": 6
       }
     ]
@@ -8150,8 +8150,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3a50bdb54e79.png",
-      "espalda": "assets/stock/3a50bdb54e79.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894154196c710a1b3a0ef2eab1d9e325e5cb91a1.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894154196c710a1b3a0ef2eab1d9e325e5cb91a1.jpeg"
     },
     "stockCantidad": 32,
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
@@ -8176,8 +8176,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/ede160b05824.png",
-      "espalda": "assets/stock/ede160b05824.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789416128850679d06021635c976d5ff05272f433.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789416128850679d06021635c976d5ff05272f433.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
@@ -8202,8 +8202,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e031269e3c0c.png",
-      "espalda": "assets/stock/e031269e3c0c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178958228989c8eed792b645aea2b176eafd4666a3.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958228989c8eed792b645aea2b176eafd4666a3.jpeg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -8228,8 +8228,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/48eeba61ae4c.png",
-      "espalda": "assets/stock/48eeba61ae4c.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789582310c4886d552b53f883e7e5095c667e8f6d.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582310c4886d552b53f883e7e5095c667e8f6d.jpeg"
     },
     "stockCantidad": 3,
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
@@ -8254,8 +8254,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/59c0d160e8a5.png",
-      "espalda": "assets/stock/59c0d160e8a5.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941529146d77614f689f473c14829a6ac84ef48.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941529146d77614f689f473c14829a6ac84ef48.jpeg"
     },
     "stockCantidad": 8,
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
@@ -8280,8 +8280,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/66be1179ceee.png",
-      "espalda": "assets/stock/66be1179ceee.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894968112e4db217e12c1ea35e8370f46b1849c5.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894968112e4db217e12c1ea35e8370f46b1849c5.jpeg"
     },
     "stockCantidad": 5,
     "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
@@ -8358,8 +8358,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c9bcf5ca837d.png",
-      "espalda": "assets/stock/c9bcf5ca837d.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949679419152d4f76402c855ccef9e9b2c549cd.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949679419152d4f76402c855ccef9e9b2c549cd.jpeg"
     },
     "stockCantidad": 13,
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
@@ -8384,8 +8384,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/71d48181c265.png",
-      "espalda": "assets/stock/71d48181c265.png"
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895839017284c47e39617c69e383b92543ddf429.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895839017284c47e39617c69e383b92543ddf429.jpeg"
     },
     "stockCantidad": 7,
     "descripcionCorta": "Kappa · Parche Serie A · Stock inmediato (3 a 4 días)."
