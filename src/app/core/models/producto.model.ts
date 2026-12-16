@@ -1,6 +1,19 @@
 export type ModalidadVenta = 'STOCK' | 'ENCARGUE';
-export type CategoriaCamiseta = 'CAMISETAS' | 'SHORTS' | 'ENTRENAMIENTO' | 'RETRO';
-export type VersionCamiseta = 'HINCHA' | 'JUGADOR' | 'MANGA_LARGA' | 'RETRO' | 'SHORT';
+export type CategoriaCamiseta =
+  | 'CAMISETAS'
+  | 'SHORTS'
+  | 'ENTRENAMIENTO'
+  | 'BUZOS'
+  | 'CAMPERAS'
+  | 'RETRO';
+export type VersionCamiseta =
+  | 'HINCHA'
+  | 'JUGADOR'
+  | 'MANGA_LARGA'
+  | 'RETRO'
+  | 'SHORT'
+  | 'BUZO'
+  | 'CAMPERA';
 export type Talle = 'S' | 'M' | 'L' | 'XL' | 'XXL';
 
 export type LigaClub =

@@ -39,7 +39,27 @@ export const routes: Routes = [
     data: {
       categoria: 'ENTRENAMIENTO',
       titulo: 'Ropa de entrenamiento',
-      subtitulo: 'Remeras de entrenamiento, buzos y rompevientos',
+      subtitulo: 'Remeras y shorts de entrenamiento',
+    },
+  },
+  {
+    path: 'buzos',
+    loadComponent: () =>
+      import('./features/home/home.component').then((m) => m.HomeComponent),
+    data: {
+      categoria: 'BUZOS',
+      titulo: 'Buzos de entrenamiento',
+      subtitulo: 'Buzos oficiales de clubes y selecciones ($75.000)',
+    },
+  },
+  {
+    path: 'camperas',
+    loadComponent: () =>
+      import('./features/home/home.component').then((m) => m.HomeComponent),
+    data: {
+      categoria: 'CAMPERAS',
+      titulo: 'Camperas',
+      subtitulo: 'Camperas deportivas y rompevientos ($80.000)',
     },
   },
   {

@@ -116,6 +116,8 @@ export class FiltrosBarraComponent {
     { valor: 'CAMISETAS', etiqueta: 'Camisetas' },
     { valor: 'SHORTS', etiqueta: 'Shorts' },
     { valor: 'ENTRENAMIENTO', etiqueta: 'Ropa de entrenamiento' },
+    { valor: 'BUZOS', etiqueta: 'Buzos de entrenamiento ($75.000)' },
+    { valor: 'CAMPERAS', etiqueta: 'Camperas ($80.000)' },
     { valor: 'RETRO', etiqueta: 'Retro' },
   ];
 

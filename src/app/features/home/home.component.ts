@@ -30,6 +30,8 @@ const CATEGORIAS_VALIDAS = new Set<CategoriaCamiseta>([
   'CAMISETAS',
   'SHORTS',
   'ENTRENAMIENTO',
+  'BUZOS',
+  'CAMPERAS',
   'RETRO',
 ]);
 

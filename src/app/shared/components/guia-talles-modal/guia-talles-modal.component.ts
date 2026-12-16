@@ -156,7 +156,13 @@ export class GuiaTallesModalComponent {
   constructor() {
     effect(() => {
       const v = this.versionInicial();
-      this.tabActiva.set(v === 'MANGA_LARGA' ? 'JUGADOR' : v);
+      if (v === 'MANGA_LARGA') {
+        this.tabActiva.set('JUGADOR');
+      } else if (v === 'BUZO' || v === 'CAMPERA') {
+        this.tabActiva.set('HINCHA');
+      } else {
+        this.tabActiva.set(v);
+      }
     });
   }
 }

@@ -34,6 +34,8 @@ Aplicación web de e-commerce para **Offside Club**, desarrollada con **Angular 
 | Versión Jugador Manga Larga | `$ 65.000` | `$ 45.500` |
 | Camiseta Retro | `$ 65.000` | `$ 45.500` |
 | Short Versión Jugador | `$ 45.000` | `$ 31.500` |
+| Buzo de Entrenamiento | `$ 75.000` | `$ 52.500` |
+| Camperas | `$ 80.000` | `$ 56.000` |
 | Dorsal personalizado y/o Parche | `+ $ 5.000` (único) | — |
 
 - **Stock inmediato:** entrega estimada de **3 a 4 días**.

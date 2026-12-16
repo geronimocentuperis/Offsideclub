@@ -97,6 +97,14 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
                     <dt class="text-neutral-200">Short Versión Jugador</dt>
                     <dd class="font-extrabold text-white">$ 45.000</dd>
                   </div>
+                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
+                    <dt class="text-neutral-200">Buzo de Entrenamiento</dt>
+                    <dd class="font-extrabold text-white">$ 75.000</dd>
+                  </div>
+                  <div class="flex items-center justify-between rounded-xl bg-white/5 px-3.5 py-2.5">
+                    <dt class="text-neutral-200">Camperas</dt>
+                    <dd class="font-extrabold text-white">$ 80.000</dd>
+                  </div>
                   <div class="flex items-center justify-between rounded-xl border border-brand-mint/30 bg-brand-mint/10 px-3.5 py-2.5">
                     <dt class="font-semibold text-brand-mint">Dorsal y/o Parche</dt>
                     <dd class="font-black text-brand-mint">+ $ 5.000</dd>
@@ -128,7 +136,7 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
           </a>
         </div>
 
-        <div class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           @for (cat of categoriasHome; track cat.ruta) {
             <a
               [routerLink]="cat.ruta"
@@ -449,6 +457,8 @@ export class InicioComponent {
     { label: 'Manga Larga', precio: 65000 },
     { label: 'Retro', precio: 65000 },
     { label: 'Short', precio: 45000 },
+    { label: 'Buzo Entren.', precio: 75000 },
+    { label: 'Campera', precio: 80000 },
   ];
 
   protected readonly simLabel = signal('Jugador');
@@ -482,9 +492,21 @@ export class InicioComponent {
     },
     {
       ruta: '/entrenamiento',
-      eyebrow: 'Campo & Abrigo',
+      eyebrow: 'Campo',
       titulo: 'Entrenamiento',
-      descripcion: 'Remeras de entrenamiento, buzos y rompevientos.',
+      descripcion: 'Remeras y shorts de entrenamiento.',
+    },
+    {
+      ruta: '/buzos',
+      eyebrow: 'Abrigo técnico',
+      titulo: 'Buzos de entrenamiento',
+      descripcion: 'Buzos oficiales de entrenamiento ($75.000).',
+    },
+    {
+      ruta: '/camperas',
+      eyebrow: 'Rompevientos & Abrigo',
+      titulo: 'Camperas',
+      descripcion: 'Camperas deportivas y rompevientos ($80.000).',
     },
     {
       ruta: '/retro',

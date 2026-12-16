@@ -77,6 +77,20 @@ import { CarritoService } from '../../../core/services/carrito.service';
                       Entrenamiento
                     </a>
                     <a
+                      routerLink="/buzos"
+                      (click)="menuAbierto.set(false)"
+                      class="rounded-xl px-2.5 py-1.5 text-xs text-neutral-300 hover:bg-white/10 hover:text-brand-mint"
+                    >
+                      Buzos
+                    </a>
+                    <a
+                      routerLink="/camperas"
+                      (click)="menuAbierto.set(false)"
+                      class="rounded-xl px-2.5 py-1.5 text-xs text-neutral-300 hover:bg-white/10 hover:text-brand-mint"
+                    >
+                      Camperas
+                    </a>
+                    <a
                       routerLink="/retro"
                       (click)="menuAbierto.set(false)"
                       class="rounded-xl px-2.5 py-1.5 text-xs text-neutral-300 hover:bg-white/10 hover:text-brand-mint"
