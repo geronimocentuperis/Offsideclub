@@ -16,52 +16,69 @@ interface ParcheOpcion {
   imagen?: string;
 }
 
+const CLUBES_MUNDIAL_25 = new Set([
+  'Real Madrid',
+  'Atlético Madrid',
+  'Manchester City',
+  'Chelsea',
+  'Bayern Múnich',
+  'Borussia Dortmund',
+  'PSG',
+  'Inter de Milán',
+  'Juventus',
+  'Porto',
+  'Benfica',
+  'River Plate',
+  'Boca Juniors',
+  'Flamengo',
+]);
+
 const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
   SELECCIONES: [
-    { nombre: 'Parche Mundial 2026', imagen: 'assets/parches/mundial-2026.jpg' },
+    { nombre: 'Parche Mundial 2026', imagen: 'assets/parches/mundial-2026.png' },
     { nombre: 'Parche Copa América' },
     { nombre: 'Parche Eurocopa' },
     { nombre: 'Parche Eliminatorias' },
   ],
   LIGA_ARGENTINA: [
-    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.jpg' },
-    { nombre: 'Parche Liga Profesional Argentina' },
+    { nombre: 'Parche Liga Profesional Argentina (LPF)', imagen: 'assets/parches/lpf.png' },
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.png' },
   ],
   BRASILEIRAO: [
-    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.jpg' },
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.png' },
     { nombre: 'Parche Brasileirão Serie A' },
   ],
   PREMIER_LEAGUE: [
-    { nombre: 'Parche Premier League', imagen: 'assets/parches/premier.jpg' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Premier League', imagen: 'assets/parches/premier.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
   ],
   LALIGA: [
-    { nombre: 'Parche LaLiga Oficial', imagen: 'assets/parches/laliga.jpg' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche LaLiga Oficial', imagen: 'assets/parches/laliga.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
   ],
   SERIE_A: [
-    { nombre: 'Parche Serie A' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Serie A Enilive', imagen: 'assets/parches/serie-a.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
   ],
   BUNDESLIGA: [
-    { nombre: 'Parche Bundesliga' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Bundesliga', imagen: 'assets/parches/bundesliga.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
   ],
   LIGUE_1: [
     { nombre: 'Parche Ligue 1' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
   ],
   ICONS: [
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche de Liga Oficial' },
   ],
   OTRAS_LIGAS: [
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
     { nombre: 'Parche Europa League' },
     { nombre: 'Parche de Liga Oficial' },
   ],
@@ -509,8 +526,43 @@ export class ProductoDetalleComponent {
   protected readonly zoomOrigin = signal('50% 50%');
 
   protected readonly parchesDisponibles = computed(() => {
-    const liga = this.producto()?.liga ?? 'OTRAS_LIGAS';
-    return PARCHES_POR_LIGA[liga];
+    const prod = this.producto();
+    if (!prod) return [];
+
+    const liga = prod.liga ?? 'OTRAS_LIGAS';
+    const base = [...PARCHES_POR_LIGA[liga]];
+    const esActual = prod.categoria === 'CAMISETAS';
+
+    if (esActual && prod.equipo === 'Argentina') {
+      return [
+        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
+        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
+        ...base,
+      ];
+    }
+
+    if (esActual && prod.equipo === 'España') {
+      return [
+        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
+        ...base,
+      ];
+    }
+
+    if (esActual && prod.equipo === 'Inglaterra') {
+      return [
+        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
+        ...base,
+      ];
+    }
+
+    if (esActual && CLUBES_MUNDIAL_25.has(prod.equipo)) {
+      base.push({
+        nombre: 'Mundial de Clubes 25 USA',
+        imagen: 'assets/parches/mundial-clubes-25.png',
+      });
+    }
+
+    return base;
   });
 
   protected readonly dorsalActivo = computed(() => {
