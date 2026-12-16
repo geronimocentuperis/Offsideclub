@@ -285,7 +285,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               </div>
             }
 
-            @if (prod.categoria === 'CAMISETAS' || prod.categoria === 'RETRO') {
+            @if ((prod.categoria === 'CAMISETAS' || prod.categoria === 'RETRO') && prod.liga !== 'ICONS') {
               <div class="mt-6 space-y-4">
                 @if (prod.variantesDorsal?.length) {
                   <div>
@@ -378,48 +378,46 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                   </div>
                 }
 
-                @if (prod.liga !== 'ICONS') {
-                  <div class="rounded-2xl border border-neutral-200 bg-white p-4">
-                    <p class="mb-2.5 block text-xs font-bold uppercase tracking-wider text-neutral-900">
-                      Parche oficial de competición (incluido en los +$5.000)
-                    </p>
-                    <div class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                <div class="rounded-2xl border border-neutral-200 bg-white p-4">
+                  <p class="mb-2.5 block text-xs font-bold uppercase tracking-wider text-neutral-900">
+                    Parche oficial de competición (incluido en los +$5.000)
+                  </p>
+                  <div class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                    <button
+                      type="button"
+                      (click)="parcheSeleccionado.set('')"
+                      [class]="
+                        parcheSeleccionado() === ''
+                          ? 'flex items-center justify-center rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2.5 text-xs font-bold text-brand-mint'
+                          : 'flex items-center justify-center rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2.5 text-xs font-semibold text-neutral-700 hover:border-neutral-400'
+                      "
+                    >
+                      Sin parche
+                    </button>
+                    @for (p of parchesDisponibles(); track p.nombre) {
                       <button
                         type="button"
-                        (click)="parcheSeleccionado.set('')"
+                        (click)="parcheSeleccionado.set(p.nombre)"
                         [class]="
-                          parcheSeleccionado() === ''
-                            ? 'flex items-center justify-center rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2.5 text-xs font-bold text-brand-mint'
-                            : 'flex items-center justify-center rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2.5 text-xs font-semibold text-neutral-700 hover:border-neutral-400'
+                          parcheSeleccionado() === p.nombre
+                            ? 'flex items-center gap-2 rounded-xl border-2 border-brand-dark bg-brand-dark p-2 text-left text-brand-mint'
+                            : 'flex items-center gap-2 rounded-xl border border-neutral-200 bg-[#F8F8F6] p-2 text-left text-neutral-800 hover:border-neutral-400'
                         "
                       >
-                        Sin parche
+                        @if (p.imagen) {
+                          <img
+                            [src]="p.imagen"
+                            [alt]="p.nombre"
+                            class="h-10 w-10 shrink-0 rounded-lg object-contain"
+                          />
+                        }
+                        <span class="text-[11px] font-semibold leading-tight">
+                          {{ p.nombre }}
+                        </span>
                       </button>
-                      @for (p of parchesDisponibles(); track p.nombre) {
-                        <button
-                          type="button"
-                          (click)="parcheSeleccionado.set(p.nombre)"
-                          [class]="
-                            parcheSeleccionado() === p.nombre
-                              ? 'flex items-center gap-2 rounded-xl border-2 border-brand-dark bg-brand-dark p-2 text-left text-brand-mint'
-                              : 'flex items-center gap-2 rounded-xl border border-neutral-200 bg-[#F8F8F6] p-2 text-left text-neutral-800 hover:border-neutral-400'
-                          "
-                        >
-                          @if (p.imagen) {
-                            <img
-                              [src]="p.imagen"
-                              [alt]="p.nombre"
-                              class="h-10 w-10 shrink-0 rounded-lg object-contain"
-                            />
-                          }
-                          <span class="text-[11px] font-semibold leading-tight">
-                            {{ p.nombre }}
-                          </span>
-                        </button>
-                      }
-                    </div>
+                    }
                   </div>
-                }
+                </div>
               </div>
             }
 
