@@ -2992,32 +2992,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0116",
-    "slug": "camiseta-retro-japon-1998",
-    "nombre": "Camiseta RETRO Japon  1998",
-    "equipo": "Japón",
-    "temporada": "1998",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/8ac9e3b4c1e0.png",
-      "espalda": "assets/stock/8ac9e3b4c1e0.png"
-    },
-    "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
     "id": "stk-0117",
     "slug": "camiseta-retro-lazio-1998",
     "nombre": "Camiseta RETRO Lazio  1998",
@@ -4344,58 +4318,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0168",
-    "slug": "escocia-match-suplente-25-26",
-    "nombre": "Escocia MATCH suplente 25/26",
-    "equipo": "Escocia",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/6e4ddf60e6a0.png",
-      "espalda": "assets/stock/6e4ddf60e6a0.png"
-    },
-    "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0169",
-    "slug": "escocia-match-titular-25-26",
-    "nombre": "Escocia MATCH titular 25/26",
-    "equipo": "Escocia",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/3dbf8fadac39.png",
-      "espalda": "assets/stock/3dbf8fadac39.png"
-    },
-    "stockCantidad": 14,
-    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
-  },
-  {
     "id": "stk-0170",
     "slug": "espana-match-suplente-25-26",
     "nombre": "España MATCH suplente 25/26",
@@ -5200,162 +5122,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     },
     "stockCantidad": 6,
     "descripcionCorta": "Puma · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0201",
-    "slug": "japon-match-suplente-25-26",
-    "nombre": "Japon MATCH suplente 25/26",
-    "equipo": "Japón",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/f91e5d09436a.png",
-      "espalda": "assets/stock/f91e5d09436a.png"
-    },
-    "stockCantidad": 35,
-    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0202",
-    "slug": "japon-suplente-1994",
-    "nombre": "Japon suplente 1994",
-    "equipo": "Japón",
-    "temporada": "1994",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/e499c4051166.png",
-      "espalda": "assets/stock/e499c4051166.png"
-    },
-    "stockCantidad": 1,
-    "descripcionCorta": "Asics · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0203",
-    "slug": "japon-titular-1998",
-    "nombre": "Japon titular 1998",
-    "equipo": "Japón",
-    "temporada": "1998",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/ec96332f7f8d.png",
-      "espalda": "assets/stock/ec96332f7f8d.png"
-    },
-    "stockCantidad": 7,
-    "descripcionCorta": "Asics · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0204",
-    "slug": "japon-titular-2006",
-    "nombre": "Japon titular 2006",
-    "equipo": "Japón",
-    "temporada": "2006",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/e91832768bfa.png",
-      "espalda": "assets/stock/e91832768bfa.png"
-    },
-    "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0205",
-    "slug": "japon-titular-2010",
-    "nombre": "Japon titular 2010",
-    "equipo": "Japón",
-    "temporada": "2010",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/8df7defbf764.png",
-      "espalda": "assets/stock/8df7defbf764.png"
-    },
-    "stockCantidad": 23,
-    "descripcionCorta": "Adidas · Parche mundial 2010 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0206",
-    "slug": "japon-titular-manga-larga-1994",
-    "nombre": "Japon titular manga larga 1994",
-    "equipo": "Japón",
-    "temporada": "1994",
-    "categoria": "RETRO",
-    "liga": "SELECCIONES",
-    "version": "RETRO",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 65000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/2b1383ccb129.png",
-      "espalda": "assets/stock/2b1383ccb129.png"
-    },
-    "stockCantidad": 2,
-    "descripcionCorta": "Asics · Stock inmediato (3 a 4 días)."
   },
   {
     "id": "stk-0207",
@@ -6266,32 +6032,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     },
     "stockCantidad": 17,
     "descripcionCorta": "Adidas · Parche Premier League · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0242",
-    "slug": "peru-match-titular-25-26",
-    "nombre": "Peru MATCH titular 25/26",
-    "equipo": "Perú",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/f6cc128a0b1b.png",
-      "espalda": "assets/stock/f6cc128a0b1b.png"
-    },
-    "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
     "id": "stk-0243",
@@ -7362,39 +7102,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     ]
   },
   {
-    "id": "stk-0279",
-    "slug": "short-japon-match-blanco-25-26",
-    "nombre": "Short Japón MATCH Blanco 25/26",
-    "equipo": "Japón",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/d41b6f36e9cc.png",
-      "espalda": "assets/stock/d41b6f36e9cc.png"
-    },
-    "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
-    "variantesDorsal": [
-      {
-        "dorsal": "N° 7",
-        "imagen": "assets/stock/d41b6f36e9cc.png",
-        "stockCantidad": 3
-      }
-    ]
-  },
-  {
     "id": "stk-0280",
     "slug": "short-liverpool-match-blanco-25-26",
     "nombre": "Short Liverpool MATCH Blanco 25/26",
@@ -8396,58 +8103,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
         "stockCantidad": 6
       }
     ]
-  },
-  {
-    "id": "stk-0312",
-    "slug": "sudafrica-match-suplente-25-26",
-    "nombre": "Sudafrica MATCH suplente 25/26",
-    "equipo": "Sudáfrica",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/fee9bd6e691b.png",
-      "espalda": "assets/stock/fee9bd6e691b.png"
-    },
-    "stockCantidad": 32,
-    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0313",
-    "slug": "sudafrica-match-titular-25-26",
-    "nombre": "Sudafrica MATCH titular 25/26",
-    "equipo": "Sudáfrica",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "SELECCIONES",
-    "version": "JUGADOR",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 60000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "assets/stock/b5cc0403db76.png",
-      "espalda": "assets/stock/b5cc0403db76.png"
-    },
-    "stockCantidad": 13,
-    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
   },
   {
     "id": "stk-0314",
