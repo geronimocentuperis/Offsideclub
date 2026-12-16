@@ -69,6 +69,9 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
           </div>
 
           <div class="lg:col-span-6">
+            <h2 class="mb-3.5 text-lg font-extrabold tracking-wide text-brand-mint sm:text-xl">
+              Te puede interesar...
+            </h2>
             <div class="grid grid-cols-2 gap-3.5">
               @for (prod of destacadasHero(); track prod.id) {
                 <a
