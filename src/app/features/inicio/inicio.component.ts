@@ -418,13 +418,13 @@ export class InicioComponent {
 
   private readonly slugsDestacados = [
     'river-plate-icons-2026',
+    'camiseta-retro-manga-larga-boca-2003',
+    'argentina-match-titular-25-26',
+    'short-2025-26-argentina-match-azul',
     'real-madrid-icons-azul-2026',
     'barcelona-match-titular-26-27',
-    'liverpool-icons-verde-2026',
     'arsenal-match-titular-26-27',
-    'chelsea-match-titular-26-27',
-    'flamengo-match-titular-26-27',
-    'bayern-munich-icons-2026',
+    'liverpool-icons-verde-2026',
   ];
 
   protected readonly destacadasHero = computed(() => {
