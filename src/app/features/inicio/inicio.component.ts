@@ -162,9 +162,9 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
               class="flex items-center gap-3 rounded-2xl border border-brand-mint/40 bg-brand-mint/10 px-3.5 py-3 text-left text-brand-mint transition hover:bg-brand-mint hover:text-brand-dark"
             >
               <img
-                src="assets/parches/mundial-2026.png"
+                src="assets/ligas/selecciones.png"
                 alt="Selecciones"
-                class="h-11 w-11 shrink-0 rounded-xl bg-white p-1 object-contain"
+                class="h-11 w-11 shrink-0 object-contain"
               />
               <div class="min-w-0">
                 <span class="block truncate text-xs font-extrabold uppercase tracking-wider">
@@ -183,7 +183,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
                 <img
                   [src]="liga.imagen"
                   [alt]="liga.titulo"
-                  class="h-11 w-11 shrink-0 rounded-xl bg-white p-1 object-contain"
+                  class="h-11 w-11 shrink-0 object-contain"
                 />
                 <div class="min-w-0">
                   <span class="block truncate text-xs font-extrabold uppercase tracking-wider">
@@ -570,22 +570,15 @@ export class InicioComponent {
     },
   ];
 
-  protected readonly ligasCards = computed(() => {
-    const prodImg = (slug: string, ligaFallback: string) =>
-      this.catalogo.obtenerPorSlug(slug)?.imagenes.frente ||
-      this.catalogo.productos().find((p) => p.liga === ligaFallback && p.imagenes.frente)?.imagenes.frente ||
-      'assets/parches/ucl.png';
-
-    return [
-      { slug: 'liga-argentina', titulo: 'Liga Argentina', subtitulo: 'Argentina', imagen: 'assets/parches/lpf.png' },
-      { slug: 'brasileirao', titulo: 'Brasileirão', subtitulo: 'Brasil', imagen: prodImg('flamengo-match-titular-26-27', 'BRASILEIRAO') },
-      { slug: 'premier-league', titulo: 'Premier League', subtitulo: 'Inglaterra', imagen: 'assets/parches/premier.png' },
-      { slug: 'laliga', titulo: 'LaLiga', subtitulo: 'España', imagen: 'assets/parches/laliga.png' },
-      { slug: 'serie-a', titulo: 'Serie A', subtitulo: 'Italia', imagen: 'assets/parches/serie-a.png' },
-      { slug: 'bundesliga', titulo: 'Bundesliga', subtitulo: 'Alemania', imagen: 'assets/parches/bundesliga.png' },
-      { slug: 'ligue-1', titulo: 'Ligue 1', subtitulo: 'Francia', imagen: prodImg('psg-4ta-20-21', 'LIGUE_1') },
-      { slug: 'icons', titulo: 'Edición ICONS', subtitulo: 'Especiales', imagen: prodImg('river-plate-icons-2026', 'ICONS') },
-      { slug: 'otras-ligas', titulo: 'Otras Ligas', subtitulo: 'Europa', imagen: 'assets/parches/ucl.png' },
-    ];
-  });
+  protected readonly ligasCards = computed(() => [
+    { slug: 'liga-argentina', titulo: 'Liga Argentina', subtitulo: 'Argentina', imagen: 'assets/ligas/liga-argentina.png' },
+    { slug: 'brasileirao', titulo: 'Brasileirão', subtitulo: 'Brasil', imagen: 'assets/ligas/brasileirao.png' },
+    { slug: 'premier-league', titulo: 'Premier League', subtitulo: 'Inglaterra', imagen: 'assets/ligas/premier-league.png' },
+    { slug: 'laliga', titulo: 'LaLiga', subtitulo: 'España', imagen: 'assets/ligas/laliga.png' },
+    { slug: 'serie-a', titulo: 'Serie A', subtitulo: 'Italia', imagen: 'assets/ligas/serie-a.png' },
+    { slug: 'bundesliga', titulo: 'Bundesliga', subtitulo: 'Alemania', imagen: 'assets/ligas/bundesliga.png' },
+    { slug: 'ligue-1', titulo: 'Ligue 1', subtitulo: 'Francia', imagen: 'assets/ligas/ligue-1.png' },
+    { slug: 'icons', titulo: 'Edición ICONS', subtitulo: 'Especiales', imagen: 'assets/ligas/icons.png' },
+    { slug: 'otras-ligas', titulo: 'Otras Ligas', subtitulo: 'Europa', imagen: 'assets/ligas/otras-ligas.png' },
+  ]);
 }
