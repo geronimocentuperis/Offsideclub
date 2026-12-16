@@ -1,11 +1,12 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { combineLatest } from 'rxjs';
 import {
   CategoriaCamiseta,
   LigaClub,
   ModalidadVenta,
+  Talle,
 } from '../../core/models/producto.model';
 import { CatalogoService, FiltrosCatalogo } from '../../core/services/catalogo.service';
 import { FiltrosBarraComponent } from './components/filtros-barra/filtros-barra.component';
@@ -31,6 +32,21 @@ const CATEGORIAS_VALIDAS = new Set<CategoriaCamiseta>([
   'ENTRENAMIENTO',
   'RETRO',
 ]);
+
+const LIGAS_VALIDAS = new Set<LigaClub>([
+  'SELECCIONES',
+  'LIGA_ARGENTINA',
+  'BRASILEIRAO',
+  'PREMIER_LEAGUE',
+  'LALIGA',
+  'SERIE_A',
+  'BUNDESLIGA',
+  'LIGUE_1',
+  'ICONS',
+  'OTRAS_LIGAS',
+]);
+
+const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
 
 @Component({
   selector: 'app-home',
@@ -102,6 +118,7 @@ const CATEGORIAS_VALIDAS = new Set<CategoriaCamiseta>([
 export class HomeComponent {
   private readonly catalogo = inject(CatalogoService);
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
 
   protected readonly tituloPagina = signal('Catálogo');
   protected readonly subtituloPagina = signal('Todas las prendas disponibles');
@@ -115,11 +132,11 @@ export class HomeComponent {
     talle: 'TODOS',
   });
 
+  protected readonly limiteVisible = signal<number>(TAMANO_PAGINA);
+
   protected readonly equiposDisponibles = computed(() =>
     this.catalogo.obtenerEquiposPorLiga(this.filtros().liga)
   );
-
-  protected readonly limiteVisible = signal<number>(TAMANO_PAGINA);
 
   constructor() {
     combineLatest([this.route.data, this.route.params, this.route.queryParams])
@@ -131,22 +148,33 @@ export class HomeComponent {
         const catData = data['categoria'] as CategoriaCamiseta | undefined;
         const catQuery = query['categoria'] as CategoriaCamiseta | undefined;
         const categoria: CategoriaCamiseta | 'TODAS' =
-          catData && CATEGORIAS_VALIDAS.has(catData)
-            ? catData
-            : catQuery && CATEGORIAS_VALIDAS.has(catQuery)
-              ? catQuery
+          catQuery && CATEGORIAS_VALIDAS.has(catQuery)
+            ? catQuery
+            : catData && CATEGORIAS_VALIDAS.has(catData)
+              ? catData
               : 'TODAS';
 
         const ligaData = data['liga'] as LigaClub | undefined;
-        const liga: LigaClub | 'TODAS' = ligaInfo
-          ? ligaInfo.liga
-          : ligaData
-            ? ligaData
-            : 'TODAS';
+        const ligaQuery = query['liga'] as LigaClub | undefined;
+        const liga: LigaClub | 'TODAS' =
+          ligaQuery && LIGAS_VALIDAS.has(ligaQuery)
+            ? ligaQuery
+            : ligaInfo
+              ? ligaInfo.liga
+              : ligaData
+                ? ligaData
+                : 'TODAS';
 
         const modQuery = query['modalidad'] as ModalidadVenta | undefined;
         const modalidad: ModalidadVenta | 'TODAS' =
           modQuery === 'STOCK' || modQuery === 'ENCARGUE' ? modQuery : 'TODAS';
+
+        const talleQuery = query['talle'] as Talle | undefined;
+        const talle: Talle | 'TODOS' =
+          talleQuery && TALLES_VALIDOS.has(talleQuery) ? talleQuery : 'TODOS';
+
+        const equipoQuery = (query['equipo'] as string | undefined) || 'TODOS';
+        const busquedaQuery = (query['q'] as string | undefined) || '';
 
         this.tituloPagina.set(
           ligaInfo ? `Clubes · ${ligaInfo.nombre}` : (data['titulo'] as string) ?? 'Catálogo'
@@ -158,12 +186,12 @@ export class HomeComponent {
         );
 
         this.filtros.set({
-          busqueda: '',
+          busqueda: busquedaQuery,
           categoria,
           liga,
-          equipo: 'TODOS',
+          equipo: equipoQuery,
           modalidad,
-          talle: 'TODOS',
+          talle,
         });
         this.limiteVisible.set(TAMANO_PAGINA);
       });
@@ -184,6 +212,18 @@ export class HomeComponent {
   actualizarFiltros(nuevos: FiltrosCatalogo): void {
     this.filtros.set(nuevos);
     this.limiteVisible.set(TAMANO_PAGINA);
+    this.router.navigate([], {
+      relativeTo: this.route,
+      queryParams: {
+        categoria: nuevos.categoria !== 'TODAS' ? nuevos.categoria : null,
+        liga: nuevos.liga !== 'TODAS' ? nuevos.liga : null,
+        equipo: nuevos.equipo !== 'TODOS' ? nuevos.equipo : null,
+        modalidad: nuevos.modalidad !== 'TODAS' ? nuevos.modalidad : null,
+        talle: nuevos.talle !== 'TODOS' ? nuevos.talle : null,
+        q: nuevos.busqueda.trim() ? nuevos.busqueda.trim() : null,
+      },
+      replaceUrl: true,
+    });
   }
 
   cargarMas(): void {

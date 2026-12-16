@@ -1,3 +1,4 @@
+import { Location } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -72,12 +73,13 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
   imports: [FormsModule, RouterLink, BadgeModalidadComponent, GuiaTallesModalComponent, ArsCurrencyPipe],
   template: `
     <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <a
-        routerLink="/catalogo"
+      <button
+        type="button"
+        (click)="volver()"
         class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-600 hover:text-neutral-900"
       >
         ← Volver al catálogo
-      </a>
+      </button>
 
       @if (producto(); as prod) {
         <div class="mt-8 grid gap-10 lg:grid-cols-12">
@@ -390,6 +392,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 })
 export class ProductoDetalleComponent {
   private readonly route = inject(ActivatedRoute);
+  private readonly location = inject(Location);
   private readonly catalogo = inject(CatalogoService);
   private readonly carrito = inject(CarritoService);
 
@@ -460,6 +463,10 @@ export class ProductoDetalleComponent {
   });
 
   protected readonly montoSaldo = computed(() => this.precioFinal() - this.montoSenia());
+
+  volver(): void {
+    this.location.back();
+  }
 
   esSinDorsal(nombreDorsal: string): boolean {
     return nombreDorsal.toLowerCase().startsWith('sin dorsal');
