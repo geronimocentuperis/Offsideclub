@@ -39,9 +39,9 @@ export class WhatsappService {
 
       return [
         `${idx + 1}. *${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
-        `   - Talle: ${item.talle}${item.version ? ` | Versión: ${item.version}` : ''}${item.dorsal ? ` | Dorsal: ${item.dorsal}` : ''}${item.parche ? ` | ${item.parche}` : ''}`,
-        `   - Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
-        `   - Subtotal prenda: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
+        `\t- Talle: ${item.talle}${item.version ? ` | Versión: ${item.version}` : ''}${item.dorsal ? ` | Dorsal: ${item.dorsal}` : ''}${item.parche ? ` | ${item.parche}` : ''}`,
+        `\t- Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
+        `\t- Subtotal prenda: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
       ].join('\n');
     });
 
@@ -53,50 +53,47 @@ export class WhatsappService {
           ? 'Zárate'
           : 'Campana';
 
-    const lineasEntrega = esEncuentro
-      ? ['*Entrega:* Encuentro sin cargo', `*Localidad:* ${nombreZona}`]
+    const lineaEntrega = esEncuentro
+      ? `\t*Entrega:* Encuentro sin cargo | *Localidad:* ${nombreZona}`
       : [
-          '*Entrega:* Envío a domicilio (fuera de Lima / Zárate / Campana)',
-          `*Destino:* ${data.entrega.localidadDestino || 'A confirmar'}${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
-          data.entrega.direccion ? `*Dirección:* ${data.entrega.direccion}` : null,
-          `*Costo de envío:* ${formatearPesos(data.entrega.costoEnvio)} (incluido en el pago de hoy)`,
-        ].filter((linea): linea is string => Boolean(linea));
+          `\t*Entrega:* Envío a domicilio | *Destino:* ${data.entrega.localidadDestino || 'A confirmar'}${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
+          data.entrega.direccion ? `\t*Dirección:* ${data.entrega.direccion}` : null,
+          `\t*Costo de envío:* ${formatearPesos(data.entrega.costoEnvio)} (incluido en el pago de hoy)`,
+        ]
+          .filter((linea): linea is string => Boolean(linea))
+          .join('\n');
+
+    const envioTexto =
+      data.entrega.costoEnvio > 0
+        ? formatearPesos(data.entrega.costoEnvio)
+        : '$0 (Encuentro)';
 
     const lineasResumen = [
-      `*Total prendas:* ${formatearPesos(totalPrendas)}`,
-      `*Seña de prendas:* ${formatearPesos(totalSenias)}`,
-      data.entrega.costoEnvio > 0
-        ? `*Envío a domicilio:* ${formatearPesos(data.entrega.costoEnvio)}`
-        : '*Envío:* $0 (Encuentro)',
-      `*TOTAL A TRANSFERIR HOY:* ${formatearPesos(totalHoy)}`,
-      `*Saldo restante pendiente:* ${formatearPesos(totalSaldoPendiente)}`,
+      `\t*Total prendas:* ${formatearPesos(totalPrendas)} | *Seña de prendas:* ${formatearPesos(totalSenias)} | *Envío:* ${envioTexto}`,
+      `\t*TOTAL A TRANSFERIR HOY:* ${formatearPesos(totalHoy)} | *Saldo restante pendiente:* ${formatearPesos(totalSaldoPendiente)}`,
     ];
 
     const bloques = [
       encabezado,
-      '',
       '*DETALLE:*',
       lineasItems.join('\n'),
-      '',
       '*ENTREGA:*',
-      lineasEntrega.join('\n'),
-      '',
+      lineaEntrega,
       '*RESUMEN DE VALORES:*',
       lineasResumen.join('\n'),
     ];
 
     if (tieneEncargue) {
       bloques.push(
-        '',
         '_Nota: Entiendo que las prendas por encargue tienen tiempo estimado de demora y que el plazo corre al acreditar la seña._'
       );
     }
 
     if (data.notaCliente?.trim()) {
-      bloques.push('', `*Comentario / Consulta:* ${data.notaCliente.trim()}`);
+      bloques.push(`*Comentario / Consulta:* ${data.notaCliente.trim()}`);
     }
 
-    bloques.push('', 'Quedo atento para coordinar el pago y el comprobante.');
+    bloques.push('Quedo atento para coordinar el pago y el comprobante.');
 
     return bloques.join('\n');
   }
