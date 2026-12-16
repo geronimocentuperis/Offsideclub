@@ -16,8 +16,8 @@ export const PRODUCTOS_ENCARGUE_DESTACADOS: Producto[] = [
     porcentajeSenia: 70,
     tallesDisponibles: ['S', 'M', 'L', 'XL'],
     imagenes: {
-      frente: 'assets/encargue/river-25-26-frente.jpg',
-      espalda: 'assets/encargue/river-25-26-frente.jpg',
+      frente: '',
+      espalda: '',
     },
     destacado: true,
     descripcionCorta: 'Versión Jugador · Por encargue con dorsal personalizado y parches Copa Libertadores / Liga Argentina.',
@@ -37,8 +37,8 @@ export const PRODUCTOS_ENCARGUE_DESTACADOS: Producto[] = [
     porcentajeSenia: 70,
     tallesDisponibles: ['S', 'M', 'L', 'XL'],
     imagenes: {
-      frente: 'assets/encargue/boca-25-26-frente.jpg',
-      espalda: 'assets/encargue/boca-25-26-frente.jpg',
+      frente: '',
+      espalda: '',
     },
     destacado: true,
     descripcionCorta: 'Versión Jugador · Por encargue con dorsal personalizado y parches Copa Libertadores / Liga Argentina.',
