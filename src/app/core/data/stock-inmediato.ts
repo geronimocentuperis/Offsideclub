@@ -6391,8 +6391,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17895841208692cca83df26d743f9b333f5c2f4df1.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895841208692cca83df26d743f9b333f5c2f4df1.jpeg"
+      "frente": "assets/stock/psg-4ta-20-21.jpg",
+      "espalda": "assets/stock/psg-4ta-20-21.jpg"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
