@@ -10,8 +10,7 @@ const formatearPesos = (valor: number): string =>
 
 @Injectable({ providedIn: 'root' })
 export class WhatsappService {
-  // Reemplazar con tu número real en formato internacional sin "+" ni espacios (ej: 5493489123456)
-  readonly NUMERO_TIENDA = '5493489000000';
+  readonly NUMERO_TIENDA = '5493487391400';
 
   construirMensaje(data: CheckoutPayload): string {
     const totalPrendas = data.items.reduce(
@@ -39,9 +38,9 @@ export class WhatsappService {
 
       return [
         `${idx + 1}. *${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
-        `\t- Talle: ${item.talle}${item.version ? ` | Versión: ${item.version}` : ''}${item.dorsal ? ` | Dorsal: ${item.dorsal}` : ''}${item.parche ? ` | ${item.parche}` : ''}`,
-        `\t- Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
-        `\t- Subtotal prenda: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
+        `    - Talle: ${item.talle}${item.version ? ` | Versión: ${item.version}` : ''}${item.dorsal ? ` | Dorsal: ${item.dorsal}` : ''}${item.parche ? ` | ${item.parche}` : ''}`,
+        `    - Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
+        `    - Subtotal prenda: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
       ].join('\n');
     });
 
@@ -54,11 +53,11 @@ export class WhatsappService {
           : 'Campana';
 
     const lineaEntrega = esEncuentro
-      ? `\t*Entrega:* Encuentro sin cargo | *Localidad:* ${nombreZona}`
+      ? `    *Entrega:* Encuentro sin cargo | *Localidad:* ${nombreZona}`
       : [
-          `\t*Entrega:* Envío a domicilio | *Destino:* ${data.entrega.localidadDestino || 'A confirmar'}${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
-          data.entrega.direccion ? `\t*Dirección:* ${data.entrega.direccion}` : null,
-          `\t*Costo de envío:* ${formatearPesos(data.entrega.costoEnvio)} (incluido en el pago de hoy)`,
+          `    *Entrega:* Envío a domicilio | *Destino:* ${data.entrega.localidadDestino || 'A confirmar'}${data.entrega.codigoPostal ? ` (CP ${data.entrega.codigoPostal})` : ''}`,
+          data.entrega.direccion ? `    *Dirección:* ${data.entrega.direccion}` : null,
+          `    *Costo de envío:* ${formatearPesos(data.entrega.costoEnvio)} (incluido en el pago de hoy)`,
         ]
           .filter((linea): linea is string => Boolean(linea))
           .join('\n');
@@ -69,8 +68,8 @@ export class WhatsappService {
         : '$0 (Encuentro)';
 
     const lineasResumen = [
-      `\t*Total prendas:* ${formatearPesos(totalPrendas)} | *Seña de prendas:* ${formatearPesos(totalSenias)} | *Envío:* ${envioTexto}`,
-      `\t*TOTAL A TRANSFERIR HOY:* ${formatearPesos(totalHoy)} | *Saldo restante pendiente:* ${formatearPesos(totalSaldoPendiente)}`,
+      `    *Total prendas:* ${formatearPesos(totalPrendas)} | *Seña de prendas:* ${formatearPesos(totalSenias)} | *Envío:* ${envioTexto}`,
+      `    *TOTAL A TRANSFERIR HOY:* ${formatearPesos(totalHoy)} | *Saldo restante pendiente:* ${formatearPesos(totalSaldoPendiente)}`,
     ];
 
     const bloques = [
