@@ -1,0 +1,505 @@
+import { Component, computed, inject, signal } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { LigaClub, Talle, VarianteDorsal } from '../../core/models/producto.model';
+import { CarritoService } from '../../core/services/carrito.service';
+import { CatalogoService } from '../../core/services/catalogo.service';
+import { BadgeModalidadComponent } from '../../shared/components/badge-modalidad/badge-modalidad.component';
+import { GuiaTallesModalComponent } from '../../shared/components/guia-talles-modal/guia-talles-modal.component';
+import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
+
+const ADICIONAL_PERSONALIZACION = 5000;
+
+interface ParcheOpcion {
+  nombre: string;
+  imagen?: string;
+}
+
+const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
+  SELECCIONES: [
+    { nombre: 'Parche Mundial 2026', imagen: 'assets/parches/mundial-2026.jpg' },
+    { nombre: 'Parche Copa América' },
+    { nombre: 'Parche Eurocopa' },
+    { nombre: 'Parche Eliminatorias' },
+  ],
+  LIGA_ARGENTINA: [
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.jpg' },
+    { nombre: 'Parche Liga Profesional Argentina' },
+  ],
+  BRASILEIRAO: [
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.jpg' },
+    { nombre: 'Parche Brasileirão Serie A' },
+  ],
+  PREMIER_LEAGUE: [
+    { nombre: 'Parche Premier League', imagen: 'assets/parches/premier.jpg' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+  ],
+  LALIGA: [
+    { nombre: 'Parche LaLiga Oficial', imagen: 'assets/parches/laliga.jpg' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+  ],
+  SERIE_A: [
+    { nombre: 'Parche Serie A' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+  ],
+  BUNDESLIGA: [
+    { nombre: 'Parche Bundesliga' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+  ],
+  LIGUE_1: [
+    { nombre: 'Parche Ligue 1' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+  ],
+  ICONS: [
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche de Liga Oficial' },
+  ],
+  OTRAS_LIGAS: [
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.jpg' },
+    { nombre: 'Parche Europa League' },
+    { nombre: 'Parche de Liga Oficial' },
+  ],
+};
+
+@Component({
+  selector: 'app-producto-detalle',
+  standalone: true,
+  imports: [FormsModule, RouterLink, BadgeModalidadComponent, GuiaTallesModalComponent, ArsCurrencyPipe],
+  template: `
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <a
+        routerLink="/catalogo"
+        class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-600 hover:text-neutral-900"
+      >
+        ← Volver al catálogo
+      </a>
+
+      @if (producto(); as prod) {
+        <div class="mt-8 grid gap-10 lg:grid-cols-12">
+          <div class="space-y-4 lg:col-span-6">
+            <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-white">
+              @if (!imagenConError() && imagenActiva()) {
+                <img
+                  [src]="imagenActiva()"
+                  [alt]="prod.nombre"
+                  (error)="imagenConError.set(true)"
+                  class="h-full w-full object-cover"
+                />
+              } @else {
+                <div class="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-brand-dark via-brand-surface to-neutral-900 p-8 text-center">
+                  <span class="text-xs font-bold uppercase tracking-[0.22em] text-brand-mint">
+                    {{ prod.equipo }} · {{ prod.temporada }}
+                  </span>
+                  <span class="mt-2 text-2xl font-black text-white">{{ prod.nombre }}</span>
+                  <span class="mt-2 text-xs text-neutral-400">
+                    Consultá fotos reales por WhatsApp
+                  </span>
+                </div>
+              }
+            </div>
+
+            @if (prod.variantesDorsal?.length) {
+              <div class="grid grid-cols-4 gap-2.5 sm:grid-cols-5">
+                @for (variante of prod.variantesDorsal!; track variante.dorsal) {
+                  <button
+                    type="button"
+                    (click)="seleccionarDorsal(variante)"
+                    [class]="
+                      !usarDorsalCustom() && dorsalActivo()?.dorsal === variante.dorsal
+                        ? 'overflow-hidden rounded-xl border-2 border-brand-dark bg-white p-1 text-left'
+                        : 'overflow-hidden rounded-xl border border-neutral-200 bg-white p-1 text-left opacity-80 hover:opacity-100'
+                    "
+                  >
+                    <img
+                      [src]="variante.imagen"
+                      [alt]="variante.dorsal"
+                      class="aspect-square w-full rounded-lg object-cover"
+                    />
+                    <span class="mt-1 block truncate px-0.5 text-[10px] font-semibold text-neutral-800">
+                      {{ variante.dorsal }}
+                    </span>
+                  </button>
+                }
+              </div>
+            } @else if (galeria().length > 1) {
+              <div class="flex gap-3">
+                @for (img of galeria(); track img.label) {
+                  <button
+                    type="button"
+                    (click)="seleccionarImagen(img.url)"
+                    [class]="
+                      imagenActiva() === img.url
+                        ? 'rounded-xl border-2 border-neutral-900 bg-white px-4 py-2 text-xs font-semibold text-neutral-900'
+                        : 'rounded-xl border border-neutral-200 bg-white px-4 py-2 text-xs font-medium text-neutral-600 hover:border-neutral-400'
+                    "
+                  >
+                    {{ img.label }}
+                  </button>
+                }
+              </div>
+            }
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="flex flex-wrap items-center gap-3">
+              <app-badge-modalidad [modalidad]="prod.modalidad" [demora]="prod.demoraEstimada" />
+              <span class="text-xs font-semibold uppercase tracking-wider text-neutral-500">
+                Versión {{ prod.version === 'MANGA_LARGA' ? 'MANGA LARGA' : prod.version }} · {{ prod.temporada }}
+              </span>
+            </div>
+
+            <h1 class="mt-4 text-3xl font-black tracking-tight text-neutral-900 sm:text-4xl">
+              {{ prod.nombre }}
+            </h1>
+            <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+              {{ prod.descripcionCorta }}
+            </p>
+
+            <div class="mt-6 rounded-2xl border border-neutral-200 bg-white p-5">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs uppercase tracking-wider text-neutral-500">Precio final</span>
+                <span class="text-2xl font-black text-neutral-900">{{ precioFinal() | arsCurrency }}</span>
+              </div>
+              @if (adicionalTotal() > 0) {
+                <p class="mt-1 text-right text-[11px] text-brand-teal">
+                  Base {{ prod.precio | arsCurrency }} + Dorsal y/o Parche {{ adicionalTotal() | arsCurrency }}
+                </p>
+              }
+              <div class="mt-3 flex items-center justify-between border-t border-neutral-100 pt-3 text-sm">
+                <span class="text-neutral-600">Seña para reservar ({{ prod.porcentajeSenia }}%)</span>
+                <span class="font-bold text-neutral-900">{{ montoSenia() | arsCurrency }}</span>
+              </div>
+              <div class="mt-1.5 flex items-center justify-between text-sm">
+                <span class="text-neutral-600">Saldo restante al entregar</span>
+                <span class="font-medium text-neutral-700">{{ montoSaldo() | arsCurrency }}</span>
+              </div>
+              @if (prod.modalidad === 'ENCARGUE') {
+                <p class="mt-3 rounded-xl bg-amber-50 p-3 text-xs text-amber-900">
+                  Esta prenda es <strong>por encargue</strong> ({{ prod.demoraEstimada ?? '10 a 15 días hábiles' }}).
+                  El plazo comienza una vez acreditada la seña.
+                </p>
+              }
+            </div>
+
+            @if (prod.categoria !== 'SHORTS') {
+              <div class="mt-6 space-y-4">
+                @if (prod.variantesDorsal?.length) {
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs font-bold uppercase tracking-[0.16em] text-neutral-900">
+                        Dorsal disponible o personalizado (+$5.000 dorsal y/o parche)
+                      </span>
+                      @if (!usarDorsalCustom() && dorsalActivo()?.stockCantidad) {
+                        <span class="text-xs text-neutral-500">
+                          {{ dorsalActivo()!.stockCantidad }} en stock
+                        </span>
+                      }
+                    </div>
+
+                    <div class="mt-3 flex flex-wrap gap-2">
+                      @for (variante of prod.variantesDorsal!; track variante.dorsal) {
+                        <button
+                          type="button"
+                          (click)="seleccionarDorsal(variante)"
+                          [class]="
+                            !usarDorsalCustom() && dorsalActivo()?.dorsal === variante.dorsal
+                              ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3.5 py-2 text-xs font-bold text-brand-mint'
+                              : 'rounded-xl border border-neutral-300 bg-white px-3.5 py-2 text-xs font-semibold text-neutral-800 hover:border-brand-dark'
+                          "
+                        >
+                          {{ variante.dorsal }}
+                        </button>
+                      }
+                      <button
+                        type="button"
+                        (click)="activarDorsalCustom()"
+                        [class]="
+                          usarDorsalCustom()
+                            ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3.5 py-2 text-xs font-bold text-brand-mint'
+                            : 'rounded-xl border border-dashed border-neutral-400 bg-white px-3.5 py-2 text-xs font-semibold text-neutral-800 hover:border-brand-dark'
+                        "
+                      >
+                        + Dorsal personalizado
+                      </button>
+                    </div>
+                  </div>
+                } @else {
+                  <div class="rounded-2xl border border-neutral-200 bg-white p-4">
+                    <label class="flex cursor-pointer items-center justify-between gap-3">
+                      <div>
+                        <span class="block text-xs font-bold uppercase tracking-wider text-neutral-900">
+                          Agregar dorsal personalizado
+                        </span>
+                        <span class="text-[11px] text-neutral-500">
+                          Tipografía oficial de la temporada (+$5.000 dorsal y/o parche)
+                        </span>
+                      </div>
+                      <input
+                        type="checkbox"
+                        [ngModel]="usarDorsalCustom()"
+                        (ngModelChange)="usarDorsalCustom.set($event)"
+                        class="h-4 w-4 accent-brand-dark"
+                      />
+                    </label>
+                  </div>
+                }
+
+                @if (usarDorsalCustom()) {
+                  <div class="rounded-2xl border border-neutral-200 bg-white p-4">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                      Personalizá tu dorsal (estilo JerseyFut)
+                    </p>
+                    <div class="mt-2.5 grid gap-2.5 sm:grid-cols-3">
+                      <input
+                        type="text"
+                        maxlength="12"
+                        [ngModel]="dorsalNombreCustom()"
+                        (ngModelChange)="dorsalNombreCustom.set($event)"
+                        placeholder="Nombre (máx. 12 letras)"
+                        class="rounded-xl border border-neutral-300 px-3 py-2 text-xs uppercase focus:border-brand-teal focus:outline-none sm:col-span-2"
+                      />
+                      <input
+                        type="number"
+                        min="0"
+                        max="99"
+                        [ngModel]="dorsalNumeroCustom()"
+                        (ngModelChange)="dorsalNumeroCustom.set($event)"
+                        placeholder="N° (00-99)"
+                        class="rounded-xl border border-neutral-300 px-3 py-2 text-xs focus:border-brand-teal focus:outline-none"
+                      />
+                    </div>
+                    <p class="mt-2 text-[11px] text-neutral-500">
+                      Solo letras estándar y número entre 00 y 99. En prendas personalizadas no se admiten cambios por error de talle o texto.
+                    </p>
+                  </div>
+                }
+
+                <div class="rounded-2xl border border-neutral-200 bg-white p-4">
+                  <p class="mb-2.5 block text-xs font-bold uppercase tracking-wider text-neutral-900">
+                    Parche oficial de competición (incluido en los +$5.000)
+                  </p>
+                  <div class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                    <button
+                      type="button"
+                      (click)="parcheSeleccionado.set('')"
+                      [class]="
+                        parcheSeleccionado() === ''
+                          ? 'flex items-center justify-center rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2.5 text-xs font-bold text-brand-mint'
+                          : 'flex items-center justify-center rounded-xl border border-neutral-200 bg-[#F8F8F6] px-3 py-2.5 text-xs font-semibold text-neutral-700 hover:border-neutral-400'
+                      "
+                    >
+                      Sin parche
+                    </button>
+                    @for (p of parchesDisponibles(); track p.nombre) {
+                      <button
+                        type="button"
+                        (click)="parcheSeleccionado.set(p.nombre)"
+                        [class]="
+                          parcheSeleccionado() === p.nombre
+                            ? 'flex items-center gap-2 rounded-xl border-2 border-brand-dark bg-brand-dark p-2 text-left text-brand-mint'
+                            : 'flex items-center gap-2 rounded-xl border border-neutral-200 bg-[#F8F8F6] p-2 text-left text-neutral-800 hover:border-neutral-400'
+                        "
+                      >
+                        @if (p.imagen) {
+                          <img
+                            [src]="p.imagen"
+                            [alt]="p.nombre"
+                            class="h-10 w-10 shrink-0 rounded-lg object-contain"
+                          />
+                        }
+                        <span class="text-[11px] font-semibold leading-tight">
+                          {{ p.nombre }}
+                        </span>
+                      </button>
+                    }
+                  </div>
+                </div>
+              </div>
+            }
+
+            <div class="mt-6">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-[0.16em] text-neutral-900">
+                  Elegí tu talle
+                </span>
+                <button
+                  type="button"
+                  (click)="mostrarGuiaTalles.set(true)"
+                  class="text-xs font-semibold text-brand-teal underline underline-offset-4 hover:text-brand-dark"
+                >
+                  Ver guía de talles ({{ prod.version === 'MANGA_LARGA' ? 'Jugador / ML' : prod.version }})
+                </button>
+              </div>
+
+              <div class="mt-3 flex flex-wrap gap-2.5">
+                @for (talle of prod.tallesDisponibles; track talle) {
+                  <button
+                    type="button"
+                    (click)="talleSeleccionado.set(talle)"
+                    [class]="
+                      talleSeleccionado() === talle
+                        ? 'h-11 min-w-[48px] rounded-xl border-2 border-brand-dark bg-brand-dark px-4 text-sm font-bold text-brand-mint'
+                        : 'h-11 min-w-[48px] rounded-xl border border-neutral-300 bg-white px-4 text-sm font-semibold text-neutral-800 hover:border-brand-dark'
+                    "
+                  >
+                    {{ talle }}
+                  </button>
+                }
+              </div>
+            </div>
+
+            <button
+              type="button"
+              [disabled]="!talleSeleccionado()"
+              (click)="agregarAlCarrito()"
+              class="mt-8 w-full rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-6 py-4 text-xs font-bold uppercase tracking-[0.2em] text-brand-dark transition hover:opacity-90 disabled:cursor-not-allowed disabled:bg-none disabled:bg-neutral-300 disabled:text-neutral-500"
+            >
+              @if (talleSeleccionado()) {
+                Agregar al pedido · {{ precioFinal() | arsCurrency }}
+              } @else {
+                Seleccioná un talle para continuar
+              }
+            </button>
+          </div>
+        </div>
+      } @else {
+        <div class="mt-12 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
+          <p class="text-base font-bold text-neutral-900">No encontramos esa camiseta.</p>
+          <a
+            routerLink="/catalogo"
+            class="mt-4 inline-block rounded-full bg-brand-dark px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-brand-mint"
+          >
+            Volver al catálogo
+          </a>
+        </div>
+      }
+    </div>
+
+    @if (mostrarGuiaTalles() && producto()) {
+      <app-guia-talles-modal
+        [versionInicial]="producto()!.version"
+        (cerrar)="mostrarGuiaTalles.set(false)"
+      />
+    }
+  `,
+})
+export class ProductoDetalleComponent {
+  private readonly route = inject(ActivatedRoute);
+  private readonly catalogo = inject(CatalogoService);
+  private readonly carrito = inject(CarritoService);
+
+  private readonly slug = this.route.snapshot.paramMap.get('slug') ?? '';
+  protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug));
+
+  protected readonly talleSeleccionado = signal<Talle | null>(null);
+  protected readonly dorsalSeleccionado = signal<VarianteDorsal | null>(null);
+  protected readonly usarDorsalCustom = signal(false);
+  protected readonly dorsalNombreCustom = signal('');
+  protected readonly dorsalNumeroCustom = signal<number | null>(null);
+  protected readonly parcheSeleccionado = signal('');
+  protected readonly mostrarGuiaTalles = signal(false);
+  protected readonly imagenConError = signal(false);
+  protected readonly imagenPersonalizada = signal<string | null>(null);
+
+  protected readonly parchesDisponibles = computed(() => {
+    const liga = this.producto()?.liga ?? 'OTRAS_LIGAS';
+    return PARCHES_POR_LIGA[liga];
+  });
+
+  protected readonly dorsalActivo = computed(() => {
+    const seleccionado = this.dorsalSeleccionado();
+    if (seleccionado) return seleccionado;
+    return this.producto()?.variantesDorsal?.[0] ?? null;
+  });
+
+  protected readonly galeria = computed(() => {
+    const prod = this.producto();
+    if (!prod) return [];
+    const items = [{ label: 'Frente', url: prod.imagenes.frente }];
+    if (prod.imagenes.espalda && prod.imagenes.espalda !== prod.imagenes.frente) {
+      items.push({ label: 'Espalda', url: prod.imagenes.espalda });
+    }
+    if (prod.imagenes.detalle && prod.imagenes.detalle !== prod.imagenes.frente) {
+      items.push({ label: 'Detalle', url: prod.imagenes.detalle });
+    }
+    return items;
+  });
+
+  protected readonly imagenActiva = computed(
+    () =>
+      this.imagenPersonalizada() ??
+      this.dorsalActivo()?.imagen ??
+      this.producto()?.imagenes.frente ??
+      ''
+  );
+
+  protected readonly adicionalTotal = computed(() => {
+    const dorsal = this.dorsalActivo();
+    const tieneDorsal =
+      this.usarDorsalCustom() ||
+      (dorsal !== null && !this.esSinDorsal(dorsal.dorsal));
+    const tieneParche = Boolean(this.parcheSeleccionado());
+    return tieneDorsal || tieneParche ? ADICIONAL_PERSONALIZACION : 0;
+  });
+
+  protected readonly precioFinal = computed(() => {
+    const prod = this.producto();
+    if (!prod) return 0;
+    return prod.precio + this.adicionalTotal();
+  });
+
+  protected readonly montoSenia = computed(() => {
+    const prod = this.producto();
+    if (!prod) return 0;
+    return Math.round((this.precioFinal() * prod.porcentajeSenia) / 100);
+  });
+
+  protected readonly montoSaldo = computed(() => this.precioFinal() - this.montoSenia());
+
+  esSinDorsal(nombreDorsal: string): boolean {
+    return nombreDorsal.toLowerCase().startsWith('sin dorsal');
+  }
+
+  seleccionarDorsal(variante: VarianteDorsal): void {
+    this.imagenConError.set(false);
+    this.usarDorsalCustom.set(false);
+    this.dorsalSeleccionado.set(variante);
+    this.imagenPersonalizada.set(variante.imagen);
+  }
+
+  activarDorsalCustom(): void {
+    this.usarDorsalCustom.set(true);
+  }
+
+  seleccionarImagen(url: string): void {
+    this.imagenConError.set(false);
+    this.imagenPersonalizada.set(url);
+  }
+
+  agregarAlCarrito(): void {
+    const prod = this.producto();
+    const talle = this.talleSeleccionado();
+    if (!prod || !talle) return;
+
+    let dorsalFinal: string | undefined;
+    if (this.usarDorsalCustom()) {
+      const nom = this.dorsalNombreCustom().trim().toUpperCase();
+      const num = this.dorsalNumeroCustom();
+      dorsalFinal = [nom, num !== null ? String(num) : ''].filter(Boolean).join(' ') || 'Personalizado';
+    } else if (this.dorsalActivo()) {
+      dorsalFinal = this.dorsalActivo()!.dorsal;
+    }
+
+    this.carrito.agregarProducto(prod, talle, {
+      dorsal: dorsalFinal,
+      parche: this.parcheSeleccionado() || undefined,
+      precioUnitario: this.precioFinal(),
+      imagenOverride: !this.usarDorsalCustom() ? this.dorsalActivo()?.imagen : undefined,
+    });
+  }
+}
