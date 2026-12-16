@@ -185,7 +185,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               }
             </div>
 
-            @if (prod.categoria !== 'SHORTS') {
+            @if (prod.categoria === 'CAMISETAS' || prod.categoria === 'RETRO') {
               <div class="mt-6 space-y-4">
                 @if (prod.variantesDorsal?.length) {
                   <div>
