@@ -45,9 +45,11 @@ export class WhatsappService {
         .join(' | ');
 
       const prefijo = variosItems ? `${idx + 1}. ` : '';
+      const mostrarTemporada =
+        item.temporada && !item.nombre.toLowerCase().includes(item.temporada.toLowerCase());
 
       return [
-        `${prefijo}*${item.nombre}*${item.temporada ? ` (${item.temporada})` : ''}`,
+        `${prefijo}*${item.nombre}*${mostrarTemporada ? ` (${item.temporada})` : ''}`,
         `• Talle: ${item.talle} | ${item.version}${extras ? ` | ${extras}` : ''}`,
         `• Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
         `• Subtotal: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña 70%: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
