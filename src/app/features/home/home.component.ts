@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, OnDestroy, computed, effect, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { combineLatest } from 'rxjs';
@@ -9,6 +9,7 @@ import {
   Talle,
 } from '../../core/models/producto.model';
 import { CatalogoService, FiltrosCatalogo } from '../../core/services/catalogo.service';
+import { NavegacionService } from '../../core/services/navegacion.service';
 import { FiltrosBarraComponent } from './components/filtros-barra/filtros-barra.component';
 import { ProductoCardComponent } from './components/producto-card/producto-card.component';
 
@@ -117,8 +118,9 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
     </section>
   `,
 })
-export class HomeComponent {
+export class HomeComponent implements OnDestroy {
   private readonly catalogo = inject(CatalogoService);
+  private readonly navegacion = inject(NavegacionService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
 
@@ -141,6 +143,10 @@ export class HomeComponent {
   );
 
   constructor() {
+    let restauracion = this.navegacion.consumirRestauracion();
+
+    effect(() => this.navegacion.registrar(this, this.limiteVisible()));
+
     combineLatest([this.route.data, this.route.params, this.route.queryParams])
       .pipe(takeUntilDestroyed())
       .subscribe(([data, params, query]) => {
@@ -195,8 +201,29 @@ export class HomeComponent {
           modalidad,
           talle,
         });
-        this.limiteVisible.set(TAMANO_PAGINA);
+        this.limiteVisible.set(restauracion?.limite ?? TAMANO_PAGINA);
+        if (restauracion) {
+          this.restaurarScroll(restauracion.scrollY);
+          restauracion = null;
+        }
       });
+  }
+
+  ngOnDestroy(): void {
+    this.navegacion.liberar(this);
+  }
+
+  /** Reintenta hasta que la lista renderizada sea lo bastante alta para llegar a la posición guardada. */
+  private restaurarScroll(y: number): void {
+    let intentos = 0;
+    const intentar = () => {
+      window.scrollTo(0, y);
+      intentos++;
+      if (Math.abs(window.scrollY - y) > 4 && intentos < 40) {
+        requestAnimationFrame(intentar);
+      }
+    };
+    requestAnimationFrame(intentar);
   }
 
   protected readonly productosFiltrados = computed(() =>
