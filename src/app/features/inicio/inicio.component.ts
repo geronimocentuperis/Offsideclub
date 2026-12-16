@@ -420,7 +420,7 @@ export class InicioComponent {
     'river-plate-icons-2026',
     'camiseta-retro-manga-larga-boca-2003',
     'argentina-match-titular-25-26',
-    'short-2025-26-argentina-match-azul',
+    'short-argentina-match-azul-25-26',
     'real-madrid-icons-azul-2026',
     'barcelona-match-titular-26-27',
     'arsenal-match-titular-26-27',

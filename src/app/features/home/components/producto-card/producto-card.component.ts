@@ -52,7 +52,8 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
           </a>
           @if (producto().variantesDorsal?.length) {
             <p class="mt-1 text-[11px] font-medium text-brand-teal">
-              {{ producto().variantesDorsal!.length }} opciones de dorsal disponibles
+              {{ producto().variantesDorsal!.length }}
+              {{ producto().categoria === 'SHORTS' ? 'números disponibles' : 'opciones de dorsal disponibles' }}
             </p>
           }
         </div>

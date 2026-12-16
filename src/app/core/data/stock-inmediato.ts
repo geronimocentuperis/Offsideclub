@@ -6867,112 +6867,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
   },
   {
     "id": "stk-0265",
-    "slug": "short-2025-26-alemania-match-blanco",
-    "nombre": "Short 2025/26 Alemania MATCH Blanco",
-    "equipo": "Alemania",
-    "temporada": "2025",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg"
-    },
-    "stockCantidad": 45,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0266",
-    "slug": "short-2025-26-argentina-match-azul",
-    "nombre": "Short 2025/26 Argentina MATCH Azul",
-    "equipo": "Argentina",
-    "temporada": "2025",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg"
-    },
-    "stockCantidad": 59,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0267",
-    "slug": "short-2025-26-argentina-match-blanco",
-    "nombre": "Short 2025/26 Argentina MATCH Blanco",
-    "equipo": "Argentina",
-    "temporada": "2025",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg"
-    },
-    "stockCantidad": 35,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0268",
-    "slug": "short-2025-26-colombia-match-blanco",
-    "nombre": "Short 2025/26 Colombia MATCH Blanco",
-    "equipo": "Colombia",
-    "temporada": "2025",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg"
-    },
-    "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0269",
-    "slug": "short-alemania-match-blanco-25-26-17",
-    "nombre": "Short Alemania MATCH blanco 25/26 17",
+    "slug": "short-alemania-match-blanco-25-26",
+    "nombre": "Short Alemania MATCH Blanco 25/26",
     "equipo": "Alemania",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -6992,13 +6888,164 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415100111b78ba58e5010ef4dfbd5c6dfde545.jpeg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415100111b78ba58e5010ef4dfbd5c6dfde545.jpeg"
     },
-    "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 54,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 17",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415100111b78ba58e5010ef4dfbd5c6dfde545.jpeg",
+        "stockCantidad": 9
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg",
+        "stockCantidad": 45
+      }
+    ]
   },
   {
-    "id": "stk-0270",
-    "slug": "short-alemania-match-negro-25-26-11",
-    "nombre": "Short Alemania MATCH negro 25/26 11",
+    "id": "stk-0266",
+    "slug": "short-argentina-match-azul-25-26",
+    "nombre": "Short Argentina MATCH Azul 25/26",
+    "equipo": "Argentina",
+    "temporada": "25/26",
+    "categoria": "SHORTS",
+    "liga": "SELECCIONES",
+    "version": "SHORT",
+    "modalidad": "STOCK",
+    "demoraEstimada": "3 a 4 días",
+    "precio": 45000,
+    "porcentajeSenia": 70,
+    "tallesDisponibles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": {
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg"
+    },
+    "stockCantidad": 95,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 13",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg",
+        "stockCantidad": 15
+      },
+      {
+        "dorsal": "N° 22",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178941481953897c3ccb2463c008f9841d2433eee0.jpeg",
+        "stockCantidad": 5
+      },
+      {
+        "dorsal": "N° 9",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894148984a169db48ca9fb54654eceac98ad1912.jpeg",
+        "stockCantidad": 16
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg",
+        "stockCantidad": 59
+      }
+    ]
+  },
+  {
+    "id": "stk-0267",
+    "slug": "short-argentina-match-blanco-25-26",
+    "nombre": "Short Argentina MATCH Blanco 25/26",
+    "equipo": "Argentina",
+    "temporada": "25/26",
+    "categoria": "SHORTS",
+    "liga": "SELECCIONES",
+    "version": "SHORT",
+    "modalidad": "STOCK",
+    "demoraEstimada": "3 a 4 días",
+    "precio": 45000,
+    "porcentajeSenia": 70,
+    "tallesDisponibles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": {
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg"
+    },
+    "stockCantidad": 72,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 20",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg",
+        "stockCantidad": 4
+      },
+      {
+        "dorsal": "N° 8",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894150155b1a4660a49e8c1d1049fd07cdd56f56.jpeg",
+        "stockCantidad": 21
+      },
+      {
+        "dorsal": "N° 9",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894150010f5d1eac1b71b1b20feb38a84b566ffd.jpeg",
+        "stockCantidad": 12
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg",
+        "stockCantidad": 35
+      }
+    ]
+  },
+  {
+    "id": "stk-0268",
+    "slug": "short-colombia-match-blanco-25-26",
+    "nombre": "Short Colombia MATCH Blanco 25/26",
+    "equipo": "Colombia",
+    "temporada": "25/26",
+    "categoria": "SHORTS",
+    "liga": "SELECCIONES",
+    "version": "SHORT",
+    "modalidad": "STOCK",
+    "demoraEstimada": "3 a 4 días",
+    "precio": 45000,
+    "porcentajeSenia": 70,
+    "tallesDisponibles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": {
+      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg",
+      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg"
+    },
+    "stockCantidad": 15,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg",
+        "stockCantidad": 6
+      },
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894147760f3d105c1652f351073b033624f00681.jpeg",
+        "stockCantidad": 8
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg",
+        "stockCantidad": 1
+      }
+    ]
+  },
+  {
+    "id": "stk-0269",
+    "slug": "short-alemania-match-negro-25-26",
+    "nombre": "Short Alemania MATCH Negro 25/26",
     "equipo": "Alemania",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7018,39 +7065,25 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg"
     },
-    "stockCantidad": 36,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 83,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 11",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg",
+        "stockCantidad": 36
+      },
+      {
+        "dorsal": "N° 17",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789581817d90625d53dd54fe1c5a4b0ac49912fff.jpeg",
+        "stockCantidad": 47
+      }
+    ]
   },
   {
-    "id": "stk-0271",
-    "slug": "short-alemania-match-negro-25-26-17",
-    "nombre": "Short Alemania MATCH negro 25/26 17",
-    "equipo": "Alemania",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789581817d90625d53dd54fe1c5a4b0ac49912fff.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789581817d90625d53dd54fe1c5a4b0ac49912fff.jpeg"
-    },
-    "stockCantidad": 47,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0272",
+    "id": "stk-0270",
     "slug": "short-arabia-saudita-match-verde-25-26",
-    "nombre": "Short Arabia Saudita MATCH verde 25/26",
+    "nombre": "Short Arabia Saudita MATCH Verde 25/26",
     "equipo": "Arabia Saudita",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7074,9 +7107,9 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0273",
-    "slug": "short-argelia-match-blanco-25-26-7",
-    "nombre": "Short Argelia MATCH blanco 25/26 7",
+    "id": "stk-0271",
+    "slug": "short-argelia-match-blanco-25-26",
+    "nombre": "Short Argelia MATCH Blanco 25/26",
     "equipo": "Argelia",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7097,166 +7130,17 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg"
     },
     "stockCantidad": 24,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg",
+        "stockCantidad": 24
+      }
+    ]
   },
   {
-    "id": "stk-0274",
-    "slug": "short-argentina-match-azul-25-26-13",
-    "nombre": "Short Argentina MATCH azul 25/26 13",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894148827338e5384efeaa5915cc874730f89831.jpeg"
-    },
-    "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0275",
-    "slug": "short-argentina-match-azul-25-26-22",
-    "nombre": "Short Argentina MATCH azul 25/26 22",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941481953897c3ccb2463c008f9841d2433eee0.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941481953897c3ccb2463c008f9841d2433eee0.jpeg"
-    },
-    "stockCantidad": 5,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0276",
-    "slug": "short-argentina-match-azul-25-26-9",
-    "nombre": "Short Argentina MATCH azul 25/26 9",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894148984a169db48ca9fb54654eceac98ad1912.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894148984a169db48ca9fb54654eceac98ad1912.jpeg"
-    },
-    "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0277",
-    "slug": "short-argentina-match-blanco-25-26-20",
-    "nombre": "Short Argentina MATCH blanco 25/26 20",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894149452e3b13fed60db461d34c21f9c0b68a2f.jpeg"
-    },
-    "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0278",
-    "slug": "short-argentina-match-blanco-25-26-8",
-    "nombre": "Short Argentina MATCH blanco 25/26 8",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894150155b1a4660a49e8c1d1049fd07cdd56f56.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894150155b1a4660a49e8c1d1049fd07cdd56f56.jpeg"
-    },
-    "stockCantidad": 21,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0279",
-    "slug": "short-argentina-match-blanco-25-26-9",
-    "nombre": "Short Argentina MATCH blanco 25/26 9",
-    "equipo": "Argentina",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894150010f5d1eac1b71b1b20feb38a84b566ffd.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894150010f5d1eac1b71b1b20feb38a84b566ffd.jpeg"
-    },
-    "stockCantidad": 12,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0280",
+    "id": "stk-0272",
     "slug": "short-argentina-match-entrenamiento-azul-25-26",
     "nombre": "Short Argentina MATCH entrenamiento azul 25/26",
     "equipo": "Argentina",
@@ -7282,9 +7166,9 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0281",
-    "slug": "short-belgica-match-negro-25-26-11",
-    "nombre": "Short Belgica MATCH negro 25/26 11",
+    "id": "stk-0273",
+    "slug": "short-belgica-match-negro-25-26",
+    "nombre": "Short Bélgica MATCH Negro 25/26",
     "equipo": "Bélgica",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7305,12 +7189,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 11",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg",
+        "stockCantidad": 3
+      }
+    ]
   },
   {
-    "id": "stk-0282",
-    "slug": "short-brasil-match-azul-25-26-10",
-    "nombre": "Short Brasil MATCH azul 25/26 10",
+    "id": "stk-0274",
+    "slug": "short-brasil-match-azul-25-26",
+    "nombre": "Short Brasil MATCH Azul 25/26",
     "equipo": "Brasil",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7330,39 +7221,25 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17924180097e95024a503cce2860e56d40f2227e67.jpeg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924180097e95024a503cce2860e56d40f2227e67.jpeg"
     },
-    "stockCantidad": 34,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 61,
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17924180097e95024a503cce2860e56d40f2227e67.jpeg",
+        "stockCantidad": 34
+      },
+      {
+        "dorsal": "N° 11",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17919231650fd4704efb9a94d0448bfcf122c5146c.jpeg",
+        "stockCantidad": 27
+      }
+    ]
   },
   {
-    "id": "stk-0283",
-    "slug": "short-brasil-match-azul-25-26-11",
-    "nombre": "Short Brasil MATCH azul 25/26 11",
-    "equipo": "Brasil",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17919231650fd4704efb9a94d0448bfcf122c5146c.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17919231650fd4704efb9a94d0448bfcf122c5146c.jpeg"
-    },
-    "stockCantidad": 27,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0284",
+    "id": "stk-0275",
     "slug": "short-chelsea-azul-25-26",
-    "nombre": "Short Chelsea azul 25/26",
+    "nombre": "Short Chelsea Azul 25/26",
     "equipo": "Chelsea",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7386,9 +7263,9 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0285",
-    "slug": "short-chelsea-match-verde-25-26-49",
-    "nombre": "Short Chelsea MATCH verde 25/26 49",
+    "id": "stk-0276",
+    "slug": "short-chelsea-match-verde-25-26",
+    "nombre": "Short Chelsea MATCH Verde 25/26",
     "equipo": "Chelsea",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7409,12 +7286,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 49",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg",
+        "stockCantidad": 1
+      }
+    ]
   },
   {
-    "id": "stk-0286",
-    "slug": "short-colombia-match-azul-25-26-10",
-    "nombre": "Short Colombia MATCH azul 25/26 10",
+    "id": "stk-0277",
+    "slug": "short-colombia-match-azul-25-26",
+    "nombre": "Short Colombia MATCH Azul 25/26",
     "equipo": "Colombia",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7435,64 +7319,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg",
+        "stockCantidad": 4
+      }
+    ]
   },
   {
-    "id": "stk-0287",
-    "slug": "short-colombia-match-blanco-25-26-10",
-    "nombre": "Short Colombia MATCH blanco 25/26 10",
-    "equipo": "Colombia",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941476459208720c7de55121beb375ab7347cad.jpeg"
-    },
-    "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0288",
-    "slug": "short-colombia-match-blanco-25-26-7",
-    "nombre": "Short Colombia MATCH blanco 25/26 7",
-    "equipo": "Colombia",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "SELECCIONES",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894147760f3d105c1652f351073b033624f00681.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894147760f3d105c1652f351073b033624f00681.jpeg"
-    },
-    "stockCantidad": 8,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0289",
-    "slug": "short-espana-match-azul-25-26-19",
-    "nombre": "Short España MATCH azul 25/26 19",
+    "id": "stk-0278",
+    "slug": "short-espana-match-azul-25-26",
+    "nombre": "Short España MATCH Azul 25/26",
     "equipo": "España",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7513,12 +7352,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 19",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg",
+        "stockCantidad": 6
+      }
+    ]
   },
   {
-    "id": "stk-0290",
-    "slug": "short-japon-match-blanco-25-26-7",
-    "nombre": "Short Japon MATCH blanco 25/26 7",
+    "id": "stk-0279",
+    "slug": "short-japon-match-blanco-25-26",
+    "nombre": "Short Japón MATCH Blanco 25/26",
     "equipo": "Japón",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7539,12 +7385,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894147187cd0b867cddb9aac285e0f59f70e6f10.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894147187cd0b867cddb9aac285e0f59f70e6f10.jpeg",
+        "stockCantidad": 3
+      }
+    ]
   },
   {
-    "id": "stk-0291",
-    "slug": "short-liverpool-match-blanco-25-26-11",
-    "nombre": "Short Liverpool MATCH blanco 25/26 11",
+    "id": "stk-0280",
+    "slug": "short-liverpool-match-blanco-25-26",
+    "nombre": "Short Liverpool MATCH Blanco 25/26",
     "equipo": "Liverpool",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7564,39 +7417,25 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg"
     },
-    "stockCantidad": 8,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 10,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 11",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg",
+        "stockCantidad": 8
+      },
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894965474ee909635e7aa49ad3175629e99ccb8f.jpeg",
+        "stockCantidad": 2
+      }
+    ]
   },
   {
-    "id": "stk-0292",
-    "slug": "short-liverpool-match-blanco-25-26-7",
-    "nombre": "Short Liverpool MATCH blanco 25/26 7",
-    "equipo": "Liverpool",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "PREMIER_LEAGUE",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894965474ee909635e7aa49ad3175629e99ccb8f.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894965474ee909635e7aa49ad3175629e99ccb8f.jpeg"
-    },
-    "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0293",
-    "slug": "short-manchester-united-match-negro-y-amarillo-25-26-8",
-    "nombre": "Short Manchester United MATCH negro y amarillo 25/26 8",
+    "id": "stk-0281",
+    "slug": "short-manchester-united-match-negro-y-amarillo-25-26",
+    "nombre": "Short Manchester United MATCH Negro Y Amarillo 25/26",
     "equipo": "Manchester United",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7617,12 +7456,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 8",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg",
+        "stockCantidad": 6
+      }
+    ]
   },
   {
-    "id": "stk-0294",
-    "slug": "short-marruecos-match-verde-25-26-2",
-    "nombre": "Short Marruecos MATCH verde 25/26 2",
+    "id": "stk-0282",
+    "slug": "short-marruecos-match-verde-25-26",
+    "nombre": "Short Marruecos MATCH Verde 25/26",
     "equipo": "Marruecos",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -7643,14 +7489,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg"
     },
     "stockCantidad": 43,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 2",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg",
+        "stockCantidad": 43
+      }
+    ]
   },
   {
-    "id": "stk-0295",
-    "slug": "short-match-2026-27-arsenal-azul",
-    "nombre": "Short MATCH 2026/27 Arsenal Azul",
+    "id": "stk-0283",
+    "slug": "short-arsenal-match-azul-26-27",
+    "nombre": "Short Arsenal MATCH Azul 26/27",
     "equipo": "Arsenal",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -7672,11 +7525,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0296",
-    "slug": "short-match-2026-27-arsenal-blanco",
-    "nombre": "Short MATCH 2026/27 Arsenal Blanco",
+    "id": "stk-0284",
+    "slug": "short-arsenal-match-blanco-26-27",
+    "nombre": "Short Arsenal MATCH Blanco 26/27",
     "equipo": "Arsenal",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -7698,37 +7551,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0297",
-    "slug": "short-match-2026-27-arsenal-rojo",
-    "nombre": "Short MATCH 2026/27 Arsenal Rojo",
+    "id": "stk-0285",
+    "slug": "short-arsenal-match-rojo-26-27",
+    "nombre": "Short Arsenal MATCH Rojo 26/27",
     "equipo": "Arsenal",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "PREMIER_LEAGUE",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg"
-    },
-    "stockCantidad": 24,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0298",
-    "slug": "short-match-2026-27-arsenal-rojo-con-el-8",
-    "nombre": "Short MATCH 2026/27 Arsenal Rojo con el 8",
-    "equipo": "Arsenal",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -7746,15 +7573,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/11/17960477913c2ce9aa5c9b7cf9acbf8ca9a411f8ca.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960477913c2ce9aa5c9b7cf9acbf8ca9a411f8ca.jpg"
     },
-    "stockCantidad": 27,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 51,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 8",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960477913c2ce9aa5c9b7cf9acbf8ca9a411f8ca.jpg",
+        "stockCantidad": 27
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg",
+        "stockCantidad": 24
+      }
+    ]
   },
   {
-    "id": "stk-0299",
-    "slug": "short-match-2026-27-aston-villa-bordo",
-    "nombre": "Short MATCH 2026/27 Aston Villa Bordo",
+    "id": "stk-0286",
+    "slug": "short-aston-villa-match-bordo-26-27",
+    "nombre": "Short Aston Villa MATCH Bordo 26/27",
     "equipo": "Aston Villa",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -7776,11 +7615,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0300",
-    "slug": "short-match-2026-27-atletico-madrid-negro",
-    "nombre": "Short MATCH 2026/27 Atletico Madrid Negro",
+    "id": "stk-0287",
+    "slug": "short-atletico-madrid-match-negro-26-27",
+    "nombre": "Short Atlético Madrid MATCH Negro 26/27",
     "equipo": "Atlético Madrid",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -7802,11 +7641,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0301",
-    "slug": "short-match-2026-27-barcelona-azul",
-    "nombre": "Short MATCH 2026/27 Barcelona Azul",
+    "id": "stk-0288",
+    "slug": "short-barcelona-match-azul-26-27",
+    "nombre": "Short Barcelona MATCH Azul 26/27",
     "equipo": "Barcelona",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -7828,11 +7667,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0302",
-    "slug": "short-match-2026-27-barcelona-violeta-con-el-11",
-    "nombre": "Short MATCH 2026/27 Barcelona Violeta con el 11",
+    "id": "stk-0289",
+    "slug": "short-barcelona-match-violeta-26-27",
+    "nombre": "Short Barcelona MATCH Violeta 26/27",
     "equipo": "Barcelona",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -7851,40 +7690,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg"
     },
     "stockCantidad": 31,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 11",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg",
+        "stockCantidad": 31
+      }
+    ]
   },
   {
-    "id": "stk-0303",
-    "slug": "short-match-2026-27-bayern-munich-azul",
-    "nombre": "Short MATCH 2026/27 Bayern Munich Azul",
+    "id": "stk-0290",
+    "slug": "short-bayern-munich-match-azul-26-27",
+    "nombre": "Short Bayern Múnich MATCH Azul 26/27",
     "equipo": "Bayern Múnich",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "BUNDESLIGA",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg"
-    },
-    "stockCantidad": 28,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0304",
-    "slug": "short-match-2026-27-bayern-munich-azul-con-el-17",
-    "nombre": "Short MATCH 2026/27 Bayern Munich Azul con el 17",
-    "equipo": "Bayern Múnich",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "BUNDESLIGA",
     "version": "SHORT",
@@ -7902,15 +7722,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/12/1796928380d53e752f7244b3d7b940c5a9869d559d.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928380d53e752f7244b3d7b940c5a9869d559d.jpg"
     },
-    "stockCantidad": 23,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 51,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 17",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/1796928380d53e752f7244b3d7b940c5a9869d559d.jpg",
+        "stockCantidad": 23
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg",
+        "stockCantidad": 28
+      }
+    ]
   },
   {
-    "id": "stk-0305",
-    "slug": "short-match-2026-27-boca-amarillo",
-    "nombre": "Short MATCH 2026/27 Boca Amarillo",
+    "id": "stk-0291",
+    "slug": "short-boca-juniors-match-amarillo-26-27",
+    "nombre": "Short Boca Juniors MATCH Amarillo 26/27",
     "equipo": "Boca Juniors",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
@@ -7932,11 +7764,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0306",
-    "slug": "short-match-2026-27-boca-azul",
-    "nombre": "Short MATCH 2026/27 Boca Azul",
+    "id": "stk-0292",
+    "slug": "short-boca-juniors-match-azul-26-27",
+    "nombre": "Short Boca Juniors MATCH Azul 26/27",
     "equipo": "Boca Juniors",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
@@ -7958,37 +7790,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0307",
-    "slug": "short-match-2026-27-chelsea-azul",
-    "nombre": "Short MATCH 2026/27 Chelsea Azul",
+    "id": "stk-0293",
+    "slug": "short-chelsea-match-azul-26-27",
+    "nombre": "Short Chelsea MATCH Azul 26/27",
     "equipo": "Chelsea",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "PREMIER_LEAGUE",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg"
-    },
-    "stockCantidad": 48,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0308",
-    "slug": "short-match-2026-27-chelsea-azul-con-el-10",
-    "nombre": "Short MATCH 2026/27 Chelsea Azul con el 10",
-    "equipo": "Chelsea",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8006,41 +7812,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/12/179692830150c2da40e1cab89d20869c59df51540d.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/179692830150c2da40e1cab89d20869c59df51540d.jpg"
     },
-    "stockCantidad": 39,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 87,
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/12/179692830150c2da40e1cab89d20869c59df51540d.jpg",
+        "stockCantidad": 39
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg",
+        "stockCantidad": 48
+      }
+    ]
   },
   {
-    "id": "stk-0309",
-    "slug": "short-match-2026-27-chelsea-negro",
-    "nombre": "Short MATCH 2026/27 Chelsea Negro",
+    "id": "stk-0294",
+    "slug": "short-chelsea-match-negro-26-27",
+    "nombre": "Short Chelsea MATCH Negro 26/27",
     "equipo": "Chelsea",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "PREMIER_LEAGUE",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg"
-    },
-    "stockCantidad": 74,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0310",
-    "slug": "short-match-2026-27-chelsea-negro-con-el-10",
-    "nombre": "Short MATCH 2026/27 Chelsea Negro con el 10",
-    "equipo": "Chelsea",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8058,15 +7850,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048179f4e4b83843705c70aa9883fddb4d9b35.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048179f4e4b83843705c70aa9883fddb4d9b35.jpg"
     },
-    "stockCantidad": 23,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 97,
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048179f4e4b83843705c70aa9883fddb4d9b35.jpg",
+        "stockCantidad": 23
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg",
+        "stockCantidad": 74
+      }
+    ]
   },
   {
-    "id": "stk-0311",
-    "slug": "short-match-2026-27-dortmund-negro",
-    "nombre": "Short MATCH 2026/27 Dortmund Negro",
+    "id": "stk-0295",
+    "slug": "short-borussia-dortmund-match-negro-26-27",
+    "nombre": "Short Borussia Dortmund MATCH Negro 26/27",
     "equipo": "Borussia Dortmund",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "BUNDESLIGA",
     "version": "SHORT",
@@ -8088,11 +7892,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0312",
-    "slug": "short-match-2026-27-manchester-city-celeste",
-    "nombre": "Short MATCH 2026/27 Manchester City Celeste",
+    "id": "stk-0296",
+    "slug": "short-manchester-city-match-celeste-26-27",
+    "nombre": "Short Manchester City MATCH Celeste 26/27",
     "equipo": "Manchester City",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8114,11 +7918,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0313",
-    "slug": "short-match-2026-27-manchester-city-negro-con-el-17",
-    "nombre": "Short MATCH 2026/27 Manchester City Negro con el 17",
+    "id": "stk-0297",
+    "slug": "short-manchester-city-match-negro-26-27",
+    "nombre": "Short Manchester City MATCH Negro 26/27",
     "equipo": "Manchester City",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8136,41 +7940,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg"
     },
-    "stockCantidad": 18,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 42,
+    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 17",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg",
+        "stockCantidad": 18
+      },
+      {
+        "dorsal": "N° 9",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/179604803258b3fb0fa49879d99ebb127f414961cf.jpg",
+        "stockCantidad": 24
+      }
+    ]
   },
   {
-    "id": "stk-0314",
-    "slug": "short-match-2026-27-manchester-city-negro-con-el-9",
-    "nombre": "Short MATCH 2026/27 Manchester City Negro con el 9",
-    "equipo": "Manchester City",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "PREMIER_LEAGUE",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/179604803258b3fb0fa49879d99ebb127f414961cf.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/179604803258b3fb0fa49879d99ebb127f414961cf.jpg"
-    },
-    "stockCantidad": 24,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0315",
-    "slug": "short-match-2026-27-manchester-united-azul-con-el-6",
-    "nombre": "Short MATCH 2026/27 Manchester United Azul con el 6",
+    "id": "stk-0298",
+    "slug": "short-manchester-united-match-azul-26-27",
+    "nombre": "Short Manchester United MATCH Azul 26/27",
     "equipo": "Manchester United",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8189,14 +7979,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 6",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg",
+        "stockCantidad": 20
+      }
+    ]
   },
   {
-    "id": "stk-0316",
-    "slug": "short-match-2026-27-manchester-united-blanco-con-el-6",
-    "nombre": "Short MATCH 2026/27 Manchester United Blanco con el 6",
+    "id": "stk-0299",
+    "slug": "short-manchester-united-match-blanco-26-27",
+    "nombre": "Short Manchester United MATCH Blanco 26/27",
     "equipo": "Manchester United",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8215,14 +8012,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 6",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg",
+        "stockCantidad": 11
+      }
+    ]
   },
   {
-    "id": "stk-0317",
-    "slug": "short-match-2026-27-newcastle-negro",
-    "nombre": "Short MATCH 2026/27 Newcastle Negro",
+    "id": "stk-0300",
+    "slug": "short-newcastle-match-negro-26-27",
+    "nombre": "Short Newcastle MATCH Negro 26/27",
     "equipo": "Newcastle",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8244,37 +8048,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0318",
-    "slug": "short-match-2026-27-psg-azul",
-    "nombre": "Short MATCH 2026/27 PSG Azul",
+    "id": "stk-0301",
+    "slug": "short-psg-match-azul-26-27",
+    "nombre": "Short PSG MATCH Azul 26/27",
     "equipo": "PSG",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "LIGUE_1",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg"
-    },
-    "stockCantidad": 50,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0319",
-    "slug": "short-match-2026-27-psg-azul-con-el-10",
-    "nombre": "Short MATCH 2026/27 PSG Azul con el 10",
-    "equipo": "PSG",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LIGUE_1",
     "version": "SHORT",
@@ -8292,15 +8070,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796047771b4b952f1def28a22d2b7f0adaff60b95.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047771b4b952f1def28a22d2b7f0adaff60b95.jpg"
     },
-    "stockCantidad": 17,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 67,
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796047771b4b952f1def28a22d2b7f0adaff60b95.jpg",
+        "stockCantidad": 17
+      },
+      {
+        "dorsal": "Sin número",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg",
+        "stockCantidad": 50
+      }
+    ]
   },
   {
-    "id": "stk-0320",
-    "slug": "short-match-2026-27-real-madrid-blanco-con-el-10",
-    "nombre": "Short MATCH 2026/27 Real Madrid Blanco con el 10",
+    "id": "stk-0302",
+    "slug": "short-real-madrid-match-blanco-26-27",
+    "nombre": "Short Real Madrid MATCH Blanco 26/27",
     "equipo": "Real Madrid",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -8319,14 +8109,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg",
+        "stockCantidad": 20
+      }
+    ]
   },
   {
-    "id": "stk-0321",
-    "slug": "short-match-2026-27-real-madrid-rosa",
-    "nombre": "Short MATCH 2026/27 Real Madrid Rosa",
+    "id": "stk-0303",
+    "slug": "short-real-madrid-match-rosa-26-27",
+    "nombre": "Short Real Madrid MATCH Rosa 26/27",
     "equipo": "Real Madrid",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -8348,11 +8145,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0322",
-    "slug": "short-match-2026-27-real-madrid-verde-con-el-10",
-    "nombre": "Short MATCH 2026/27 Real Madrid Verde con el 10",
+    "id": "stk-0304",
+    "slug": "short-real-madrid-match-verde-26-27",
+    "nombre": "Short Real Madrid MATCH Verde 26/27",
     "equipo": "Real Madrid",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LALIGA",
     "version": "SHORT",
@@ -8370,41 +8167,27 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg"
     },
-    "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 34,
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg",
+        "stockCantidad": 15
+      },
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/11/1796048080907439a1ea18a5b9bc19b0ecded35998.jpg",
+        "stockCantidad": 19
+      }
+    ]
   },
   {
-    "id": "stk-0323",
-    "slug": "short-match-2026-27-real-madrid-verde-con-el-7",
-    "nombre": "Short MATCH 2026/27 Real Madrid Verde con el 7",
-    "equipo": "Real Madrid",
-    "temporada": "2026",
-    "categoria": "SHORTS",
-    "liga": "LALIGA",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/11/1796048080907439a1ea18a5b9bc19b0ecded35998.jpg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048080907439a1ea18a5b9bc19b0ecded35998.jpg"
-    },
-    "stockCantidad": 19,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0324",
-    "slug": "short-match-2026-27-river-negro",
-    "nombre": "Short MATCH 2026/27 River Negro",
+    "id": "stk-0305",
+    "slug": "short-river-plate-match-negro-26-27",
+    "nombre": "Short River Plate MATCH Negro 26/27",
     "equipo": "River Plate",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
@@ -8426,11 +8209,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0325",
-    "slug": "short-match-2026-27-short-inter-de-milan-negro-con-el-10",
-    "nombre": "Short MATCH 2026/27 Short Inter de Milan Negro con el 10",
+    "id": "stk-0306",
+    "slug": "short-inter-de-milan-match-negro-26-27",
+    "nombre": "Short Inter de Milán MATCH Negro 26/27",
     "equipo": "Inter de Milán",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "SERIE_A",
     "version": "SHORT",
@@ -8449,14 +8232,21 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg",
+        "stockCantidad": 12
+      }
+    ]
   },
   {
-    "id": "stk-0326",
-    "slug": "short-match-2026-27-tottenham-azul",
-    "nombre": "Short MATCH 2026/27 Tottenham Azul",
+    "id": "stk-0307",
+    "slug": "short-tottenham-match-azul-26-27",
+    "nombre": "Short Tottenham MATCH Azul 26/27",
     "equipo": "Tottenham",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8478,11 +8268,11 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0327",
-    "slug": "short-match-2026-27-tottenham-violeta",
-    "nombre": "Short MATCH 2026/27 Tottenham Violeta",
+    "id": "stk-0308",
+    "slug": "short-tottenham-match-violeta-26-27",
+    "nombre": "Short Tottenham MATCH Violeta 26/27",
     "equipo": "Tottenham",
-    "temporada": "2026",
+    "temporada": "26/27",
     "categoria": "SHORTS",
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
@@ -8504,9 +8294,9 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0328",
-    "slug": "short-psg-match-rojo-25-26-10",
-    "nombre": "Short Psg MATCH rojo 25/26 10",
+    "id": "stk-0309",
+    "slug": "short-psg-match-rojo-25-26",
+    "nombre": "Short PSG MATCH Rojo 25/26",
     "equipo": "PSG",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -8526,39 +8316,25 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg",
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg"
     },
-    "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "stockCantidad": 19,
+    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 10",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg",
+        "stockCantidad": 8
+      },
+      {
+        "dorsal": "N° 14",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/178949637760d197d0550762535b3b1608c05d40db.jpeg",
+        "stockCantidad": 11
+      }
+    ]
   },
   {
-    "id": "stk-0329",
-    "slug": "short-psg-match-rojo-25-26-14",
-    "nombre": "Short Psg MATCH rojo 25/26 14",
-    "equipo": "PSG",
-    "temporada": "25/26",
-    "categoria": "SHORTS",
-    "liga": "LIGUE_1",
-    "version": "SHORT",
-    "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
-    "precio": 45000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178949637760d197d0550762535b3b1608c05d40db.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949637760d197d0550762535b3b1608c05d40db.jpeg"
-    },
-    "stockCantidad": 11,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
-  },
-  {
-    "id": "stk-0330",
-    "slug": "short-real-madrid-match-azul-25-26-7",
-    "nombre": "Short Real Madrid MATCH azul 25/26 7",
+    "id": "stk-0310",
+    "slug": "short-real-madrid-match-azul-25-26",
+    "nombre": "Short Real Madrid MATCH Azul 25/26",
     "equipo": "Real Madrid",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -8579,12 +8355,19 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg",
+        "stockCantidad": 4
+      }
+    ]
   },
   {
-    "id": "stk-0331",
-    "slug": "short-real-madrid-match-blanco-25-26-7",
-    "nombre": "Short Real Madrid MATCH blanco 25/26 7",
+    "id": "stk-0311",
+    "slug": "short-real-madrid-match-blanco-25-26",
+    "nombre": "Short Real Madrid MATCH Blanco 25/26",
     "equipo": "Real Madrid",
     "temporada": "25/26",
     "categoria": "SHORTS",
@@ -8605,10 +8388,17 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "variantesDorsal": [
+      {
+        "dorsal": "N° 7",
+        "imagen": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg",
+        "stockCantidad": 6
+      }
+    ]
   },
   {
-    "id": "stk-0332",
+    "id": "stk-0312",
     "slug": "sudafrica-match-suplente-25-26",
     "nombre": "Sudafrica MATCH suplente 25/26",
     "equipo": "Sudáfrica",
@@ -8634,7 +8424,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0333",
+    "id": "stk-0313",
     "slug": "sudafrica-match-titular-25-26",
     "nombre": "Sudafrica MATCH titular 25/26",
     "equipo": "Sudáfrica",
@@ -8660,7 +8450,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0334",
+    "id": "stk-0314",
     "slug": "suecia-match-suplente-25-26",
     "nombre": "Suecia MATCH suplente 25/26",
     "equipo": "Suecia",
@@ -8686,7 +8476,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0335",
+    "id": "stk-0315",
     "slug": "suecia-match-titular-25-26",
     "nombre": "Suecia MATCH titular 25/26",
     "equipo": "Suecia",
@@ -8712,7 +8502,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0336",
+    "id": "stk-0316",
     "slug": "suiza-match-titular-25-26",
     "nombre": "Suiza MATCH titular 25/26",
     "equipo": "Suiza",
@@ -8738,7 +8528,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0337",
+    "id": "stk-0317",
     "slug": "tottenham-match-alternativa-25-26",
     "nombre": "Tottenham MATCH alternativa 25/26",
     "equipo": "Tottenham",
@@ -8764,7 +8554,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0338",
+    "id": "stk-0318",
     "slug": "tottenham-match-suplente-25-26",
     "nombre": "Tottenham MATCH suplente 25/26",
     "equipo": "Tottenham",
@@ -8790,7 +8580,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0339",
+    "id": "stk-0319",
     "slug": "uruguay-match-titular-25-26",
     "nombre": "Uruguay MATCH titular 25/26",
     "equipo": "Uruguay",
@@ -8816,7 +8606,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0340",
+    "id": "stk-0320",
     "slug": "valladolid-alternativa-25-26",
     "nombre": "Valladolid alternativa 25/26",
     "equipo": "Real Valladolid",
@@ -8842,7 +8632,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0341",
+    "id": "stk-0321",
     "slug": "vasco-da-gama-match-suplente-26-27",
     "nombre": "Vasco Da Gama MATCH suplente 26/27",
     "equipo": "Vasco da Gama",
@@ -8868,7 +8658,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0342",
+    "id": "stk-0322",
     "slug": "vasco-da-gama-match-titular-26-27",
     "nombre": "Vasco Da Gama MATCH titular 26/27",
     "equipo": "Vasco da Gama",
@@ -8894,7 +8684,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0343",
+    "id": "stk-0323",
     "slug": "venezia-pre-match-25-26",
     "nombre": "Venezia PRE MATCH 25/26",
     "equipo": "Venezia",
@@ -8920,7 +8710,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Stock inmediato (3 a 4 días)."
   },
   {
-    "id": "stk-0344",
+    "id": "stk-0324",
     "slug": "venezia-titular-21-22",
     "nombre": "Venezia titular 21/22",
     "equipo": "Venezia",
