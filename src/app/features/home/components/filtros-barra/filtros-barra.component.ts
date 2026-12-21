@@ -1,4 +1,4 @@
-import { Component, input, output } from '@angular/core';
+import { Component, OnDestroy, effect, input, output, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   CategoriaCamiseta,
@@ -70,7 +70,7 @@ import { FiltrosCatalogo } from '../../../../core/services/catalogo.service';
           class="w-full rounded-xl border border-neutral-300 bg-white px-3 py-2 text-xs font-medium text-neutral-800 focus:border-brand-teal focus:outline-none"
         >
           <option value="TODAS">Stock y Encargue</option>
-          <option value="STOCK">Stock inmediato (3-4 días)</option>
+          <option value="STOCK">Stock inmediato (Entrega en la semana)</option>
           <option value="ENCARGUE">Por encargue (10-15 días)</option>
         </select>
       </div>
@@ -97,7 +97,7 @@ import { FiltrosCatalogo } from '../../../../core/services/catalogo.service';
         </label>
         <input
           type="search"
-          [ngModel]="filtros().busqueda"
+          [ngModel]="busquedaLocal()"
           (ngModelChange)="cambiarBusqueda($event)"
           placeholder="Jugador o año..."
           class="w-full rounded-xl border border-neutral-300 bg-white px-3 py-2 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-brand-teal focus:outline-none"
@@ -106,10 +106,26 @@ import { FiltrosCatalogo } from '../../../../core/services/catalogo.service';
     </div>
   `,
 })
-export class FiltrosBarraComponent {
+export class FiltrosBarraComponent implements OnDestroy {
   readonly filtros = input.required<FiltrosCatalogo>();
   readonly equiposDisponibles = input.required<string[]>();
   readonly filtrosChange = output<FiltrosCatalogo>();
+
+  protected readonly busquedaLocal = signal('');
+  private debounceTimer: ReturnType<typeof setTimeout> | null = null;
+
+  constructor() {
+    effect(() => {
+      const remota = this.filtros().busqueda;
+      if (remota !== this.busquedaLocal()) {
+        this.busquedaLocal.set(remota);
+      }
+    });
+  }
+
+  ngOnDestroy(): void {
+    if (this.debounceTimer) clearTimeout(this.debounceTimer);
+  }
 
   protected readonly categorias: { valor: CategoriaCamiseta | 'TODAS'; etiqueta: string }[] = [
     { valor: 'TODAS', etiqueta: 'Todas las prendas' },
@@ -158,6 +174,10 @@ export class FiltrosBarraComponent {
   }
 
   cambiarBusqueda(busqueda: string): void {
-    this.filtrosChange.emit({ ...this.filtros(), busqueda });
+    this.busquedaLocal.set(busqueda);
+    if (this.debounceTimer) clearTimeout(this.debounceTimer);
+    this.debounceTimer = setTimeout(() => {
+      this.filtrosChange.emit({ ...this.filtros(), busqueda });
+    }, 180);
   }
 }

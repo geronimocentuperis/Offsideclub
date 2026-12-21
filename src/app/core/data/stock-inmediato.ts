@@ -11,7 +11,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -25,7 +25,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894195420550a954401959597ee697e78284ad65.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0002",
@@ -37,7 +37,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -51,7 +51,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583020a7255a6e3af4a193bb36e9f3d8af1e5b.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0003",
@@ -63,7 +63,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -77,7 +77,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-13-38-30cdcc7b396218247017948665590470-640-0.webp"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0004",
@@ -89,7 +89,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -103,7 +103,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941466211d60392ddf57877dc27d0bc795dcc36.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0005",
@@ -115,7 +115,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -129,7 +129,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/354dfebc2539.png"
     },
     "stockCantidad": 44,
-    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0006",
@@ -141,7 +141,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -155,7 +155,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894163288b4a311fe62df30b7c18ebc6cf57146e.jpeg"
     },
     "stockCantidad": 45,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0007",
@@ -167,7 +167,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "MANGA_LARGA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -181,7 +181,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789416492653e39ff78cf5fb3a47725724e5db326.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0008",
@@ -193,7 +193,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -207,7 +207,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/47cb01a782f4.png"
     },
     "stockCantidad": 30,
-    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0009",
@@ -219,7 +219,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -233,7 +233,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789417144f05cf0649527e513c223a3c43f5f117e.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0010",
@@ -245,7 +245,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -259,7 +259,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941658811a411118115ae0ecbfb722542d7b725.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0011",
@@ -271,7 +271,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -285,7 +285,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894166055103cf86f02ed7d385e48f735573fdf0.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Parche campeom · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche campeom · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0012",
@@ -297,7 +297,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -311,7 +311,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414349e9948886097220791bd7a83e99c34c68.jpeg"
     },
     "stockCantidad": 99,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0013",
@@ -323,7 +323,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -337,7 +337,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894143342f289270597c420930c04a17ead4f0bc.jpeg"
     },
     "stockCantidad": 96,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0014",
@@ -349,7 +349,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -363,7 +363,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/1d81ee1ee36b.png"
     },
     "stockCantidad": 119,
-    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0015",
@@ -375,7 +375,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -389,7 +389,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894171640073eb6a8310c21e3cd68788c6d32391.jpeg"
     },
     "stockCantidad": 33,
-    "descripcionCorta": "Adidas · Parche campeon · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche campeon · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0016",
@@ -401,7 +401,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "MANGA_LARGA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -415,7 +415,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894961568f152c6107fe440f612de07d91d4c2f8.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Parche Campeon · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Campeon · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0017",
@@ -427,7 +427,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -441,7 +441,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941955245861289fbf7a73c438c18531f88911c.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0018",
@@ -453,7 +453,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -467,7 +467,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198059a834f6fd1021aa411c4f93034ba1d74.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0019",
@@ -479,7 +479,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -493,7 +493,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792609498e3bdad8f7679506137e9b4095268a2e4.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0020",
@@ -505,7 +505,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -519,7 +519,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-15-01-669af0bed8a9b6af6217948665349982-640-0.webp"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0021",
@@ -531,7 +531,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -545,7 +545,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-13-39-1-c27caf078f1850c23617948665049053-640-0.webp"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0022",
@@ -557,7 +557,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -571,7 +571,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196235f8cb6f153541ee91c2e26c7498421465.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche Liga española · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Liga española · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0023",
@@ -583,7 +583,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -597,7 +597,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582916fe786185000c70965b5a45ef3f6263d5.jpeg"
     },
     "stockCantidad": 32,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0024",
@@ -609,7 +609,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -623,7 +623,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582958f0247eefea822afe3d7b90ef218ce16e.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0025",
@@ -635,7 +635,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -649,7 +649,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-18-644d4a0869d846cf7317948449675147-640-0.webp"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0026",
@@ -661,7 +661,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -675,7 +675,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582984e3847c853343043e99f831692a7fad26.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0027",
@@ -687,7 +687,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -701,7 +701,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-20-2-36baddab531f26459817948447801196-640-0.webp"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0028",
@@ -713,7 +713,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -727,7 +727,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17881902209cc94ef326e0145f128f60b3df042b94.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0029",
@@ -739,7 +739,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -753,7 +753,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788198973f2728076043ffce6d5482d7f7332798e.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0030",
@@ -765,7 +765,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -779,7 +779,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198191f5c1ea341aef3fd5bfa5d234c2d022a.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0031",
@@ -791,7 +791,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -805,7 +805,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-15-02-1-75ae67845c747174de17948663543440-640-0.webp"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0032",
@@ -817,7 +817,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -831,7 +831,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-16-51-1-0fd27843fc2a28bcda17948664297087-640-0.webp"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0033",
@@ -843,7 +843,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -857,7 +857,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894172118af80b7992d87a6a440354ed3c1c541f.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0034",
@@ -869,7 +869,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -883,7 +883,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582904550a8d4270e3514891b1f108d35c29fb.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Parche Mundial de clubes · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Mundial de clubes · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0035",
@@ -895,7 +895,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -909,7 +909,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788199374192cefb03450bcc966576bb991c573f9.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Parche Europa League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Europa League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0036",
@@ -921,7 +921,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -935,7 +935,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-17-04f3c05cbd8cc7d2ec17948449125861-640-0.webp"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Hummel · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Hummel · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0037",
@@ -947,7 +947,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -961,7 +961,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17882016283e2f487da096cca9757ddbae1a5bbea4.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0038",
@@ -973,7 +973,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -987,7 +987,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/258c1980c504.png"
     },
     "stockCantidad": 34,
-    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0039",
@@ -999,7 +999,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1013,7 +1013,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496138806040926700d6c56bb2ed94427499f7.jpeg"
     },
     "stockCantidad": 47,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0040",
@@ -1025,7 +1025,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1039,7 +1039,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17882018926cefb7852b8e818841283a203657c584.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0041",
@@ -1051,7 +1051,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1065,7 +1065,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/photoroom_019_20250819_135604-8acbdc2926a1ab076c17556275776052-640-0.webp"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Nike · Parche mundial 2002 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2002 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0042",
@@ -1077,7 +1077,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "BUZO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 75000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1091,7 +1091,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791565007436d79f089781cc542be36ffe742859d.jpeg"
     },
     "stockCantidad": 51,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0043",
@@ -1103,7 +1103,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1117,7 +1117,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791565657ae4cff136ffec80d786e1e2d442f2559.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0044",
@@ -1129,7 +1129,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1143,7 +1143,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179133276983be6847ef8ef0f49acacd966d8518bb.jpeg"
     },
     "stockCantidad": 55,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0045",
@@ -1155,7 +1155,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1169,7 +1169,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296643ab06b39e47a7fa09aa58599c78871bc9.jpeg"
     },
     "stockCantidad": 34,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0046",
@@ -1181,7 +1181,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1195,7 +1195,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17906311288cc7c5eb7956f56b1e988fa96f20de17.jpeg"
     },
     "stockCantidad": 104,
-    "descripcionCorta": "Hummel · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Hummel · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0047",
@@ -1207,7 +1207,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "MANGA_LARGA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1221,7 +1221,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17926064404830f77f31c0a3bd6b8a08a796e04494.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0048",
@@ -1233,7 +1233,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1247,7 +1247,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17913329350fa42f7a4386918202ba10ebb11f1557.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0049",
@@ -1259,7 +1259,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1273,7 +1273,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329746234b2c2143ba060cafa3880f165a89848.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Joma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Joma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0050",
@@ -1285,7 +1285,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1299,7 +1299,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296754a1b722e1561a5cb9fb8c87d8717fb30a.jpeg"
     },
     "stockCantidad": 43,
-    "descripcionCorta": "Castore · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Castore · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0051",
@@ -1311,7 +1311,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1325,7 +1325,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048137e19c2f0f3f5f30f3ba3909767b37fe02.jpg"
     },
     "stockCantidad": 138,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0052",
@@ -1337,7 +1337,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "MANGA_LARGA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1351,7 +1351,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922756145ec9fd12c4cf4a6a429fa75651df5b9d.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0053",
@@ -1363,7 +1363,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1377,7 +1377,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047856cfe2242b48ca37d746d0407529a072ab.jpg"
     },
     "stockCantidad": 1074,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0054",
@@ -1389,7 +1389,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1403,7 +1403,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275025aae3d213cb14209246e4051063c4e617.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0055",
@@ -1415,7 +1415,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1429,7 +1429,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901976709de9da96e43b8b2dc23f60ad7130e116.jpeg"
     },
     "stockCantidad": 72,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0056",
@@ -1441,7 +1441,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1455,7 +1455,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897717270ba7c210f7a9ab0ec54408eb4dd63806.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0057",
@@ -1467,7 +1467,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1481,7 +1481,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922754074218ba45b4e000c0c2629a0ccc973551.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0058",
@@ -1493,7 +1493,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1507,7 +1507,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791332838accdc36705ebc61da16a7e7582caad43.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0059",
@@ -1519,7 +1519,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1533,7 +1533,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789574527cdc59e33849dd0d78a0a41542eedf108.jpeg"
     },
     "stockCantidad": 38,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0060",
@@ -1545,7 +1545,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1559,7 +1559,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791333073a7a0d7a7e7f8b28aae9264204df0323a.jpeg"
     },
     "stockCantidad": 59,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0061",
@@ -1571,7 +1571,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1585,7 +1585,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17913331533bec7289114d4859a62acaa2eaeceb9b.jpeg"
     },
     "stockCantidad": 25,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0062",
@@ -1597,7 +1597,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1611,7 +1611,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791240916ce99327b256438d55dcb5b61718eb723.jpeg"
     },
     "stockCantidad": 35,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0063",
@@ -1623,7 +1623,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1637,7 +1637,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791333284536451623073a4a0b2b99eea33bba943.jpeg"
     },
     "stockCantidad": 299,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0064",
@@ -1649,7 +1649,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1663,7 +1663,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895755158324b54d7590b4bda33d78f978eec19a.jpeg"
     },
     "stockCantidad": 35,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0065",
@@ -1675,7 +1675,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1689,7 +1689,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179124095106b08b0fd2f85635b13d6d5ff42de558.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0066",
@@ -1701,7 +1701,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1715,7 +1715,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895757307221666bb1e7af2d55a31caa8b5899ea.jpeg"
     },
     "stockCantidad": 57,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0067",
@@ -1727,7 +1727,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1741,7 +1741,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895760925ac5917a8d03c943870229882fe72a9f.jpeg"
     },
     "stockCantidad": 100,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0068",
@@ -1753,7 +1753,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1767,7 +1767,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275676e12c73eb0e5e46de080da4c12f94e01c.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0069",
@@ -1779,7 +1779,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1793,7 +1793,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576548d8e08b1a4c0e491dcd84b30f91476236.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0070",
@@ -1805,7 +1805,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1819,7 +1819,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576606269a960c565e48f10022340029d58a7a.jpeg"
     },
     "stockCantidad": 23,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0071",
@@ -1831,7 +1831,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1845,7 +1845,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275361fa7c06d4e8a18816d6d9827ecec12277.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0072",
@@ -1857,7 +1857,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1871,7 +1871,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576703ee5a93b424278505ffb765e74d1f1739.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0073",
@@ -1883,7 +1883,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1897,7 +1897,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275481376bf4901b94fa59ec4413f46ff2734b.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0074",
@@ -1909,7 +1909,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1923,7 +1923,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576830c67bad05ed14444f174cce5b8988af01.jpeg"
     },
     "stockCantidad": 46,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0075",
@@ -1935,7 +1935,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1949,7 +1949,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895768632b447be08af1417583c7381b7eeaad5c.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Kappa · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0076",
@@ -1961,7 +1961,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -1975,7 +1975,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789576908accf51cebd173121ed07212e3b8a9743.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0077",
@@ -1987,7 +1987,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2001,7 +2001,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957693607e3206074128c297f3033facb8244a7.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0078",
@@ -2013,7 +2013,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2027,7 +2027,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957696462493b44c72f4cdf499103b7e5b0d58d.jpeg"
     },
     "stockCantidad": 29,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0079",
@@ -2039,7 +2039,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2053,7 +2053,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957715716f6819faa96dd6131717843afa94e25.jpeg"
     },
     "stockCantidad": 27,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0080",
@@ -2065,7 +2065,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2079,7 +2079,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179060535258cd1ce0aad671e93855f069441a1ab4.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0081",
@@ -2091,7 +2091,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2105,7 +2105,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789577382f31bcf4e825d24c5d42ae12819e9c6ba.jpeg"
     },
     "stockCantidad": 46,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0082",
@@ -2117,7 +2117,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2131,7 +2131,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791568489633ac19c96d28b6e9fb2ea4cfda1122e.jpeg"
     },
     "stockCantidad": 39,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0083",
@@ -2143,7 +2143,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2157,7 +2157,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414316f27ddb267b024dda17a93cc6d2b4f128.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0084",
@@ -2169,7 +2169,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2183,7 +2183,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275267ce18d8908b85f71ab077512e7df6feef.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0085",
@@ -2195,7 +2195,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2209,7 +2209,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792276107c277d5204e5b48a88e5532df9b8884bb.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0086",
@@ -2221,7 +2221,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2235,7 +2235,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932977869bbf6771f1248a7d0c082bc06f23ef29.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0087",
@@ -2247,7 +2247,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2261,7 +2261,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329783726b5eb71b3baaa9f58a1acbcfb5a4ee0.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0088",
@@ -2273,7 +2273,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2287,7 +2287,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922752096d217f1d517cfc28b1f423d5a7ef9ccc.jpeg"
     },
     "stockCantidad": 32,
-    "descripcionCorta": "Asics · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Asics · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0089",
@@ -2299,7 +2299,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2313,7 +2313,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296784f04132f7f9860b2e059881bf265603cd.jpeg"
     },
     "stockCantidad": 28,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0090",
@@ -2325,7 +2325,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2339,7 +2339,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297576e6fb5cbe0f56c1afc7cf67a130f38c3c.jpeg"
     },
     "stockCantidad": 30,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0091",
@@ -2351,7 +2351,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2365,7 +2365,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932967069db26b66104f4e442b64f9eef56f8ecf.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0092",
@@ -2377,7 +2377,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2391,7 +2391,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932966750f2be1412d73af824bdeb46f8a5a6134.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0093",
@@ -2403,7 +2403,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2417,7 +2417,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932982139bb2b16968575410c4f035f893afeab0.jpeg"
     },
     "stockCantidad": 77,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0094",
@@ -2429,7 +2429,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2443,7 +2443,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928404f8fdb8eca0702a47a5eccfda2ddef75c.jpg"
     },
     "stockCantidad": 34,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0095",
@@ -2455,7 +2455,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2469,7 +2469,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790177070741c8c5e19928c46cdf48bceb120d1a4.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0096",
@@ -2481,7 +2481,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2495,7 +2495,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227558112782c9bffa9cf1e1dbef0b47abe6cb2.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0097",
@@ -2507,7 +2507,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2521,7 +2521,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789573593004c9684191d749e7d564efc9f16e18d.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0098",
@@ -2533,7 +2533,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2547,7 +2547,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897690884654459132372f3fee71cf46493455e8.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0099",
@@ -2559,7 +2559,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2573,7 +2573,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178957371977f58c6756f352acf60e4799350c483c.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0100",
@@ -2585,7 +2585,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2599,7 +2599,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329735572a86acf0b4742e3a015165db9d8b290.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Fila · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Fila · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0101",
@@ -2611,7 +2611,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2625,7 +2625,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922748811c1706ed39fead144216dfdf36abd136.jpeg"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Fila · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Fila · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0102",
@@ -2637,7 +2637,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2651,7 +2651,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297962b0a3b5f658cd9ea954d5ca3f59d65a26.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0103",
@@ -2663,7 +2663,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2677,7 +2677,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298244788449a0767389942261e01fd7c91dd5.jpeg"
     },
     "stockCantidad": 61,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0104",
@@ -2689,7 +2689,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2703,7 +2703,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17906315796b3ae4a9219a0fd0a406a852b23d6829.jpeg"
     },
     "stockCantidad": 34,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0105",
@@ -2715,7 +2715,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2729,7 +2729,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227571665800bc92687418eb64843b5d19abdc7.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0106",
@@ -2741,7 +2741,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2755,7 +2755,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922753101a5bb5909572e07008decc0de213d868.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0107",
@@ -2767,7 +2767,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2781,7 +2781,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297401e45e1c0721f7235346a61a77374ef9f3.jpeg"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0108",
@@ -2793,7 +2793,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2807,7 +2807,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329761776608cc8777ea8aa05513f9e1541fdcd.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0109",
@@ -2819,7 +2819,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2833,7 +2833,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932977168e1e72adef28959b8c321c549a8154f2.jpeg"
     },
     "stockCantidad": 19,
-    "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0110",
@@ -2845,7 +2845,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2859,7 +2859,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932976654c6e9e049c65303021426abc4c14a11c.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0111",
@@ -2871,7 +2871,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2885,7 +2885,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932970089b37fc33b3eefec1c76b4c238f51372b.jpeg"
     },
     "stockCantidad": 59,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0112",
@@ -2897,7 +2897,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2911,7 +2911,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297691ea0d6d909aa871abd934eb920f2de6fe.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0113",
@@ -2923,7 +2923,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2937,7 +2937,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791240896aee3b17e89837cda041683eaeb0e1174.jpeg"
     },
     "stockCantidad": 29,
-    "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0114",
@@ -2949,7 +2949,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2963,7 +2963,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298136c4beddfa42f9c710e66c3adcf4e89cff.jpeg"
     },
     "stockCantidad": 96,
-    "descripcionCorta": "Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0115",
@@ -2975,7 +2975,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -2989,7 +2989,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895739633f6751b9800478f4770934aadbe6e490.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0117",
@@ -3001,7 +3001,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3015,7 +3015,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922755056dec0ac277436251f6f05b1cf8114747.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0118",
@@ -3027,7 +3027,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3041,7 +3041,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922757558fbdface86c4f197e85e084bcbbbda1c.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0119",
@@ -3053,7 +3053,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3067,7 +3067,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275523382602d1fdbb79fca53679b496899fdd.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0120",
@@ -3079,7 +3079,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3093,7 +3093,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275700fbba297f6787a1d75c4bc148001b2912.jpeg"
     },
     "stockCantidad": 19,
-    "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0121",
@@ -3105,7 +3105,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3119,7 +3119,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275388000914c51765d68270a2d61da4bb5549.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0122",
@@ -3131,7 +3131,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3145,7 +3145,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932969678928f968160947b63e1afac3f54e0049.jpeg"
     },
     "stockCantidad": 36,
-    "descripcionCorta": "Umbro · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0123",
@@ -3157,7 +3157,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3171,7 +3171,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17912404388f450664fddaa9d0609fde00533aad39.jpeg"
     },
     "stockCantidad": 23,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0124",
@@ -3183,7 +3183,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3197,7 +3197,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897712859f355f460304a039a801620b2b0c6876.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0125",
@@ -3209,7 +3209,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3223,7 +3223,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329724866a9d4d357b5065035564bc952cb7160.jpeg"
     },
     "stockCantidad": 49,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0126",
@@ -3235,7 +3235,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3249,7 +3249,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922747786a32e45c95270bacbdb58cfd3aa29860.jpeg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0127",
@@ -3261,7 +3261,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3275,7 +3275,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179060531386bad70043bf541f01d943c9d7a58a6e.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "NR · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "NR · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0128",
@@ -3287,7 +3287,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3301,7 +3301,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792274947848cee1f797c1abb5c476ccde347f6d4.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "NR · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "NR · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0129",
@@ -3313,7 +3313,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3327,7 +3327,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329732373be6d7782711764063518eda1a4055d.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0130",
@@ -3339,7 +3339,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3353,7 +3353,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178976911993e849ea5dd50cdba2cbe1b9b67830d7.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0131",
@@ -3365,7 +3365,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3379,7 +3379,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296938e52d82796867d2a84a0d92df36d99c3b.jpeg"
     },
     "stockCantidad": 21,
-    "descripcionCorta": "Champions · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Champions · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0132",
@@ -3391,7 +3391,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3405,7 +3405,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297549490431ca7c7bc250926b3d6ea87a4549.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Galex · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Galex · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0133",
@@ -3417,7 +3417,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3431,7 +3431,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789769142d376baf1854b784c5983873e48ebc47d.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0134",
@@ -3443,7 +3443,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3457,7 +3457,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895733939dbc50d6646e9ff43f231524ac71ac65.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0135",
@@ -3469,7 +3469,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3483,7 +3483,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897694244976b7c991376cf81aa15c5a7a74377d.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0136",
@@ -3495,7 +3495,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3509,7 +3509,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275331362d1776581be7f404077f042d547d23.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0137",
@@ -3521,7 +3521,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3535,7 +3535,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792274845c51d59c3b782f13bf902b4f484eae709.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Topper · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0138",
@@ -3547,7 +3547,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3561,7 +3561,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932971046a4ba8b92afc491bbe62b7cb4fdb7ff8.jpeg"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0139",
@@ -3573,7 +3573,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3587,7 +3587,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771269f22ec356706b63c46508a21977b947c3.jpeg"
     },
     "stockCantidad": 46,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0140",
@@ -3599,7 +3599,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3613,7 +3613,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924142913980b5c933076d5cec9d7feecf3b5836.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0141",
@@ -3625,7 +3625,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3639,7 +3639,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297860216083022a0b5cc272cc29d59d34cbab.jpeg"
     },
     "stockCantidad": 63,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0142",
@@ -3651,7 +3651,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3665,7 +3665,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414229d872b2024d1aa1133029e0055231213d.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0143",
@@ -3677,7 +3677,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3691,7 +3691,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901773762fbd6cf13f6cabef48a6df8e2ca9afdb.jpeg"
     },
     "stockCantidad": 24,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0144",
@@ -3703,7 +3703,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3717,7 +3717,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297519b508336e5d141de00eac8ab6886f3b50.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0145",
@@ -3729,7 +3729,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3743,7 +3743,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297754b9e65e5fbd4c6e39eb2e2458c124a5c8.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0146",
@@ -3755,7 +3755,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3769,7 +3769,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793297147401873dfdf325d409025f1ee26fea5e2.jpeg"
     },
     "stockCantidad": 50,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0147",
@@ -3781,7 +3781,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3795,7 +3795,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932978880cb037120b3c639ccd737f87fb193dac.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0148",
@@ -3807,7 +3807,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3821,7 +3821,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790177307c2209bade9e4b8b0d19fba6cdb23c54e.jpeg"
     },
     "stockCantidad": 51,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0149",
@@ -3833,7 +3833,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3847,7 +3847,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793298101cbdd6fe9c02f4f9e66e5e72d6713070e.jpeg"
     },
     "stockCantidad": 17,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0150",
@@ -3859,7 +3859,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3873,7 +3873,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179329794543db25ba07e19b2142357711b96e60eb.jpeg"
     },
     "stockCantidad": 37,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0151",
@@ -3885,7 +3885,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3899,7 +3899,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790631364f72f18c4ba638165d29b958e5372f296.jpeg"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0152",
@@ -3911,7 +3911,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3925,7 +3925,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932978094e0346cdb1e183fd3fc3be0489a2e3c3.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0153",
@@ -3937,7 +3937,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3951,7 +3951,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582581070e60ff9328350509e384c3cdc432c8.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche UCL + campeon · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL + campeon · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0154",
@@ -3963,7 +3963,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -3977,7 +3977,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895828059f802a53025dc95963ace5368df51a1a.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0155",
@@ -3989,7 +3989,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4003,7 +4003,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-13-04-39-b0f9fe7718b366306b17948663202249-640-0.webp"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0156",
@@ -4015,7 +4015,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4029,7 +4029,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895828858d1a0cf25ee2fc1238356efe6b3f2bb2.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0157",
@@ -4041,7 +4041,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4055,7 +4055,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-13-04-39-2-7862c47eeb5e6e3e5d17948663887688-640-0.webp"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0158",
@@ -4067,7 +4067,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4081,7 +4081,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582815e7accc65412109ed7c46de92c7ff6f96.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Nike · Parches final MDC · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parches final MDC · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0159",
@@ -4093,7 +4093,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4107,7 +4107,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/e819db074276.png"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0160",
@@ -4119,7 +4119,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4133,7 +4133,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/7def67eb7bff.png"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0161",
@@ -4145,7 +4145,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4159,7 +4159,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/178819614869c29f2c8fa0d5544c9579290d1c1948.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Parche mundial 2002 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2002 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0162",
@@ -4171,7 +4171,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4185,7 +4185,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582543962ef83d5a0a9dee62239e7bfa985225.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche Brasileirao · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Brasileirao · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0163",
@@ -4197,7 +4197,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4211,7 +4211,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582508b8edb442033852dfe07d62468c4e654c.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Parche Serie A · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Parche Serie A · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0164",
@@ -4223,7 +4223,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4237,7 +4237,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/8f2e91c9e698.png"
     },
     "stockCantidad": 35,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0165",
@@ -4249,7 +4249,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4263,7 +4263,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/5065d472c875.png"
     },
     "stockCantidad": 31,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0166",
@@ -4275,7 +4275,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4289,7 +4289,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582480b9142079e1863792f2cbc985e1df5e6f.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0167",
@@ -4301,7 +4301,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4315,7 +4315,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958249306350fd9786880713d8e60f82f9d7ba3.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0170",
@@ -4327,7 +4327,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4341,7 +4341,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/09e9f88ff51a.png"
     },
     "stockCantidad": 21,
-    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0171",
@@ -4353,7 +4353,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4367,7 +4367,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941730821379aee05494b8935fed41f7975e01e.jpeg"
     },
     "stockCantidad": 73,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0172",
@@ -4379,7 +4379,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4393,7 +4393,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/3f35dc48a3e9.png"
     },
     "stockCantidad": 35,
-    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0173",
@@ -4405,7 +4405,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4419,7 +4419,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789493922da6f984761a7c5353e4ea8ab3ba9abd2.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0174",
@@ -4431,7 +4431,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4445,7 +4445,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-38-45-2d381ec88b59b5894d17948441241476-640-0.webp"
     },
     "stockCantidad": 70,
-    "descripcionCorta": "Adidas · Parche Brasileirao + campeon · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Brasileirao + campeon · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0175",
@@ -4457,7 +4457,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4471,7 +4471,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895824706ca5ddc16ec6a076c24aa21f6b481b53.jpeg"
     },
     "stockCantidad": 17,
-    "descripcionCorta": "Adidas · Parche final Libertadores · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche final Libertadores · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0176",
@@ -4483,7 +4483,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4497,7 +4497,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/74fc35cd628d.png"
     },
     "stockCantidad": 55,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0177",
@@ -4509,7 +4509,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4523,7 +4523,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/7fef9ade227c.png"
     },
     "stockCantidad": 43,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0178",
@@ -4535,7 +4535,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4549,7 +4549,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/photoroom_017_20260125_203432-963de3be9c2e54b24e17693845002041-640-0.webp"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0179",
@@ -4561,7 +4561,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4575,7 +4575,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585421831ab335483a9fb664afb865caf7dd67.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche mundial 2006 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0180",
@@ -4587,7 +4587,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4601,7 +4601,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941755122176b782b01d16fad57821036327c71.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0181",
@@ -4613,7 +4613,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4627,7 +4627,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789419120d477bfd831638921a6160d3e4a55f8e2.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0182",
@@ -4639,7 +4639,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4653,7 +4653,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196126ba45353b3b8c124035146587059c4ea9.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Parche Eurocopa 2004 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Eurocopa 2004 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0183",
@@ -4665,7 +4665,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4679,7 +4679,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789493531f633e1479e380c20e177054619588dd6.jpeg"
     },
     "stockCantidad": 62,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0184",
@@ -4691,7 +4691,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4705,7 +4705,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/4996d101983f.png"
     },
     "stockCantidad": 47,
-    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0185",
@@ -4717,7 +4717,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4731,7 +4731,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958539708dbd4bfa6f5c4eba35585cbd536cddb.jpeg"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0186",
@@ -4743,7 +4743,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4757,7 +4757,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958537779186103b79f7b8e3187f5d699d33a5f.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Parche Euro 2004 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Euro 2004 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0187",
@@ -4769,7 +4769,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4783,7 +4783,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941785435bb808014d30ccf36d62c9014a3a42e.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0188",
@@ -4795,7 +4795,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4809,7 +4809,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894926264806c3c17af168118ac815c95d0a85c2.jpeg"
     },
     "stockCantidad": 22,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0189",
@@ -4821,7 +4821,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4835,7 +4835,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196051c6143c4381bfed2bf97dc1e3044fb2cc.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Umbro · Parche Eurocopa · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Parche Eurocopa · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0190",
@@ -4847,7 +4847,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4861,7 +4861,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788196022cea9da2c69b54cbbcee0d19b4c2899db.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Parche Eurocopa · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Eurocopa · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0191",
@@ -4873,7 +4873,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4887,7 +4887,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852482751428a55b24d027f7bdeeb22ebdafc.jpeg"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0192",
@@ -4899,7 +4899,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4913,7 +4913,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852662751428a55b24d027f7bdeeb22ebdafc.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0193",
@@ -4925,7 +4925,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4939,7 +4939,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-17-2-0810f9e0f54e3cc4c617948446222588-640-0.webp"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0194",
@@ -4951,7 +4951,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4965,7 +4965,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-16-2-0a9e21ea8d75f7977f17948446577413-640-0.webp"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0195",
@@ -4977,7 +4977,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -4991,7 +4991,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895853280907299cc752b45c0b823727ac144491.jpeg"
     },
     "stockCantidad": 28,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0196",
@@ -5003,7 +5003,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5017,7 +5017,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941431571e2049a9faaaac11b30e30a320c1011.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0197",
@@ -5029,7 +5029,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5043,7 +5043,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894183134b226bb896b0e7eb8623004c6a7a37cd.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche eliminatorias · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0198",
@@ -5055,7 +5055,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5069,7 +5069,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585206036fdfe6bfb0c94f2caa94f5a0accd9f.jpeg"
     },
     "stockCantidad": 21,
-    "descripcionCorta": "Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0199",
@@ -5081,7 +5081,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5095,7 +5095,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895852208d17e66cbabfd211b7d113bebf692f96.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0200",
@@ -5107,7 +5107,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5121,7 +5121,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789585171c965f4f8c623195e70a8678a61022d28.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Puma · Parche mundial 2006 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Parche mundial 2006 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0207",
@@ -5133,7 +5133,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "MANGA_LARGA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5147,7 +5147,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895824426e908825c8cb18f612d738abd1ed5c5e.jpeg"
     },
     "stockCantidad": 13,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0208",
@@ -5159,7 +5159,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5173,7 +5173,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941985512e2db1af4c0e2a19b0f06ae4c03e922.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0209",
@@ -5185,7 +5185,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5199,7 +5199,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789419843cabcc6018ba7301d90dc1e38264d9ee0.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0210",
@@ -5211,7 +5211,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5225,7 +5225,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894984582ec10657328b15d22b2cc11b9005f7f4.jpeg"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0211",
@@ -5237,7 +5237,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5251,7 +5251,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949849533d88e0083de546d041215a0ecdacc29.jpeg"
     },
     "stockCantidad": 39,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0212",
@@ -5263,7 +5263,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5277,7 +5277,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17881959287da25efee86126c827d4e39ba95b68e4.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Reebock · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0213",
@@ -5289,7 +5289,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5303,7 +5303,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897715070584ddbf99029ca2ab5081a84885a8fa.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Reebock · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0214",
@@ -5315,7 +5315,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5329,7 +5329,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895850685148ea4bfd45707d8e1d8c866a1bc369.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Reebock · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Reebock · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0215",
@@ -5341,7 +5341,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5355,7 +5355,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895849895c9e14006fe9dbb8cc7bda5f0f7f3bac.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0216",
@@ -5367,7 +5367,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5381,7 +5381,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584957ba711f2cd462e8e75e82619aef8cd92e.jpeg"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0217",
@@ -5393,7 +5393,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5407,7 +5407,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198694c526bb0aca392db5c422e577433e791.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0218",
@@ -5419,7 +5419,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5433,7 +5433,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941988887c38a3bd408cb0a19096c582d6a1caa.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0219",
@@ -5445,7 +5445,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5459,7 +5459,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/c79575b6a66a.png"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0220",
@@ -5471,7 +5471,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5485,7 +5485,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895850182352081b2057e94657c5fcd120bc50d7.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0221",
@@ -5497,7 +5497,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5511,7 +5511,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771397220cb05f54df200e18d2c07fa61f1120.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0222",
@@ -5523,7 +5523,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5537,7 +5537,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584563e676a6c366bd3e7919788236a6ee11dc.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0223",
@@ -5549,7 +5549,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5563,7 +5563,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/1788195634d2630105a720d21eac97d44d6d3b76e4.jpeg"
     },
     "stockCantidad": 41,
-    "descripcionCorta": "Umbro · Parche FA CUP · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Umbro · Parche FA CUP · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0224",
@@ -5575,7 +5575,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5589,7 +5589,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895845907d2a00324c89fa9d36669c82f66e9b74.jpeg"
     },
     "stockCantidad": 19,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0225",
@@ -5601,7 +5601,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5615,7 +5615,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958452826f02091c47b8fbd889822af12863c5c.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Nike · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0226",
@@ -5627,7 +5627,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5641,7 +5641,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-18-1-3afdc7e2e0b2ceb2b017948448392519-640-0.webp"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0227",
@@ -5653,7 +5653,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5667,7 +5667,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771425f5b3a2b3b5161e63f4a463af2af25f28.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0228",
@@ -5679,7 +5679,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5693,7 +5693,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789771415c7c33fad43d882e8a84b832cd5651d05.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0229",
@@ -5705,7 +5705,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5719,7 +5719,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958451152ac53fc4e92069831259c48d5e95925.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0230",
@@ -5731,7 +5731,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5745,7 +5745,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958447512c491d9c91fb1942259faa8dc55be32.jpeg"
     },
     "stockCantidad": 24,
-    "descripcionCorta": "Adidas · Final UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0231",
@@ -5757,7 +5757,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5771,7 +5771,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584455b311f9f6d3520cbacccad155f46be712.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0232",
@@ -5783,7 +5783,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5797,7 +5797,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498415135185246179b4bf817aa1f356254c6d.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Mizuno · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Mizuno · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0233",
@@ -5809,7 +5809,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5823,7 +5823,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199099c3fb8ffa6bda56ca5b30cbf076de835.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0234",
@@ -5835,7 +5835,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5849,7 +5849,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498395276f0ec34a2ab7f7c6b7d77c85d393d1.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Parche Premier Laegue · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Premier Laegue · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0235",
@@ -5861,7 +5861,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5875,7 +5875,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584186d77364f570d8c64701a77c2deb7387f0.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0236",
@@ -5887,7 +5887,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5901,7 +5901,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584429d0ec9b1cc7b52f414bf6f1207c5bcfea.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0237",
@@ -5913,7 +5913,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5927,7 +5927,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498379d3a21a52309ae3027be1841b05f84ef3.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Kappa · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0238",
@@ -5939,7 +5939,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5953,7 +5953,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/0ebe02f30a21.png"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0239",
@@ -5965,7 +5965,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -5979,7 +5979,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/a685c2d5da88.png"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0240",
@@ -5991,7 +5991,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6005,7 +6005,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415956882bc14ad36217c72e8d15c8c2344d4c.jpeg"
     },
     "stockCantidad": 46,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0241",
@@ -6017,7 +6017,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6031,7 +6031,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498362e63bc7bdcbe3e7bf1bbde4a1acc585ed.jpeg"
     },
     "stockCantidad": 17,
-    "descripcionCorta": "Adidas · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0243",
@@ -6043,7 +6043,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "OTRAS_LIGAS",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6057,7 +6057,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-41-19-3-f6c8ae7dcc6ad9ae9317948448024257-640-0.webp"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "New Balance · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "New Balance · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0244",
@@ -6069,7 +6069,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6083,7 +6083,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894156825036c23444196943aca891c57091302e.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0245",
@@ -6095,7 +6095,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6109,7 +6109,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894182355d8746559b16d78cd6773981ed3cdefd.jpeg"
     },
     "stockCantidad": 21,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0246",
@@ -6121,7 +6121,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6135,7 +6135,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/psg-4ta-20-21.jpg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0247",
@@ -6147,7 +6147,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6161,7 +6161,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498339013ad0c1cd40e6cf4873bf7904ab3248.jpeg"
     },
     "stockCantidad": 26,
-    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0248",
@@ -6173,7 +6173,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6187,7 +6187,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415427d35ce46f0e527a05c33af8110afb997a.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0249",
@@ -6199,7 +6199,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6213,7 +6213,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895840717af89fb2754b963e65ab902a1e1b4554.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0250",
@@ -6225,7 +6225,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6239,7 +6239,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789584058f5b11f3cd0243be32ad05c96606885c6.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Topper · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0251",
@@ -6251,7 +6251,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6265,7 +6265,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958400606ce92c77d2426becbfab1802a5cc667.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Topper · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Topper · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0252",
@@ -6277,7 +6277,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6291,7 +6291,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895840833671ee4d6c05baa009b9bfcde0d45478.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0253",
@@ -6303,7 +6303,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "ICONS",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6317,7 +6317,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199487c25f00e9b75459ab6b06c40ada5d764.jpeg"
     },
     "stockCantidad": 22,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0254",
@@ -6329,7 +6329,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6343,7 +6343,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894970117cc69231f13198289106b5ac6fa9a510.jpeg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0255",
@@ -6355,7 +6355,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6369,7 +6369,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498249f99692bc0b3db70e1405c93519e7121d.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0256",
@@ -6381,7 +6381,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6395,7 +6395,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498287051402413094bf19977e0f7e2ff1e0f0.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Patche UCL · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Patche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0257",
@@ -6407,7 +6407,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6421,7 +6421,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-14-18-10-1-fc9bb2c20d0de81db817948662563273-640-0.webp"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0258",
@@ -6433,7 +6433,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6447,7 +6447,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949694698996b33b68286b0f105290271a23170.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Adidas · Parche La Liga · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche La Liga · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0259",
@@ -6459,7 +6459,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6473,7 +6473,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789769754e8775d7a511daac9384706cbf60abf96.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0260",
@@ -6485,7 +6485,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6499,7 +6499,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583936ba60a49cb34aa528b8da207dda0432ed.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Diadora · Parche Calcio · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Diadora · Parche Calcio · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0261",
@@ -6511,7 +6511,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "CAMPERA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 80000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6525,7 +6525,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17901770920b36b5b89ac9975e9f5736a9bebd9d72.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0262",
@@ -6537,7 +6537,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6551,7 +6551,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789583915ced35b3c562979183699e31169c34fca.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0263",
@@ -6563,7 +6563,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6577,7 +6577,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949683214f1f5818b5a85d4713d48201f795ee3.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "New Balance · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "New Balance · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0264",
@@ -6589,7 +6589,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6603,7 +6603,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949684763fb9190709c08f317d2d36209e3128b.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "New Balance · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "New Balance · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0265",
@@ -6615,7 +6615,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6629,7 +6629,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792414078b37daed8ed563fa0400f9ef9ad65f2fc.jpeg"
     },
     "stockCantidad": 54,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -6653,7 +6653,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6667,7 +6667,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980179d0313925aa8d0f44c58440a9acd8158.jpeg"
     },
     "stockCantidad": 95,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -6701,7 +6701,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6715,7 +6715,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17932980507d5cd8d1af4890e724013eaa66a70d6c.jpeg"
     },
     "stockCantidad": 72,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -6749,7 +6749,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6763,7 +6763,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17924140512e4ae4c5e4a5a0ce1d4609e80dfc4bf5.jpeg"
     },
     "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -6792,7 +6792,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6806,7 +6806,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415166c692a4c66f0a17f8e8d5f9177679ad6b.jpeg"
     },
     "stockCantidad": 83,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
@@ -6830,7 +6830,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6844,7 +6844,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415087a593efae6b30a913fc7380f7a04827b0.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0271",
@@ -6856,7 +6856,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6870,7 +6870,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789415072295304d8f30f699a5eea354c5ab28f2d.jpeg"
     },
     "stockCantidad": 24,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
@@ -6889,7 +6889,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6903,7 +6903,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894142874daef8862823a247f84ed8e60500298f.jpeg"
     },
     "stockCantidad": 64,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0273",
@@ -6915,7 +6915,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6929,7 +6929,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414790a4609fc349251386605156fb7951ce6a.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
@@ -6948,7 +6948,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -6962,7 +6962,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/61cebb5a0353.png"
     },
     "stockCantidad": 61,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -6986,7 +6986,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7000,7 +7000,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496578ce84e3349026a573e28a42d6908ca15d.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0276",
@@ -7012,7 +7012,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7026,7 +7026,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894965637d2ba617a25a57c4b6458ed0b922bb6b.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 49",
@@ -7045,7 +7045,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7059,7 +7059,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894147418650c946c7607b28f8bb7a832b3fbb7f.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -7078,7 +7078,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7092,7 +7092,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414699670f83743efe36069a11e491225ec3e8.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 19",
@@ -7111,7 +7111,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7125,7 +7125,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496529947fc6112358e032b1aa281a69ce81c9.jpeg"
     },
     "stockCantidad": 10,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
@@ -7149,7 +7149,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7163,7 +7163,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894964914a356117b7427ad79bb9bc69447c451f.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 8",
@@ -7182,7 +7182,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7196,7 +7196,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789414686b892316373c0c882080a7c3b9eee6f4a.jpeg"
     },
     "stockCantidad": 43,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 2",
@@ -7215,7 +7215,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7229,7 +7229,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050797837478c8363382278f71acab0eff2bbd.jpg"
     },
     "stockCantidad": 48,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0284",
@@ -7241,7 +7241,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7255,7 +7255,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1790176982e7e89a0f392c791aaa08e839102e50ec.jpeg"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0285",
@@ -7267,7 +7267,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7281,7 +7281,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960480500409230ba7048674ea15093f4186fd37.jpg"
     },
     "stockCantidad": 51,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -7305,7 +7305,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7319,7 +7319,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/17969283453e690eb49e988917ba799fda725c870b.jpg"
     },
     "stockCantidad": 36,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0287",
@@ -7331,7 +7331,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7345,7 +7345,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928225dce5bef42912c4f6358dd56c50e433c1.jpg"
     },
     "stockCantidad": 48,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0288",
@@ -7357,7 +7357,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7371,7 +7371,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/179604801567f99c818fbbb398630190f49f5abd7e.jpg"
     },
     "stockCantidad": 9,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0289",
@@ -7383,7 +7383,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7397,7 +7397,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048096f497b18354af72a178e01050c56827db.jpg"
     },
     "stockCantidad": 31,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 11",
@@ -7416,7 +7416,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7430,7 +7430,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928251fcdb394841c3ff329c787a11a521441e.jpg"
     },
     "stockCantidad": 51,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -7454,7 +7454,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7468,7 +7468,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050909843abe7daec71bdae45d547319ebfddf.jpg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0292",
@@ -7480,7 +7480,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7494,7 +7494,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/179604822913134fa98726214e65898e2a438b751e.jpg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0293",
@@ -7506,7 +7506,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7520,7 +7520,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/17922751151cc30a0ed4e8e64f842852a1f52ae61d.jpeg"
     },
     "stockCantidad": 87,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -7544,7 +7544,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7558,7 +7558,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050821c09373f1c06ccfee31ef1ac045c7e04d.jpg"
     },
     "stockCantidad": 97,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -7582,7 +7582,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BUNDESLIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7596,7 +7596,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791561669554e7c9ec1741b0ea3e4a76fe84b51a8.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0296",
@@ -7608,7 +7608,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7622,7 +7622,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/179227504595f0bbfca8f3ece3677d310240551313.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0297",
@@ -7634,7 +7634,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7648,7 +7648,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048065437af13e9a8593c360eadc3461d1b8a5.jpg"
     },
     "stockCantidad": 42,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 17",
@@ -7672,7 +7672,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7686,7 +7686,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047839ddee5577da1a034586cf666a06cf6e42.jpg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 6",
@@ -7705,7 +7705,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7719,7 +7719,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796047806f80a1a158202440bf95661e85d5be1b6.jpg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 6",
@@ -7738,7 +7738,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7752,7 +7752,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791561613e17d02f9656d6eabd49585a6437eb703.jpeg"
     },
     "stockCantidad": 1,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0301",
@@ -7764,7 +7764,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7778,7 +7778,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796050862251584f918d427de35df50423c2c7af4.jpg"
     },
     "stockCantidad": 67,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "Sin número",
@@ -7802,7 +7802,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7816,7 +7816,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960478252fd8f10a82366aa40605a512fe1fcd5e.jpg"
     },
     "stockCantidad": 20,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -7835,7 +7835,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7849,7 +7849,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960479996346f8f4ae2ed2824372032b38b4ccd1.jpg"
     },
     "stockCantidad": 14,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0304",
@@ -7861,7 +7861,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7875,7 +7875,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/1796048117b22abe034fbd2f4830e302d7ad359e0a.jpg"
     },
     "stockCantidad": 34,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -7899,7 +7899,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGA_ARGENTINA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7913,7 +7913,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/11/17960508948cadf38973a6eebfeaaaf8623c1d832e.jpg"
     },
     "stockCantidad": 35,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0306",
@@ -7925,7 +7925,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7939,7 +7939,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179017728330797054fdd64d1191b34e77c2f2a6fa.jpeg"
     },
     "stockCantidad": 12,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -7958,7 +7958,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7972,7 +7972,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/179017702091c526e1aa57597668f04b43640135ab.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0308",
@@ -7984,7 +7984,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -7998,7 +7998,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/12/1796928279ac1d0d1c5ba5fb3cdedf31d7d75ea15c.jpg"
     },
     "stockCantidad": 28,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0309",
@@ -8010,7 +8010,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LIGUE_1",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8024,7 +8024,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949639533d71ce149bbefac3c641c51d1b34b64.jpeg"
     },
     "stockCantidad": 19,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
@@ -8048,7 +8048,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8062,7 +8062,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496345b5cb9317516a197cd86b6cd880b0a2f2.jpeg"
     },
     "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
@@ -8081,7 +8081,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "SHORT",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 45000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8095,7 +8095,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789496364f315a6c193a9b3f8ba3eef3094f0319c.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días).",
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 7",
@@ -8114,7 +8114,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8128,7 +8128,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "assets/stock/843ba0da18ae.png"
     },
     "stockCantidad": 18,
-    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0315",
@@ -8140,7 +8140,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8154,7 +8154,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894154196c710a1b3a0ef2eab1d9e325e5cb91a1.jpeg"
     },
     "stockCantidad": 32,
-    "descripcionCorta": "Adidas · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0316",
@@ -8166,7 +8166,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8180,7 +8180,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789416128850679d06021635c976d5ff05272f433.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Puma · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Puma · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0317",
@@ -8192,7 +8192,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8206,7 +8206,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178958228989c8eed792b645aea2b176eafd4666a3.jpeg"
     },
     "stockCantidad": 11,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0318",
@@ -8218,7 +8218,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "PREMIER_LEAGUE",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8232,7 +8232,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582310c4886d552b53f883e7e5095c667e8f6d.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0319",
@@ -8244,7 +8244,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SELECCIONES",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8258,7 +8258,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941529146d77614f689f473c14829a6ac84ef48.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0320",
@@ -8270,7 +8270,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "LALIGA",
     "version": "HINCHA",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 55000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8284,7 +8284,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894968112e4db217e12c1ea35e8370f46b1849c5.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Parche La Liga · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0321",
@@ -8296,7 +8296,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8310,7 +8310,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-38-50-2-52924158a25abb893417948440360174-640-0.webp"
     },
     "stockCantidad": 24,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0322",
@@ -8322,7 +8322,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "BRASILEIRAO",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8336,7 +8336,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-38-51-4-9efa7f66bfc5f45f4d17948440073272-640-0.webp"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Nike · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Nike · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0323",
@@ -8348,7 +8348,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "JUGADOR",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 60000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8362,7 +8362,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178949679419152d4f76402c855ccef9e9b2c549cd.jpeg"
     },
     "stockCantidad": 13,
-    "descripcionCorta": "Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0324",
@@ -8374,7 +8374,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "liga": "SERIE_A",
     "version": "RETRO",
     "modalidad": "STOCK",
-    "demoraEstimada": "3 a 4 días",
+    "demoraEstimada": "Entrega en la semana",
     "precio": 65000,
     "porcentajeSenia": 70,
     "tallesDisponibles": [
@@ -8388,6 +8388,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895839017284c47e39617c69e383b92543ddf429.jpeg"
     },
     "stockCantidad": 7,
-    "descripcionCorta": "Kappa · Parche Serie A · Stock inmediato (3 a 4 días)."
+    "descripcionCorta": "Kappa · Parche Serie A · Stock inmediato (entrega en la semana)."
   }
 ];

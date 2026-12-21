@@ -10,7 +10,7 @@ import { ModalidadVenta } from '../../../core/models/producto.model';
         class="inline-flex items-center gap-1.5 rounded-full bg-brand-dark/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-brand-mint ring-1 ring-inset ring-brand-mint/30 backdrop-blur-sm"
       >
         <span class="h-1.5 w-1.5 rounded-full bg-brand-mint"></span>
-        Stock · 3 a 4 días
+        Stock · Entrega en la semana
       </span>
     } @else {
       <span

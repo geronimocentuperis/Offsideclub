@@ -34,7 +34,7 @@ export class WhatsappService {
     const lineasItems = data.items.map((item, idx) => {
       const etiquetaModalidad =
         item.modalidad === 'STOCK'
-          ? 'Stock inmediato (3-4 días)'
+          ? 'Stock inmediato (Entrega en la semana)'
           : `Por encargue (${item.demoraEstimada ?? '10-15 días hábiles'})`;
 
       const extras = [

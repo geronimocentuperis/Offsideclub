@@ -1,5 +1,6 @@
 import { Location } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { LigaClub, Talle, VarianteDorsal } from '../../core/models/producto.model';
@@ -512,8 +513,27 @@ export class ProductoDetalleComponent {
   private readonly catalogo = inject(CatalogoService);
   private readonly carrito = inject(CarritoService);
 
-  private readonly slug = this.route.snapshot.paramMap.get('slug') ?? '';
-  protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug));
+  private readonly slug = signal(this.route.snapshot.paramMap.get('slug') ?? '');
+  protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug()));
+
+  constructor() {
+    this.route.paramMap.pipe(takeUntilDestroyed()).subscribe((params) => {
+      const nuevoSlug = params.get('slug') ?? '';
+      if (nuevoSlug !== this.slug()) {
+        this.slug.set(nuevoSlug);
+        this.talleSeleccionado.set(null);
+        this.dorsalSeleccionado.set(null);
+        this.usarDorsalCustom.set(false);
+        this.dorsalNombreCustom.set('');
+        this.dorsalNumeroCustom.set(null);
+        this.parcheSeleccionado.set('');
+        this.imagenPersonalizada.set(null);
+        this.imagenConError.set(false);
+        this.zoomActivo.set(false);
+        window.scrollTo(0, 0);
+      }
+    });
+  }
 
   protected readonly talleSeleccionado = signal<Talle | null>(null);
   protected readonly dorsalSeleccionado = signal<VarianteDorsal | null>(null);

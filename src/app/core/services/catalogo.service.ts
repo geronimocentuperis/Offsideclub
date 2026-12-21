@@ -19,6 +19,12 @@ export interface FiltrosCatalogo {
   talle: Talle | 'TODOS';
 }
 
+const normalizarTexto = (valor: string): string =>
+  valor
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+
 @Injectable({ providedIn: 'root' })
 export class CatalogoService {
   readonly productos = signal<Producto[]>([
@@ -26,6 +32,20 @@ export class CatalogoService {
     ...STOCK_INMEDIATO_CSV,
     ...PRODUCTOS_ENCARGUE_DESTACADOS,
   ]);
+
+  private readonly indiceBusqueda = new Map<string, string>(
+    this.productos().map((p) => [
+      p.id,
+      normalizarTexto(
+        [
+          p.nombre,
+          p.equipo,
+          p.temporada,
+          ...(p.variantesDorsal?.map((v) => v.dorsal) ?? []),
+        ].join(' ')
+      ),
+    ])
+  );
 
   obtenerPorSlug(slug: string): Producto | undefined {
     return this.productos().find((p) => p.slug === slug);
@@ -43,7 +63,8 @@ export class CatalogoService {
   }
 
   filtrar(filtros: FiltrosCatalogo): Producto[] {
-    const termino = filtros.busqueda.trim().toLowerCase();
+    const termino = normalizarTexto(filtros.busqueda.trim());
+    const palabras = termino ? termino.split(/\s+/) : [];
 
     return this.productos().filter((producto) => {
       if (filtros.categoria !== 'TODAS' && producto.categoria !== filtros.categoria) {
@@ -61,16 +82,11 @@ export class CatalogoService {
       if (filtros.talle !== 'TODOS' && !producto.tallesDisponibles.includes(filtros.talle)) {
         return false;
       }
-      if (termino) {
-        const coincideDorsal = producto.variantesDorsal?.some((v) =>
-          v.dorsal.toLowerCase().includes(termino)
-        );
-        const coincide =
-          producto.nombre.toLowerCase().includes(termino) ||
-          producto.equipo.toLowerCase().includes(termino) ||
-          producto.temporada.toLowerCase().includes(termino) ||
-          Boolean(coincideDorsal);
-        if (!coincide) return false;
+      if (palabras.length > 0) {
+        const texto = this.indiceBusqueda.get(producto.id) ?? '';
+        for (const palabra of palabras) {
+          if (!texto.includes(palabra)) return false;
+        }
       }
       return true;
     });

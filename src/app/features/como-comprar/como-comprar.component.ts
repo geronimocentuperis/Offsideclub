@@ -24,7 +24,7 @@ import { RouterLink } from '@angular/router';
           </span>
           <h2 class="mt-4 text-base font-bold text-neutral-900">Stock vs. Encargue</h2>
           <p class="mt-2 text-sm leading-relaxed text-neutral-600">
-            Las camisetas en <strong>Stock inmediato</strong> tienen demora de 3 a 4 días. Las <strong>Por Encargue</strong> tienen una demora estimada de 10 a 15 días hábiles desde la seña.
+            Las camisetas en <strong>Stock inmediato</strong> tienen <strong>entrega en la semana</strong>. Las <strong>Por Encargue</strong> tienen una demora estimada de 10 a 15 días hábiles desde la seña.
           </p>
         </div>
 

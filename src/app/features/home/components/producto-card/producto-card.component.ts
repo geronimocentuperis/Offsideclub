@@ -15,6 +15,8 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
           <img
             [src]="producto().imagenes.frente"
             [alt]="producto().nombre"
+            loading="lazy"
+            decoding="async"
             (error)="imagenConError.set(true)"
             class="h-full w-full object-contain transition duration-500 group-hover:scale-105"
           />

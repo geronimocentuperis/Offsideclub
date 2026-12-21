@@ -1,4 +1,4 @@
-import { Component, ElementRef, HostListener, computed, inject, signal } from '@angular/core';
+import { Component, ElementRef, HostListener, OnDestroy, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { CarritoService } from '../../../core/services/carrito.service';
@@ -47,7 +47,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
             </button>
           </div>
 
-          @if (busquedaAbierta() && busqueda().trim().length >= 2) {
+          @if (busquedaAbierta() && busquedaDebounced().trim().length >= 2) {
             <div class="absolute left-0 right-0 top-full mt-2 overflow-hidden rounded-2xl border border-white/15 bg-brand-surface shadow-2xl">
               @if (sugerencias().length > 0) {
                 <div class="max-h-96 divide-y divide-white/10 overflow-y-auto">
@@ -62,6 +62,10 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
                           <img
                             [src]="item.imagenes.frente"
                             [alt]="item.nombre"
+                            loading="lazy"
+                            decoding="async"
+                            width="44"
+                            height="44"
                             class="h-full w-full object-contain"
                           />
                         }
@@ -69,7 +73,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
                       <div class="min-w-0 flex-1">
                         <p class="truncate text-xs font-bold text-white">{{ item.nombre }}</p>
                         <p class="truncate text-[10px] text-neutral-400">
-                          {{ item.equipo }} · {{ item.modalidad === 'STOCK' ? 'Stock inmediato' : 'Por encargue' }}
+                          {{ item.equipo }} · {{ item.modalidad === 'STOCK' ? 'Entrega en la semana' : 'Por encargue' }}
                         </p>
                       </div>
                       <span class="shrink-0 text-xs font-black text-brand-mint">
@@ -87,7 +91,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
                 </button>
               } @else {
                 <div class="px-4 py-3 text-xs text-neutral-300">
-                  No encontramos prendas con "{{ busqueda().trim() }}".
+                  No encontramos prendas con "{{ busquedaDebounced().trim() }}".
                 </div>
               }
             </div>
@@ -227,17 +231,19 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
     </header>
   `,
 })
-export class NavbarComponent {
+export class NavbarComponent implements OnDestroy {
   protected readonly carrito = inject(CarritoService);
   private readonly catalogo = inject(CatalogoService);
   private readonly router = inject(Router);
   private readonly elementRef = inject(ElementRef);
   protected readonly menuAbierto = signal(false);
   protected readonly busqueda = signal('');
+  protected readonly busquedaDebounced = signal('');
   protected readonly busquedaAbierta = signal(false);
+  private debounceTimer: ReturnType<typeof setTimeout> | null = null;
 
   private readonly resultados = computed(() => {
-    const q = this.busqueda().trim();
+    const q = this.busquedaDebounced().trim();
     if (q.length < 2) return [];
     return this.catalogo.filtrar({
       busqueda: q,
@@ -253,8 +259,16 @@ export class NavbarComponent {
 
   protected readonly sugerencias = computed(() => {
     const lista = this.resultados();
-    const conFoto = lista.filter((p) => Boolean(p.imagenes.frente));
-    const sinFoto = lista.filter((p) => !p.imagenes.frente);
+    const conFoto: typeof lista = [];
+    const sinFoto: typeof lista = [];
+    for (const p of lista) {
+      if (p.imagenes.frente) {
+        if (conFoto.length < 6) conFoto.push(p);
+      } else if (sinFoto.length < 6) {
+        sinFoto.push(p);
+      }
+      if (conFoto.length === 6) break;
+    }
     return [...conFoto, ...sinFoto].slice(0, 6);
   });
 
@@ -270,6 +284,10 @@ export class NavbarComponent {
     { slug: 'otras-ligas', label: 'Otras Ligas' },
   ];
 
+  ngOnDestroy(): void {
+    if (this.debounceTimer) clearTimeout(this.debounceTimer);
+  }
+
   toggleMenu(event: Event): void {
     event.stopPropagation();
     this.menuAbierto.update((v) => !v);
@@ -280,10 +298,24 @@ export class NavbarComponent {
     this.busqueda.set(valor);
     this.busquedaAbierta.set(true);
     this.menuAbierto.set(false);
+
+    if (this.debounceTimer) clearTimeout(this.debounceTimer);
+    if (valor.trim().length < 2) {
+      this.busquedaDebounced.set(valor);
+      return;
+    }
+    this.debounceTimer = setTimeout(() => {
+      this.busquedaDebounced.set(valor);
+    }, 150);
   }
 
   buscarEnCatalogo(): void {
+    if (this.debounceTimer) {
+      clearTimeout(this.debounceTimer);
+      this.debounceTimer = null;
+    }
     const q = this.busqueda().trim();
+    this.busquedaDebounced.set(q);
     this.cerrarBusqueda();
     this.router.navigate(['/catalogo'], {
       queryParams: q ? { q } : undefined,

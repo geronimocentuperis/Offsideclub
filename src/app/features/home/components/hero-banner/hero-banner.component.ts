@@ -26,7 +26,7 @@ import { RouterLink } from '@angular/router';
             </span>
           </h1>
           <p class="mt-4 max-w-xl text-base leading-relaxed text-neutral-300">
-            Prendas seleccionadas en stock inmediato (3 a 4 días) y encargues a pedido (10 a 15 días) con seña transparente.
+            Prendas seleccionadas en stock inmediato (entrega en la semana) y encargues a pedido (10 a 15 días) con seña transparente.
             Coordiná tu entrega sin cargo por encuentro o recibila en tu domicilio.
           </p>
 
@@ -64,7 +64,7 @@ import { RouterLink } from '@angular/router';
               <div class="flex items-start gap-3">
                 <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand-mint"></span>
                 <div>
-                  <p class="font-semibold text-white">Stock inmediato · 3 a 4 días</p>
+                  <p class="font-semibold text-white">Stock inmediato · Entrega en la semana</p>
                   <p class="text-neutral-400">Listas para coordinar encuentro o despacho rápido.</p>
                 </div>
               </div>

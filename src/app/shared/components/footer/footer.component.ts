@@ -15,7 +15,7 @@ import { RouterLink } from '@angular/router';
             class="h-16 w-auto object-contain"
           />
           <p class="mt-3 text-sm leading-relaxed text-neutral-400">
-            Camisetas de fútbol seleccionadas: stock inmediato (3 a 4 días) y encargues personalizados con seña transparente.
+            Camisetas de fútbol seleccionadas: stock inmediato (entrega en la semana) y encargues personalizados con seña transparente.
           </p>
         </div>
 

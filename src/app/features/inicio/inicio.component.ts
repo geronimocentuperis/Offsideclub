@@ -56,7 +56,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
 
             <div class="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-6">
               <div>
-                <p class="text-2xl font-black text-brand-mint">3-4 días</p>
+                <p class="text-xl font-black text-brand-mint sm:text-2xl">En la semana</p>
                 <p class="text-[11px] uppercase tracking-wider text-neutral-400">Stock inmediato</p>
               </div>
               <div>
@@ -206,7 +206,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-brand-teal">
-            Stock inmediato · 3 a 4 días
+            Stock inmediato · Entrega en la semana
           </p>
           <h2 class="mt-1.5 text-2xl font-black tracking-tight text-neutral-900 sm:text-3xl">
             Camisetas destacadas
@@ -473,9 +473,9 @@ export class InicioComponent {
       subtitulo: 'Tiempos reales',
       titulo: 'Stock inmediato vs. Por encargue',
       resumen:
-        'Cada camiseta indica si está en stock inmediato (3 a 4 días) o por encargue directo (10 a 15 días hábiles).',
+        'Cada camiseta indica si está en stock inmediato (entrega en la semana) o por encargue directo (10 a 15 días hábiles).',
       detalles: [
-        'Stock inmediato: son las prendas publicadas en nuestro catálogo con entrega en 3 a 4 días.',
+        'Stock inmediato: son las prendas publicadas en nuestro catálogo con entrega en la semana.',
         'Por encargue: podés pedir modelos o talles especiales con una demora estimada de 10 a 15 días hábiles.',
         'En camisetas actuales podés sumar dorsal personalizado y/o parche por $5.000 adicionales.',
       ],

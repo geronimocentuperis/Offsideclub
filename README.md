@@ -38,7 +38,7 @@ Aplicación web de e-commerce para **Offside Club**, desarrollada con **Angular 
 | Camperas | `$ 80.000` | `$ 56.000` |
 | Dorsal personalizado y/o Parche | `+ $ 5.000` (único) | — |
 
-- **Stock inmediato:** entrega estimada de **3 a 4 días**.
+- **Stock inmediato:** **entrega en la semana**.
 - **Por encargue:** entrega estimada de **10 a 15 días hábiles** desde acreditada la seña.
 
 ---
