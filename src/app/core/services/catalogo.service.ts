@@ -62,10 +62,14 @@ export class CatalogoService {
         return false;
       }
       if (termino) {
+        const coincideDorsal = producto.variantesDorsal?.some((v) =>
+          v.dorsal.toLowerCase().includes(termino)
+        );
         const coincide =
           producto.nombre.toLowerCase().includes(termino) ||
           producto.equipo.toLowerCase().includes(termino) ||
-          producto.temporada.toLowerCase().includes(termino);
+          producto.temporada.toLowerCase().includes(termino) ||
+          Boolean(coincideDorsal);
         if (!coincide) return false;
       }
       return true;

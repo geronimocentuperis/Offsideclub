@@ -1,5 +1,6 @@
 import { Component, computed, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { FormsModule } from '@angular/forms';
+import { Router, RouterLink } from '@angular/router';
 import { CatalogoService } from '../../core/services/catalogo.service';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
 import { ProductoCardComponent } from '../home/components/producto-card/producto-card.component';
@@ -7,15 +8,17 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
 @Component({
   selector: 'app-inicio',
   standalone: true,
-  imports: [RouterLink, ArsCurrencyPipe, ProductoCardComponent],
+  imports: [FormsModule, RouterLink, ArsCurrencyPipe, ProductoCardComponent],
   template: `
-    <section class="relative overflow-hidden border-b border-white/10 bg-brand-dark text-white">
-      <div
-        class="pointer-events-none absolute -left-24 top-0 h-96 w-96 rounded-full bg-brand-mint/15 blur-3xl"
-      ></div>
-      <div
-        class="pointer-events-none absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-brand-cyan/20 blur-3xl"
-      ></div>
+    <section class="relative border-b border-white/10 bg-brand-dark text-white">
+      <div class="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          class="absolute -left-24 top-0 h-96 w-96 rounded-full bg-brand-mint/15 blur-3xl"
+        ></div>
+        <div
+          class="absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-brand-cyan/20 blur-3xl"
+        ></div>
+      </div>
 
       <div class="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
         <div class="grid items-center gap-10 lg:grid-cols-12">
@@ -37,7 +40,76 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
               Stock inmediato y encargues a pedido con seña transparente del 70%.
             </p>
 
-            <div class="mt-8 flex flex-wrap gap-3">
+            <form (ngSubmit)="buscarEnCatalogo()" class="relative z-30 mt-6 max-w-xl">
+              <div class="flex items-center gap-2 rounded-2xl border border-white/15 bg-brand-surface/95 p-1.5 shadow-xl focus-within:border-brand-mint">
+                <span class="pl-3 text-neutral-400" aria-hidden="true">
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+                  </svg>
+                </span>
+                <input
+                  type="search"
+                  name="busquedaHero"
+                  [ngModel]="busquedaHero()"
+                  (ngModelChange)="busquedaHero.set($event)"
+                  placeholder="Buscá club, selección, jugador o año (ej: Argentina, Boca, 2006)..."
+                  class="w-full bg-transparent px-2 py-2 text-xs text-white placeholder:text-neutral-400 focus:outline-none sm:text-sm"
+                />
+                <button
+                  type="submit"
+                  class="shrink-0 rounded-xl bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-4 py-2.5 text-[11px] font-extrabold uppercase tracking-[0.14em] text-brand-dark transition hover:opacity-90"
+                >
+                  Buscar
+                </button>
+              </div>
+
+              @if (busquedaHero().trim().length >= 2) {
+                <div class="absolute left-0 right-0 top-full mt-2 overflow-hidden rounded-2xl border border-white/15 bg-brand-surface shadow-2xl">
+                  @if (sugerenciasHero().length > 0) {
+                    <div class="divide-y divide-white/10">
+                      @for (item of sugerenciasHero(); track item.id) {
+                        <a
+                          [routerLink]="['/camiseta', item.slug]"
+                          class="flex items-center gap-3 px-3.5 py-2.5 transition hover:bg-white/10"
+                        >
+                          <div class="h-11 w-11 shrink-0 overflow-hidden rounded-lg bg-white p-1">
+                            @if (item.imagenes.frente) {
+                              <img
+                                [src]="item.imagenes.frente"
+                                [alt]="item.nombre"
+                                class="h-full w-full object-contain"
+                              />
+                            }
+                          </div>
+                          <div class="min-w-0 flex-1">
+                            <p class="truncate text-xs font-bold text-white">{{ item.nombre }}</p>
+                            <p class="truncate text-[10px] text-neutral-400">
+                              {{ item.equipo }} · {{ item.modalidad === 'STOCK' ? 'Stock inmediato' : 'Por encargue' }}
+                            </p>
+                          </div>
+                          <span class="shrink-0 text-xs font-black text-brand-mint">
+                            {{ item.precio | arsCurrency }}
+                          </span>
+                        </a>
+                      }
+                    </div>
+                    <button
+                      type="button"
+                      (click)="buscarEnCatalogo()"
+                      class="w-full border-t border-white/10 bg-brand-dark/80 px-4 py-2.5 text-center text-[11px] font-bold uppercase tracking-[0.15em] text-brand-cyan hover:bg-brand-dark hover:text-brand-mint"
+                    >
+                      Ver los {{ totalCoincidenciasHero() }} resultados en el catálogo →
+                    </button>
+                  } @else {
+                    <div class="px-4 py-3 text-xs text-neutral-300">
+                      No encontramos prendas con "{{ busquedaHero().trim() }}".
+                    </div>
+                  }
+                </div>
+              }
+            </form>
+
+            <div class="mt-6 flex flex-wrap gap-3">
               <a
                 href="#elegir-coleccion"
                 class="rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-7 py-3.5 text-xs font-extrabold uppercase tracking-[0.18em] text-brand-dark shadow-lg shadow-brand-cyan/20 transition hover:scale-[1.02]"
@@ -338,7 +410,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
 
                 <div>
                   <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                    2. Dorsal y/o Parche (+$5.000 total, solo camisetas/retro)
+                    2. Dorsal y/o Parche (+$5.000 total, solo camisetas actuales)
                   </p>
                   <div class="mt-2 flex flex-wrap gap-2">
                     <button
@@ -430,8 +502,39 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
 })
 export class InicioComponent {
   private readonly catalogo = inject(CatalogoService);
+  private readonly router = inject(Router);
 
   protected readonly pasoActivo = signal<number>(1);
+  protected readonly busquedaHero = signal('');
+
+  private readonly resultadosHero = computed(() => {
+    const q = this.busquedaHero().trim();
+    if (q.length < 2) return [];
+    return this.catalogo.filtrar({
+      busqueda: q,
+      categoria: 'TODAS',
+      liga: 'TODAS',
+      equipo: 'TODOS',
+      modalidad: 'TODAS',
+      talle: 'TODOS',
+    });
+  });
+
+  protected readonly totalCoincidenciasHero = computed(() => this.resultadosHero().length);
+
+  protected readonly sugerenciasHero = computed(() => {
+    const lista = this.resultadosHero();
+    const conFoto = lista.filter((p) => Boolean(p.imagenes.frente));
+    const sinFoto = lista.filter((p) => !p.imagenes.frente);
+    return [...conFoto, ...sinFoto].slice(0, 6);
+  });
+
+  buscarEnCatalogo(): void {
+    const q = this.busquedaHero().trim();
+    this.router.navigate(['/catalogo'], {
+      queryParams: q ? { q } : undefined,
+    });
+  }
 
   private readonly slugsDestacados = [
     'river-plate-icons-2026',
@@ -475,7 +578,7 @@ export class InicioComponent {
       detalles: [
         'Stock inmediato: son las prendas publicadas en nuestro catálogo con entrega en 3 a 4 días.',
         'Por encargue: podés pedir modelos o talles especiales con una demora estimada de 10 a 15 días hábiles.',
-        'En camisetas y retro podés sumar dorsal personalizado y/o parche por $5.000 adicionales.',
+        'En camisetas actuales podés sumar dorsal personalizado y/o parche por $5.000 adicionales.',
       ],
     },
     {

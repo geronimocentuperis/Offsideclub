@@ -302,7 +302,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               </div>
             }
 
-            @if ((prod.categoria === 'CAMISETAS' || prod.categoria === 'RETRO') && prod.liga !== 'ICONS') {
+            @if (prod.categoria === 'CAMISETAS' && prod.liga !== 'ICONS') {
               <div class="mt-6 space-y-4">
                 @if (prod.variantesDorsal?.length) {
                   <div>
@@ -395,7 +395,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                   </div>
                 }
 
-                @if (!(prod.categoria === 'RETRO' && prod.liga === 'LIGA_ARGENTINA')) {
+                @if (parchesDisponibles().length > 0) {
                   <div class="rounded-2xl border border-neutral-200 bg-white p-4">
                     <p class="mb-2.5 block text-xs font-bold uppercase tracking-wider text-neutral-900">
                       Parche oficial de competición (incluido en los +$5.000)
@@ -529,13 +529,12 @@ export class ProductoDetalleComponent {
 
   protected readonly parchesDisponibles = computed(() => {
     const prod = this.producto();
-    if (!prod) return [];
+    if (!prod || prod.categoria !== 'CAMISETAS' || prod.liga === 'ICONS') return [];
 
     const liga = prod.liga ?? 'OTRAS_LIGAS';
     const base = [...PARCHES_POR_LIGA[liga]];
-    const esActual = prod.categoria === 'CAMISETAS';
 
-    if (esActual && prod.equipo === 'Argentina') {
+    if (prod.equipo === 'Argentina') {
       return [
         { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
         { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
@@ -543,21 +542,21 @@ export class ProductoDetalleComponent {
       ];
     }
 
-    if (esActual && prod.equipo === 'España') {
+    if (prod.equipo === 'España') {
       return [
         { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
         ...base,
       ];
     }
 
-    if (esActual && prod.equipo === 'Inglaterra') {
+    if (prod.equipo === 'Inglaterra') {
       return [
         { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
         ...base,
       ];
     }
 
-    if (esActual && CLUBES_MUNDIAL_25.has(prod.equipo)) {
+    if (CLUBES_MUNDIAL_25.has(prod.equipo)) {
       base.push({
         nombre: 'Mundial de Clubes 25 USA',
         imagen: 'assets/parches/mundial-clubes-25.png',
