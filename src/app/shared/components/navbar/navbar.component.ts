@@ -1,23 +1,100 @@
-import { Component, ElementRef, HostListener, inject, signal } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { Component, ElementRef, HostListener, computed, inject, signal } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { CarritoService } from '../../../core/services/carrito.service';
+import { CatalogoService } from '../../../core/services/catalogo.service';
+import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
 
 @Component({
   selector: 'app-navbar',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive],
+  imports: [FormsModule, RouterLink, RouterLinkActive, ArsCurrencyPipe],
   template: `
     <header class="sticky top-0 z-40 border-b border-white/10 bg-brand-dark/95 backdrop-blur-md">
-      <div class="mx-auto flex h-24 max-w-6xl items-center justify-between px-4 sm:h-28 sm:px-6">
-        <a routerLink="/" class="flex items-center">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 sm:gap-x-6 sm:px-6 md:h-28 md:flex-nowrap md:py-0">
+        <a routerLink="/" class="flex shrink-0 items-center">
           <img
             src="assets/logo-offside-club.png"
             alt="Offside Club"
-            class="h-20 w-auto object-contain sm:h-24"
+            class="h-16 w-auto object-contain sm:h-20 md:h-24"
           />
         </a>
 
-        <nav class="flex items-center gap-4 sm:gap-6">
+        <form
+          (ngSubmit)="buscarEnCatalogo()"
+          class="relative z-50 order-3 w-full pb-1.5 md:order-none md:max-w-lg md:flex-1 md:pb-0"
+        >
+          <div class="flex items-center gap-1.5 rounded-full border border-white/15 bg-brand-surface/95 p-1 shadow-lg transition focus-within:border-brand-mint">
+            <span class="pl-3 text-neutral-400" aria-hidden="true">
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </span>
+            <input
+              type="search"
+              name="busquedaNavbar"
+              [ngModel]="busqueda()"
+              (ngModelChange)="alEscribir($event)"
+              (focus)="busquedaAbierta.set(true)"
+              placeholder="Buscá club, selección, jugador o año..."
+              class="w-full min-w-0 bg-transparent px-1.5 py-1.5 text-xs text-white placeholder:text-neutral-400 focus:outline-none sm:text-sm"
+            />
+            <button
+              type="submit"
+              class="shrink-0 rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.12em] text-brand-dark transition hover:opacity-90"
+            >
+              Buscar
+            </button>
+          </div>
+
+          @if (busquedaAbierta() && busqueda().trim().length >= 2) {
+            <div class="absolute left-0 right-0 top-full mt-2 overflow-hidden rounded-2xl border border-white/15 bg-brand-surface shadow-2xl">
+              @if (sugerencias().length > 0) {
+                <div class="max-h-96 divide-y divide-white/10 overflow-y-auto">
+                  @for (item of sugerencias(); track item.id) {
+                    <a
+                      [routerLink]="['/camiseta', item.slug]"
+                      (click)="cerrarBusqueda()"
+                      class="flex items-center gap-3 px-3.5 py-2.5 transition hover:bg-white/10"
+                    >
+                      <div class="h-11 w-11 shrink-0 overflow-hidden rounded-lg bg-white p-1">
+                        @if (item.imagenes.frente) {
+                          <img
+                            [src]="item.imagenes.frente"
+                            [alt]="item.nombre"
+                            class="h-full w-full object-contain"
+                          />
+                        }
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <p class="truncate text-xs font-bold text-white">{{ item.nombre }}</p>
+                        <p class="truncate text-[10px] text-neutral-400">
+                          {{ item.equipo }} · {{ item.modalidad === 'STOCK' ? 'Stock inmediato' : 'Por encargue' }}
+                        </p>
+                      </div>
+                      <span class="shrink-0 text-xs font-black text-brand-mint">
+                        {{ item.precio | arsCurrency }}
+                      </span>
+                    </a>
+                  }
+                </div>
+                <button
+                  type="button"
+                  (click)="buscarEnCatalogo()"
+                  class="w-full border-t border-white/10 bg-brand-dark/80 px-4 py-2.5 text-center text-[11px] font-bold uppercase tracking-[0.15em] text-brand-cyan transition hover:bg-brand-dark hover:text-brand-mint"
+                >
+                  Ver los {{ totalCoincidencias() }} resultados en el catálogo →
+                </button>
+              } @else {
+                <div class="px-4 py-3 text-xs text-neutral-300">
+                  No encontramos prendas con "{{ busqueda().trim() }}".
+                </div>
+              }
+            </div>
+          }
+        </form>
+
+        <nav class="flex shrink-0 items-center gap-4 sm:gap-6">
           <a
             routerLink="/"
             routerLinkActive="text-brand-mint font-semibold"
@@ -152,8 +229,34 @@ import { CarritoService } from '../../../core/services/carrito.service';
 })
 export class NavbarComponent {
   protected readonly carrito = inject(CarritoService);
+  private readonly catalogo = inject(CatalogoService);
+  private readonly router = inject(Router);
   private readonly elementRef = inject(ElementRef);
   protected readonly menuAbierto = signal(false);
+  protected readonly busqueda = signal('');
+  protected readonly busquedaAbierta = signal(false);
+
+  private readonly resultados = computed(() => {
+    const q = this.busqueda().trim();
+    if (q.length < 2) return [];
+    return this.catalogo.filtrar({
+      busqueda: q,
+      categoria: 'TODAS',
+      liga: 'TODAS',
+      equipo: 'TODOS',
+      modalidad: 'TODAS',
+      talle: 'TODOS',
+    });
+  });
+
+  protected readonly totalCoincidencias = computed(() => this.resultados().length);
+
+  protected readonly sugerencias = computed(() => {
+    const lista = this.resultados();
+    const conFoto = lista.filter((p) => Boolean(p.imagenes.frente));
+    const sinFoto = lista.filter((p) => !p.imagenes.frente);
+    return [...conFoto, ...sinFoto].slice(0, 6);
+  });
 
   protected readonly ligasMenu = [
     { slug: 'liga-argentina', label: 'Liga Argentina' },
@@ -170,12 +273,38 @@ export class NavbarComponent {
   toggleMenu(event: Event): void {
     event.stopPropagation();
     this.menuAbierto.update((v) => !v);
+    this.busquedaAbierta.set(false);
+  }
+
+  alEscribir(valor: string): void {
+    this.busqueda.set(valor);
+    this.busquedaAbierta.set(true);
+    this.menuAbierto.set(false);
+  }
+
+  buscarEnCatalogo(): void {
+    const q = this.busqueda().trim();
+    this.cerrarBusqueda();
+    this.router.navigate(['/catalogo'], {
+      queryParams: q ? { q } : undefined,
+    });
+  }
+
+  cerrarBusqueda(): void {
+    this.busquedaAbierta.set(false);
   }
 
   @HostListener('document:click', ['$event'])
   onDocumentClick(event: Event): void {
     if (!this.elementRef.nativeElement.contains(event.target)) {
       this.menuAbierto.set(false);
+      this.busquedaAbierta.set(false);
     }
+  }
+
+  @HostListener('document:keydown.escape')
+  onEscape(): void {
+    this.menuAbierto.set(false);
+    this.busquedaAbierta.set(false);
   }
 }
