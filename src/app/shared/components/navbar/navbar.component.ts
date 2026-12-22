@@ -38,7 +38,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
               [ngModel]="busqueda()"
               (ngModelChange)="alEscribir($event)"
               (focus)="busquedaAbierta.set(true)"
-              placeholder="Buscá club, selección, jugador o año..."
+              placeholder="Buscá club, selección o año..."
               class="w-full min-w-0 bg-transparent px-1.5 py-1.5 text-xs text-white placeholder:text-neutral-400 focus:outline-none sm:text-sm"
             />
             <button

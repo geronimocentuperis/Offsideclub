@@ -99,7 +99,7 @@ import { FiltrosCatalogo } from '../../../../core/services/catalogo.service';
           type="search"
           [ngModel]="busquedaLocal()"
           (ngModelChange)="cambiarBusqueda($event)"
-          placeholder="Jugador o año..."
+          placeholder="Club, selección o año..."
           class="w-full rounded-xl border border-neutral-300 bg-white px-3 py-2 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-brand-teal focus:outline-none"
         />
       </div>
