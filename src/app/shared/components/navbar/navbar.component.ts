@@ -1,6 +1,8 @@
 import { Component, ElementRef, HostListener, OnDestroy, computed, inject, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
-import { Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { NavigationEnd, Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { filter } from 'rxjs';
 import { CarritoService } from '../../../core/services/carrito.service';
 import { CatalogoService } from '../../../core/services/catalogo.service';
 import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
@@ -54,7 +56,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
                   @for (item of sugerencias(); track item.id) {
                     <a
                       [routerLink]="['/camiseta', item.slug]"
-                      (click)="cerrarBusqueda()"
+                      (click)="limpiarBusqueda()"
                       class="flex items-center gap-3 px-3.5 py-2.5 transition hover:bg-white/10"
                     >
                       <div class="h-11 w-11 shrink-0 overflow-hidden rounded-lg bg-white p-1">
@@ -241,6 +243,23 @@ export class NavbarComponent implements OnDestroy {
   protected readonly busquedaDebounced = signal('');
   protected readonly busquedaAbierta = signal(false);
   private debounceTimer: ReturnType<typeof setTimeout> | null = null;
+  private ultimoPath = '';
+
+  constructor() {
+    this.router.events
+      .pipe(
+        filter((evento): evento is NavigationEnd => evento instanceof NavigationEnd),
+        takeUntilDestroyed()
+      )
+      .subscribe((evento) => {
+        const path = evento.urlAfterRedirects.split('?')[0];
+        if (path !== this.ultimoPath) {
+          this.ultimoPath = path;
+          this.limpiarBusqueda();
+          this.menuAbierto.set(false);
+        }
+      });
+  }
 
   private readonly resultados = computed(() => {
     const q = this.busquedaDebounced().trim();
@@ -310,19 +329,20 @@ export class NavbarComponent implements OnDestroy {
   }
 
   buscarEnCatalogo(): void {
-    if (this.debounceTimer) {
-      clearTimeout(this.debounceTimer);
-      this.debounceTimer = null;
-    }
     const q = this.busqueda().trim();
-    this.busquedaDebounced.set(q);
-    this.cerrarBusqueda();
+    this.limpiarBusqueda();
     this.router.navigate(['/catalogo'], {
       queryParams: q ? { q } : undefined,
     });
   }
 
-  cerrarBusqueda(): void {
+  limpiarBusqueda(): void {
+    if (this.debounceTimer) {
+      clearTimeout(this.debounceTimer);
+      this.debounceTimer = null;
+    }
+    this.busqueda.set('');
+    this.busquedaDebounced.set('');
     this.busquedaAbierta.set(false);
   }
 
