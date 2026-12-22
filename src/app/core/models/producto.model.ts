@@ -58,3 +58,30 @@ export interface Producto {
   destacado?: boolean;
   descripcionCorta: string;
 }
+
+export const VERSION_LABELS: Record<VersionCamiseta, string> = {
+  HINCHA: 'Aficionado',
+  JUGADOR: 'Jugador',
+  MANGA_LARGA: 'Manga Larga',
+  RETRO: 'Retro',
+  SHORT: 'Short',
+  BUZO: 'Buzo',
+  CAMPERA: 'Campera',
+};
+
+export const CATEGORIA_LABELS: Record<CategoriaCamiseta, string> = {
+  CAMISETAS: 'Camiseta',
+  SHORTS: 'Short',
+  ENTRENAMIENTO: 'Entrenamiento',
+  BUZOS: 'Buzo',
+  CAMPERAS: 'Campera',
+  RETRO: 'Retro',
+};
+
+export function formatearVersion(version: VersionCamiseta): string {
+  return VERSION_LABELS[version] ?? version;
+}
+
+export function formatearCategoria(categoria: CategoriaCamiseta): string {
+  return CATEGORIA_LABELS[categoria] ?? categoria;
+}

@@ -10,9 +10,13 @@ import { RouterLink } from '@angular/router';
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-3 sm:px-6">
         <div>
           <img
-            src="assets/logo-offside-club.png"
+            src="assets/logo-offside-club.webp"
             alt="Offside Club"
-            class="h-16 w-auto object-contain"
+            width="400"
+            height="185"
+            loading="lazy"
+            decoding="async"
+            class="h-12 w-auto object-contain"
           />
           <p class="mt-3 text-sm leading-relaxed text-neutral-400">
             Camisetas de fútbol seleccionadas: stock inmediato (entrega en la semana) y encargues personalizados con seña transparente.

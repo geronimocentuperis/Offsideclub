@@ -3,7 +3,7 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { LigaClub, Talle, VarianteDorsal } from '../../core/models/producto.model';
+import { LigaClub, Talle, VarianteDorsal, formatearVersion } from '../../core/models/producto.model';
 import { CarritoService } from '../../core/services/carrito.service';
 import { CatalogoService } from '../../core/services/catalogo.service';
 import { WhatsappService } from '../../core/services/whatsapp.service';
@@ -38,50 +38,50 @@ const CLUBES_MUNDIAL_25 = new Set([
 
 const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
   SELECCIONES: [
-    { nombre: 'Parche Mundial 2026', imagen: 'assets/parches/mundial-2026.png' },
+    { nombre: 'Parche Mundial 2026', imagen: 'assets/parches/mundial-2026.webp' },
     { nombre: 'Parche Copa América' },
     { nombre: 'Parche Eurocopa' },
     { nombre: 'Parche Eliminatorias' },
   ],
   LIGA_ARGENTINA: [
-    { nombre: 'Parche Liga Profesional Argentina (LPF)', imagen: 'assets/parches/lpf.png' },
-    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.png' },
+    { nombre: 'Parche Liga Profesional Argentina (LPF)', imagen: 'assets/parches/lpf.webp' },
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.webp' },
   ],
   BRASILEIRAO: [
-    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.png' },
+    { nombre: 'Parche Copa Libertadores', imagen: 'assets/parches/libertadores.webp' },
     { nombre: 'Parche Brasileirão Serie A' },
   ],
   PREMIER_LEAGUE: [
-    { nombre: 'Parche Premier League', imagen: 'assets/parches/premier.png' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Premier League', imagen: 'assets/parches/premier.webp' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
   ],
   LALIGA: [
-    { nombre: 'Parche LaLiga Oficial', imagen: 'assets/parches/laliga.png' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche LaLiga Oficial', imagen: 'assets/parches/laliga.webp' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
   ],
   SERIE_A: [
-    { nombre: 'Parche Serie A Enilive', imagen: 'assets/parches/serie-a.png' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Serie A Enilive', imagen: 'assets/parches/serie-a.webp' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
   ],
   BUNDESLIGA: [
-    { nombre: 'Parche Bundesliga', imagen: 'assets/parches/bundesliga.png' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Bundesliga', imagen: 'assets/parches/bundesliga.webp' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
   ],
   LIGUE_1: [
     { nombre: 'Parche Ligue 1' },
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
   ],
   ICONS: [
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche de Liga Oficial' },
   ],
   OTRAS_LIGAS: [
-    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.png' },
+    { nombre: 'Parche Champions League (UCL)', imagen: 'assets/parches/ucl.webp' },
     { nombre: 'Parche Europa League' },
     { nombre: 'Parche de Liga Oficial' },
   ],
@@ -195,7 +195,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
             <div class="flex flex-wrap items-center gap-3">
               <app-badge-modalidad [modalidad]="prod.modalidad" [demora]="prod.demoraEstimada" />
               <span class="text-xs font-semibold uppercase tracking-wider text-neutral-500">
-                Versión {{ prod.version === 'MANGA_LARGA' ? 'MANGA LARGA' : prod.version }} · {{ prod.temporada }}
+                Versión {{ formatearVersion(prod.version) }} · {{ prod.temporada }}
               </span>
             </div>
 
@@ -213,7 +213,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               </div>
               @if (adicionalTotal() > 0) {
                 <p class="mt-1 text-right text-[11px] text-brand-teal">
-                  Base {{ prod.precio | arsCurrency }} + Dorsal y/o Parche {{ adicionalTotal() | arsCurrency }}
+                  Base {{ prod.precio | arsCurrency }} + {{ etiquetaAdicional() }} {{ adicionalTotal() | arsCurrency }}
                 </p>
               }
               <div class="mt-3 flex items-center justify-between border-t border-neutral-100 pt-3 text-sm">
@@ -378,7 +378,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                 @if (usarDorsalCustom()) {
                   <div class="rounded-2xl border border-neutral-200 bg-white p-4">
                     <p class="text-[11px] font-bold uppercase tracking-wider text-neutral-700">
-                      Personalizá tu dorsal (estilo JerseyFut)
+                      Personalizá tu dorsal
                     </p>
                     <div class="mt-2.5 grid gap-2.5 sm:grid-cols-3">
                       <input
@@ -408,7 +408,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                 @if (parchesDisponibles().length > 0) {
                   <div class="rounded-2xl border border-neutral-200 bg-white p-4">
                     <p class="mb-2.5 block text-xs font-bold uppercase tracking-wider text-neutral-900">
-                      Parche oficial de competición (incluido en los +$5.000)
+                      Parche oficial (+$5.000 único, incluye dorsal si también lo agregás)
                     </p>
                     <div class="grid grid-cols-2 gap-2 sm:grid-cols-3">
                       <button
@@ -436,6 +436,10 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                             <img
                               [src]="p.imagen"
                               [alt]="p.nombre"
+                              loading="lazy"
+                              decoding="async"
+                              width="40"
+                              height="40"
                               class="h-10 w-10 shrink-0 rounded-lg object-contain"
                             />
                           }
@@ -460,7 +464,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                   (click)="mostrarGuiaTalles.set(true)"
                   class="text-xs font-semibold text-brand-teal underline underline-offset-4 hover:text-brand-dark"
                 >
-                  Ver guía de talles ({{ prod.version === 'MANGA_LARGA' ? 'Jugador / ML' : prod.version }})
+                  {{ prod.version === 'BUZO' || prod.version === 'CAMPERA' ? 'Ver guía de talles' : 'Ver guía de talles (' + formatearVersion(prod.version) + ')' }}
                 </button>
               </div>
 
@@ -523,6 +527,18 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
       } @else if (catalogo.cargando()) {
         <div class="mt-12 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
           <p class="text-sm font-semibold text-neutral-600">Cargando prenda...</p>
+        </div>
+      } @else if (catalogo.errorCarga()) {
+        <div class="mt-12 rounded-2xl border border-amber-200 bg-amber-50 p-12 text-center">
+          <p class="text-base font-bold text-amber-900">No pudimos cargar el catálogo completo.</p>
+          <p class="mt-1 text-xs text-amber-800">Revisá tu conexión e intentá nuevamente.</p>
+          <button
+            type="button"
+            (click)="catalogo.reintentarCarga()"
+            class="mt-4 rounded-full bg-brand-dark px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-brand-mint"
+          >
+            Reintentar
+          </button>
         </div>
       } @else {
         <div class="mt-12 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
@@ -634,6 +650,8 @@ export class ProductoDetalleComponent {
   protected readonly zoomActivo = signal(false);
   protected readonly zoomOrigin = signal('50% 50%');
 
+  protected readonly formatearVersion = formatearVersion;
+
   protected readonly parchesDisponibles = computed(() => {
     const prod = this.producto();
     if (!prod || prod.categoria !== 'CAMISETAS' || prod.liga === 'ICONS') return [];
@@ -643,22 +661,22 @@ export class ProductoDetalleComponent {
 
     if (prod.equipo === 'Argentina') {
       return [
-        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
-        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
+        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.webp' },
+        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.webp' },
         ...base,
       ];
     }
 
     if (prod.equipo === 'España') {
       return [
-        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.png' },
+        { nombre: 'Final España vs Argentina 2026', imagen: 'assets/parches/espana-vs-argentina.webp' },
         ...base,
       ];
     }
 
     if (prod.equipo === 'Inglaterra') {
       return [
-        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.png' },
+        { nombre: 'Inglaterra vs Argentina 2026', imagen: 'assets/parches/inglaterra-vs-argentina.webp' },
         ...base,
       ];
     }
@@ -666,7 +684,7 @@ export class ProductoDetalleComponent {
     if (CLUBES_MUNDIAL_25.has(prod.equipo)) {
       base.push({
         nombre: 'Mundial de Clubes 25 USA',
-        imagen: 'assets/parches/mundial-clubes-25.png',
+        imagen: 'assets/parches/mundial-clubes-25.webp',
       });
     }
 
@@ -699,6 +717,19 @@ export class ProductoDetalleComponent {
       this.producto()?.imagenes.frente ??
       ''
   );
+
+  protected readonly etiquetaAdicional = computed(() => {
+    const prod = this.producto();
+    const dorsal = this.dorsalActivo();
+    const tieneDorsal =
+      this.usarDorsalCustom() ||
+      (dorsal !== null && !this.esSinDorsal(dorsal.dorsal));
+    const tieneParche = Boolean(this.parcheSeleccionado());
+    if (prod?.categoria === 'SHORTS') return 'Número personalizado';
+    if (tieneDorsal && tieneParche) return 'Dorsal y parche';
+    if (tieneDorsal) return 'Dorsal';
+    return 'Parche';
+  });
 
   protected readonly adicionalTotal = computed(() => {
     const dorsal = this.dorsalActivo();

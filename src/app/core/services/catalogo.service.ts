@@ -49,9 +49,17 @@ export class CatalogoService {
 
   readonly productos = signal<Producto[]>(this.baseInicial);
   readonly cargando = signal<boolean>(true);
+  readonly errorCarga = signal<boolean>(false);
   private indiceBusqueda = construirIndice(this.baseInicial);
 
   constructor() {
+    this.cargarStockInmediato();
+  }
+
+  reintentarCarga(): void {
+    if (this.cargando()) return;
+    this.cargando.set(true);
+    this.errorCarga.set(false);
     this.cargarStockInmediato();
   }
 
@@ -65,6 +73,10 @@ export class CatalogoService {
       ];
       this.indiceBusqueda = construirIndice(completos);
       this.productos.set(completos);
+      this.errorCarga.set(false);
+    } catch (err) {
+      console.error('Error al cargar el catálogo de stock inmediato:', err);
+      this.errorCarga.set(true);
     } finally {
       this.cargando.set(false);
     }

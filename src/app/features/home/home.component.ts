@@ -83,6 +83,19 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
         (filtrosChange)="actualizarFiltros($event)"
       />
 
+      @if (catalogo.errorCarga()) {
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3.5 text-xs text-amber-900">
+          <span><strong>Aviso:</strong> No pudimos cargar el catálogo completo de stock inmediato.</span>
+          <button
+            type="button"
+            (click)="catalogo.reintentarCarga()"
+            class="rounded-full bg-brand-dark px-4 py-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-mint"
+          >
+            Reintentar
+          </button>
+        </div>
+      }
+
       @if (productosVisibles().length > 0) {
         <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           @for (producto of productosVisibles(); track producto.id) {
@@ -104,6 +117,20 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
       } @else if (catalogo.cargando()) {
         <div class="mt-10 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
           <p class="text-sm font-semibold text-neutral-600">Cargando catálogo...</p>
+        </div>
+      } @else if (catalogo.errorCarga()) {
+        <div class="mt-10 rounded-2xl border border-amber-200 bg-amber-50 p-12 text-center">
+          <p class="text-sm font-bold text-amber-900">
+            No pudimos cargar el catálogo completo.
+          </p>
+          <p class="mt-1 text-xs text-amber-800">Revisá tu conexión e intentá nuevamente.</p>
+          <button
+            type="button"
+            (click)="catalogo.reintentarCarga()"
+            class="mt-4 rounded-full bg-brand-dark px-5 py-2 text-xs font-semibold uppercase tracking-wider text-brand-mint"
+          >
+            Reintentar
+          </button>
         </div>
       } @else {
         <div class="mt-10 rounded-2xl border border-dashed border-neutral-300 bg-white p-12 text-center">

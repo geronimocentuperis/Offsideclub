@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { CheckoutPayload } from '../models/checkout.model';
-import { Producto, Talle } from '../models/producto.model';
+import { Producto, Talle, formatearVersion } from '../models/producto.model';
 
 const formatearPesos = (valor: number): string =>
   new Intl.NumberFormat('es-AR', {
@@ -51,7 +51,7 @@ export class WhatsappService {
 
       return [
         `${prefijo}*${item.nombre}*${mostrarTemporada ? ` (${item.temporada})` : ''}`,
-        `• Talle: ${item.talle} | ${item.version}${extras ? ` | ${extras}` : ''}`,
+        `• Talle: ${item.talle} | ${formatearVersion(item.version)}${extras ? ` | ${extras}` : ''}`,
         `• Cant.: ${item.cantidad} | ${etiquetaModalidad}`,
         `• Subtotal: ${formatearPesos(item.precioUnitario * item.cantidad)} (Seña 70%: ${formatearPesos(item.seniaUnitaria * item.cantidad)})`,
       ].join('\n');
@@ -109,7 +109,12 @@ export class WhatsappService {
       bloques.push('', `\u{1F4AC} *Nota:* ${data.notaCliente.trim()}`);
     }
 
-    bloques.push('', '\u{1F64F} Quedo atento para coordinar el pago y enviarte el comprobante.');
+    bloques.push(
+      '',
+      data.tipo === 'PEDIDO'
+        ? '\u{1F64F} Quedo atento para coordinar el pago y enviarte el comprobante.'
+        : '\u{1F64F} ¿Me confirmás disponibilidad y tiempos estimados? ¡Gracias!'
+    );
 
     return bloques.join('\n');
   }
@@ -124,7 +129,7 @@ export class WhatsappService {
     opciones?: { talle?: Talle | null; dorsal?: string; parche?: string; precioFinal?: number },
     numeroTienda = this.NUMERO_TIENDA
   ): string {
-    const version = producto.version === 'MANGA_LARGA' ? 'Manga Larga' : producto.version;
+    const version = formatearVersion(producto.version);
     const extras = [
       opciones?.talle ? `Talle: ${opciones.talle}` : null,
       opciones?.dorsal ? `Dorsal: ${opciones.dorsal}` : null,

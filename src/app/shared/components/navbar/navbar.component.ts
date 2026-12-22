@@ -16,9 +16,11 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 sm:gap-x-6 sm:px-6 md:h-28 md:flex-nowrap md:py-0">
         <a routerLink="/" class="flex shrink-0 items-center">
           <img
-            src="assets/logo-offside-club.png"
+            src="assets/logo-offside-club.webp"
             alt="Offside Club"
-            class="h-16 w-auto object-contain sm:h-20 md:h-24"
+            width="400"
+            height="185"
+            class="h-12 w-auto object-contain sm:h-14 md:h-16"
           />
         </a>
 

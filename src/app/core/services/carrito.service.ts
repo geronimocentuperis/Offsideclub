@@ -4,6 +4,20 @@ import { Producto, Talle } from '../models/producto.model';
 
 const STORAGE_ITEMS_KEY = 'offsideclub_carrito_v1';
 const STORAGE_ENTREGA_KEY = 'offsideclub_entrega_v1';
+export const TARIFA_ENVIO_DOMICILIO = 7500;
+
+const TALLES_VALIDOS = new Set<string>(['S', 'M', 'L', 'XL', 'XXL']);
+const ZONAS_VALIDAS = new Set<string>(['LIMA', 'ZARATE', 'CAMPANA', 'ENVIO_DOMICILIO']);
+const MODALIDADES_VALIDAS = new Set<string>(['STOCK', 'ENCARGUE']);
+const VERSIONES_VALIDAS = new Set<string>([
+  'HINCHA',
+  'JUGADOR',
+  'MANGA_LARGA',
+  'RETRO',
+  'SHORT',
+  'BUZO',
+  'CAMPERA',
+]);
 
 const ENTREGA_DEFAULT: DatosEntrega = {
   zona: 'CAMPANA',
@@ -13,27 +27,77 @@ const ENTREGA_DEFAULT: DatosEntrega = {
   costoEnvio: 0,
 };
 
-function leerStorage<T>(key: string, fallback: T): T {
+function esNumeroValido(v: unknown, min = 0): v is number {
+  return typeof v === 'number' && Number.isFinite(v) && v >= min;
+}
+
+function esItemCarritoValido(item: unknown): item is ItemCarrito {
+  if (!item || typeof item !== 'object') return false;
+  const x = item as Record<string, unknown>;
+  return (
+    typeof x['productoId'] === 'string' &&
+    x['productoId'].length > 0 &&
+    typeof x['nombre'] === 'string' &&
+    typeof x['temporada'] === 'string' &&
+    typeof x['imagen'] === 'string' &&
+    typeof x['talle'] === 'string' &&
+    TALLES_VALIDOS.has(x['talle']) &&
+    typeof x['version'] === 'string' &&
+    VERSIONES_VALIDAS.has(x['version']) &&
+    typeof x['modalidad'] === 'string' &&
+    MODALIDADES_VALIDAS.has(x['modalidad']) &&
+    esNumeroValido(x['cantidad'], 1) &&
+    esNumeroValido(x['precioUnitario'], 0) &&
+    esNumeroValido(x['seniaUnitaria'], 0) &&
+    (x['dorsal'] === undefined || typeof x['dorsal'] === 'string') &&
+    (x['parche'] === undefined || typeof x['parche'] === 'string') &&
+    (x['demoraEstimada'] === undefined || typeof x['demoraEstimada'] === 'string')
+  );
+}
+
+function leerItemsStorage(): ItemCarrito[] {
   try {
-    const raw = localStorage.getItem(key);
-    if (!raw) return fallback;
-    return JSON.parse(raw) as T;
+    const raw = localStorage.getItem(STORAGE_ITEMS_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter(esItemCarritoValido);
   } catch {
-    return fallback;
+    return [];
+  }
+}
+
+function leerEntregaStorage(): DatosEntrega {
+  try {
+    const raw = localStorage.getItem(STORAGE_ENTREGA_KEY);
+    if (!raw) return { ...ENTREGA_DEFAULT };
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return { ...ENTREGA_DEFAULT };
+    const x = parsed as Record<string, unknown>;
+    const zona: ZonaEntrega =
+      typeof x['zona'] === 'string' && ZONAS_VALIDAS.has(x['zona'])
+        ? (x['zona'] as ZonaEntrega)
+        : ENTREGA_DEFAULT.zona;
+    return {
+      zona,
+      localidadDestino: typeof x['localidadDestino'] === 'string' ? x['localidadDestino'] : '',
+      codigoPostal: typeof x['codigoPostal'] === 'string' ? x['codigoPostal'] : '',
+      direccion: typeof x['direccion'] === 'string' ? x['direccion'] : '',
+      costoEnvio: zona === 'ENVIO_DOMICILIO' ? TARIFA_ENVIO_DOMICILIO : 0,
+    };
+  } catch {
+    return { ...ENTREGA_DEFAULT };
   }
 }
 
 @Injectable({ providedIn: 'root' })
 export class CarritoService {
-  readonly TARIFA_ENVIO_DOMICILIO = 7500;
+  readonly TARIFA_ENVIO_DOMICILIO = TARIFA_ENVIO_DOMICILIO;
 
-  readonly items = signal<ItemCarrito[]>(leerStorage<ItemCarrito[]>(STORAGE_ITEMS_KEY, []));
+  readonly items = signal<ItemCarrito[]>(leerItemsStorage());
   readonly drawerAbierto = signal<boolean>(false);
 
-  readonly entrega = signal<DatosEntrega>({
-    ...ENTREGA_DEFAULT,
-    ...leerStorage<Partial<DatosEntrega>>(STORAGE_ENTREGA_KEY, {}),
-  });
+  readonly entrega = signal<DatosEntrega>(leerEntregaStorage());
 
   constructor() {
     effect(() => {

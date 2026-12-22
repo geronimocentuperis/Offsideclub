@@ -54,7 +54,7 @@ import { RouterLink } from '@angular/router';
                 Modalidad clara
               </p>
               <img
-                src="assets/logo-offside-club.png"
+                src="assets/logo-offside-club.webp"
                 alt="Offside Club"
                 class="h-10 w-auto object-contain"
               />

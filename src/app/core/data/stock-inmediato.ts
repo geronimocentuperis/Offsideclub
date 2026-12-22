@@ -2,32 +2,6 @@ import { Producto } from '../models/producto.model';
 
 export const STOCK_INMEDIATO_CSV: Producto[] = [
   {
-    "id": "stk-0001",
-    "slug": "ajax-icon-roja-25-26",
-    "nombre": "Ajax ICON roja 25/26",
-    "equipo": "Ajax",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894195420550a954401959597ee697e78284ad65.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894195420550a954401959597ee697e78284ad65.jpeg"
-    },
-    "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0002",
     "slug": "ajax-match-alternativa-25-26",
     "nombre": "Ajax MATCH alternativa 25/26",
@@ -125,8 +99,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/354dfebc2539.png",
-      "espalda": "assets/stock/354dfebc2539.png"
+      "frente": "assets/stock/354dfebc2539.webp",
+      "espalda": "assets/stock/354dfebc2539.webp"
     },
     "stockCantidad": 44,
     "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -203,8 +177,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/47cb01a782f4.png",
-      "espalda": "assets/stock/47cb01a782f4.png"
+      "frente": "assets/stock/47cb01a782f4.webp",
+      "espalda": "assets/stock/47cb01a782f4.webp"
     },
     "stockCantidad": 30,
     "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -285,7 +259,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894166055103cf86f02ed7d385e48f735573fdf0.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Adidas · Parche campeom · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche campeón · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0012",
@@ -359,8 +333,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/1d81ee1ee36b.png",
-      "espalda": "assets/stock/1d81ee1ee36b.png"
+      "frente": "assets/stock/1d81ee1ee36b.webp",
+      "espalda": "assets/stock/1d81ee1ee36b.webp"
     },
     "stockCantidad": 119,
     "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -389,7 +363,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894171640073eb6a8310c21e3cd68788c6d32391.jpeg"
     },
     "stockCantidad": 33,
-    "descripcionCorta": "Adidas · Parche campeon · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche campeón · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0016",
@@ -415,7 +389,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894961568f152c6107fe440f612de07d91d4c2f8.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Parche Campeon · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche campeón · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0017",
@@ -441,32 +415,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941955245861289fbf7a73c438c18531f88911c.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
-    "id": "stk-0018",
-    "slug": "arsenal-icon-bordo-25-26",
-    "nombre": "Arsenal ICON bordo 25/26",
-    "equipo": "Arsenal",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198059a834f6fd1021aa411c4f93034ba1d74.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198059a834f6fd1021aa411c4f93034ba1d74.jpeg"
-    },
-    "stockCantidad": 4,
     "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
@@ -756,32 +704,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
-    "id": "stk-0030",
-    "slug": "bayern-munich-icon-verde-25-26",
-    "nombre": "Bayern Munich ICON verde 25/26",
-    "equipo": "Bayern Múnich",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198191f5c1ea341aef3fd5bfa5d234c2d022a.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198191f5c1ea341aef3fd5bfa5d234c2d022a.jpeg"
-    },
-    "stockCantidad": 15,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0031",
     "slug": "bayern-munich-match-suplente-26-27",
     "nombre": "Bayern Munich MATCH suplente 26/27",
@@ -983,8 +905,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/258c1980c504.png",
-      "espalda": "assets/stock/258c1980c504.png"
+      "frente": "assets/stock/258c1980c504.webp",
+      "espalda": "assets/stock/258c1980c504.webp"
     },
     "stockCantidad": 34,
     "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -2937,7 +2859,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1791240896aee3b17e89837cda041683eaeb0e1174.jpeg"
     },
     "stockCantidad": 29,
-    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0114",
@@ -3093,7 +3015,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275700fbba297f6787a1d75c4bc148001b2912.jpeg"
     },
     "stockCantidad": 19,
-    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0121",
@@ -3119,7 +3041,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1792275388000914c51765d68270a2d61da4bb5549.jpeg"
     },
     "stockCantidad": 8,
-    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0122",
@@ -3379,7 +3301,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/10/1793296938e52d82796867d2a84a0d92df36d99c3b.jpeg"
     },
     "stockCantidad": 21,
-    "descripcionCorta": "Champions · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Champion · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0132",
@@ -3951,7 +3873,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582581070e60ff9328350509e384c3cdc432c8.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche UCL + campeon · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Nike · Parche UCL + campeón · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0154",
@@ -4103,8 +4025,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/e819db074276.png",
-      "espalda": "assets/stock/e819db074276.png"
+      "frente": "assets/stock/e819db074276.webp",
+      "espalda": "assets/stock/e819db074276.webp"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4129,8 +4051,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7def67eb7bff.png",
-      "espalda": "assets/stock/7def67eb7bff.png"
+      "frente": "assets/stock/7def67eb7bff.webp",
+      "espalda": "assets/stock/7def67eb7bff.webp"
     },
     "stockCantidad": 10,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4185,7 +4107,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789582543962ef83d5a0a9dee62239e7bfa985225.jpeg"
     },
     "stockCantidad": 3,
-    "descripcionCorta": "Nike · Parche Brasileirao · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Nike · Parche Brasileirão · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0163",
@@ -4233,8 +4155,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/8f2e91c9e698.png",
-      "espalda": "assets/stock/8f2e91c9e698.png"
+      "frente": "assets/stock/8f2e91c9e698.webp",
+      "espalda": "assets/stock/8f2e91c9e698.webp"
     },
     "stockCantidad": 35,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4259,8 +4181,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/5065d472c875.png",
-      "espalda": "assets/stock/5065d472c875.png"
+      "frente": "assets/stock/5065d472c875.webp",
+      "espalda": "assets/stock/5065d472c875.webp"
     },
     "stockCantidad": 31,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4337,8 +4259,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/09e9f88ff51a.png",
-      "espalda": "assets/stock/09e9f88ff51a.png"
+      "frente": "assets/stock/09e9f88ff51a.webp",
+      "espalda": "assets/stock/09e9f88ff51a.webp"
     },
     "stockCantidad": 21,
     "descripcionCorta": "Adidas · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4389,8 +4311,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/3f35dc48a3e9.png",
-      "espalda": "assets/stock/3f35dc48a3e9.png"
+      "frente": "assets/stock/3f35dc48a3e9.webp",
+      "espalda": "assets/stock/3f35dc48a3e9.webp"
     },
     "stockCantidad": 35,
     "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4445,7 +4367,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://acdn-us.mitiendanube.com/stores/002/868/687/products/whatsapp-image-2026-11-16-at-11-38-45-2d381ec88b59b5894d17948441241476-640-0.webp"
     },
     "stockCantidad": 70,
-    "descripcionCorta": "Adidas · Parche Brasileirao + campeon · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche Brasileirão + campeón · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0175",
@@ -4493,8 +4415,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/74fc35cd628d.png",
-      "espalda": "assets/stock/74fc35cd628d.png"
+      "frente": "assets/stock/74fc35cd628d.webp",
+      "espalda": "assets/stock/74fc35cd628d.webp"
     },
     "stockCantidad": 55,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4519,8 +4441,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/7fef9ade227c.png",
-      "espalda": "assets/stock/7fef9ade227c.png"
+      "frente": "assets/stock/7fef9ade227c.webp",
+      "espalda": "assets/stock/7fef9ade227c.webp"
     },
     "stockCantidad": 43,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4701,8 +4623,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/4996d101983f.png",
-      "espalda": "assets/stock/4996d101983f.png"
+      "frente": "assets/stock/4996d101983f.webp",
+      "espalda": "assets/stock/4996d101983f.webp"
     },
     "stockCantidad": 47,
     "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -4892,7 +4814,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
   {
     "id": "stk-0192",
     "slug": "inter-alterntiva-04-05",
-    "nombre": "Inter alterntiva 04/05",
+    "nombre": "Inter alternativa 04/05",
     "equipo": "Inter de Milán",
     "temporada": "04/05",
     "categoria": "RETRO",
@@ -5150,58 +5072,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
-    "id": "stk-0208",
-    "slug": "liverpool-icon-negra-25-26",
-    "nombre": "Liverpool ICON negra 25/26",
-    "equipo": "Liverpool",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/178941985512e2db1af4c0e2a19b0f06ae4c03e922.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/178941985512e2db1af4c0e2a19b0f06ae4c03e922.jpeg"
-    },
-    "stockCantidad": 5,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
-    "id": "stk-0209",
-    "slug": "liverpool-icon-verde-25-26",
-    "nombre": "Liverpool ICON verde 25/26",
-    "equipo": "Liverpool",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/1789419843cabcc6018ba7301d90dc1e38264d9ee0.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789419843cabcc6018ba7301d90dc1e38264d9ee0.jpeg"
-    },
-    "stockCantidad": 11,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0210",
     "slug": "liverpool-match-suplente-25-26",
     "nombre": "Liverpool MATCH suplente 25/26",
@@ -5277,7 +5147,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/08/17881959287da25efee86126c827d4e39ba95b68e4.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Reebock · Parche Premier League · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0213",
@@ -5303,7 +5173,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17897715070584ddbf99029ca2ab5081a84885a8fa.jpeg"
     },
     "stockCantidad": 2,
-    "descripcionCorta": "Reebock · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0214",
@@ -5329,7 +5199,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17895850685148ea4bfd45707d8e1d8c866a1bc369.jpeg"
     },
     "stockCantidad": 5,
-    "descripcionCorta": "Reebock · Final UCL · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Reebok · Final UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0215",
@@ -5384,32 +5254,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Nike · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
-    "id": "stk-0217",
-    "slug": "manchester-united-icon-negra-25-26",
-    "nombre": "Manchester United ICON negra 25/26",
-    "equipo": "Manchester United",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894198694c526bb0aca392db5c422e577433e791.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894198694c526bb0aca392db5c422e577433e791.jpeg"
-    },
-    "stockCantidad": 7,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0218",
     "slug": "manchester-united-icon-roja-25-26",
     "nombre": "Manchester United ICON roja 25/26",
@@ -5455,8 +5299,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/c79575b6a66a.png",
-      "espalda": "assets/stock/c79575b6a66a.png"
+      "frente": "assets/stock/c79575b6a66a.webp",
+      "espalda": "assets/stock/c79575b6a66a.webp"
     },
     "stockCantidad": 11,
     "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
@@ -5800,32 +5644,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Mizuno · Stock inmediato (entrega en la semana)."
   },
   {
-    "id": "stk-0233",
-    "slug": "newcastle-icon-blanca-25-26",
-    "nombre": "Newcastle ICON blanca 25/26",
-    "equipo": "Newcastle",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894199099c3fb8ffa6bda56ca5b30cbf076de835.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199099c3fb8ffa6bda56ca5b30cbf076de835.jpeg"
-    },
-    "stockCantidad": 4,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0234",
     "slug": "newcastle-match-alternativa-25-26",
     "nombre": "Newcastle MATCH alternativa 25/26",
@@ -5849,7 +5667,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498395276f0ec34a2ab7f7c6b7d77c85d393d1.jpeg"
     },
     "stockCantidad": 6,
-    "descripcionCorta": "Adidas · Parche Premier Laegue · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche Premier League · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0235",
@@ -5949,8 +5767,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/0ebe02f30a21.png",
-      "espalda": "assets/stock/0ebe02f30a21.png"
+      "frente": "assets/stock/0ebe02f30a21.webp",
+      "espalda": "assets/stock/0ebe02f30a21.webp"
     },
     "stockCantidad": 26,
     "descripcionCorta": "Nike · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -5975,8 +5793,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/a685c2d5da88.png",
-      "espalda": "assets/stock/a685c2d5da88.png"
+      "frente": "assets/stock/a685c2d5da88.webp",
+      "espalda": "assets/stock/a685c2d5da88.webp"
     },
     "stockCantidad": 1,
     "descripcionCorta": "Nike · Parche mundial 2026 · Stock inmediato (entrega en la semana)."
@@ -6294,32 +6112,6 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
     "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
   },
   {
-    "id": "stk-0253",
-    "slug": "real-madrid-icon-azul-25-26",
-    "nombre": "Real Madrid ICON azul 25/26",
-    "equipo": "Real Madrid",
-    "temporada": "25/26",
-    "categoria": "CAMISETAS",
-    "liga": "ICONS",
-    "version": "HINCHA",
-    "modalidad": "STOCK",
-    "demoraEstimada": "Entrega en la semana",
-    "precio": 55000,
-    "porcentajeSenia": 70,
-    "tallesDisponibles": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "imagenes": {
-      "frente": "https://mayori.store/torerodeportes/uploads/2026/09/17894199487c25f00e9b75459ab6b06c40ada5d764.jpeg",
-      "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/17894199487c25f00e9b75459ab6b06c40ada5d764.jpeg"
-    },
-    "stockCantidad": 22,
-    "descripcionCorta": "Adidas · Stock inmediato (entrega en la semana)."
-  },
-  {
     "id": "stk-0254",
     "slug": "real-madrid-match-alternativa-25-26",
     "nombre": "Real Madrid MATCH alternativa 25/26",
@@ -6395,7 +6187,7 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "espalda": "https://mayori.store/torerodeportes/uploads/2026/09/1789498287051402413094bf19977e0f7e2ff1e0f0.jpeg"
     },
     "stockCantidad": 16,
-    "descripcionCorta": "Adidas · Patche UCL · Stock inmediato (entrega en la semana)."
+    "descripcionCorta": "Adidas · Parche UCL · Stock inmediato (entrega en la semana)."
   },
   {
     "id": "stk-0257",
@@ -6958,20 +6750,20 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/61cebb5a0353.png",
-      "espalda": "assets/stock/61cebb5a0353.png"
+      "frente": "assets/stock/61cebb5a0353.webp",
+      "espalda": "assets/stock/61cebb5a0353.webp"
     },
     "stockCantidad": 61,
     "descripcionCorta": "Nike · Stock inmediato (entrega en la semana).",
     "variantesDorsal": [
       {
         "dorsal": "N° 10",
-        "imagen": "assets/stock/61cebb5a0353.png",
+        "imagen": "assets/stock/61cebb5a0353.webp",
         "stockCantidad": 34
       },
       {
         "dorsal": "N° 11",
-        "imagen": "assets/stock/14ab84954e9c.png",
+        "imagen": "assets/stock/14ab84954e9c.webp",
         "stockCantidad": 27
       }
     ]
@@ -8124,8 +7916,8 @@ export const STOCK_INMEDIATO_CSV: Producto[] = [
       "XL"
     ],
     "imagenes": {
-      "frente": "assets/stock/843ba0da18ae.png",
-      "espalda": "assets/stock/843ba0da18ae.png"
+      "frente": "assets/stock/843ba0da18ae.webp",
+      "espalda": "assets/stock/843ba0da18ae.webp"
     },
     "stockCantidad": 18,
     "descripcionCorta": "Adidas · Parche Mundial 2026 · Stock inmediato (entrega en la semana)."

@@ -1,6 +1,6 @@
 import { Component, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Producto } from '../../../../core/models/producto.model';
+import { Producto, formatearCategoria, formatearVersion } from '../../../../core/models/producto.model';
 import { BadgeModalidadComponent } from '../../../../shared/components/badge-modalidad/badge-modalidad.component';
 import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
 
@@ -28,7 +28,7 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
             <span class="mt-2 text-lg font-black tracking-tight text-white">
               {{ producto().nombre }}
             </span>
-            <span class="mt-1 text-xs text-neutral-400">Versión {{ producto().version }}</span>
+            <span class="mt-1 text-xs text-neutral-400">Versión {{ formatearVersion(producto().version) }}</span>
           </div>
         }
 
@@ -43,8 +43,8 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
       <div class="flex flex-1 flex-col justify-between p-4">
         <div>
           <div class="flex items-center justify-between gap-2 text-[11px] uppercase tracking-wider text-neutral-500">
-            <span>{{ producto().categoria }}</span>
-            <span>{{ producto().version === 'MANGA_LARGA' ? 'MANGA LARGA' : producto().version }}</span>
+            <span>{{ formatearCategoria(producto().categoria) }}</span>
+            <span>{{ formatearVersion(producto().version) }}</span>
           </div>
           <a
             [routerLink]="['/camiseta', producto().slug]"
@@ -81,4 +81,6 @@ import { ArsCurrencyPipe } from '../../../../shared/pipes/ars-currency.pipe';
 export class ProductoCardComponent {
   readonly producto = input.required<Producto>();
   protected readonly imagenConError = signal(false);
+  protected readonly formatearVersion = formatearVersion;
+  protected readonly formatearCategoria = formatearCategoria;
 }

@@ -75,23 +75,34 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
               Te puede interesar...
             </h2>
             <div class="grid grid-cols-2 gap-3.5">
-              @for (prod of destacadasHero(); track prod.id) {
-                <a
-                  [routerLink]="['/camiseta', prod.slug]"
-                  class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white p-3 transition hover:-translate-y-1 hover:border-brand-mint"
-                >
-                  <div class="aspect-square overflow-hidden">
-                    <img
-                      [src]="prod.imagenes.frente"
-                      [alt]="prod.nombre"
-                      class="h-full w-full object-contain transition duration-300 group-hover:scale-105"
-                    />
+              @if (catalogo.cargando() && destacadasHero().length === 0) {
+                @for (n of [1, 2, 3, 4]; track n) {
+                  <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/10 p-3">
+                    <div class="aspect-square animate-pulse rounded-xl bg-white/10"></div>
+                    <div class="mt-2 h-4 w-2/3 animate-pulse rounded bg-white/10"></div>
                   </div>
-                  <div class="mt-2 flex items-center justify-between gap-2 border-t border-neutral-100 pt-2">
-                    <span class="truncate text-xs font-bold text-neutral-900">{{ prod.equipo }}</span>
-                    <span class="shrink-0 text-xs font-black text-brand-teal">{{ prod.precio | arsCurrency }}</span>
-                  </div>
-                </a>
+                }
+              } @else {
+                @for (prod of destacadasHero(); track prod.id) {
+                  <a
+                    [routerLink]="['/camiseta', prod.slug]"
+                    class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white p-3 transition hover:-translate-y-1 hover:border-brand-mint"
+                  >
+                    <div class="aspect-square overflow-hidden">
+                      <img
+                        [src]="prod.imagenes.frente"
+                        [alt]="prod.nombre"
+                        fetchpriority="high"
+                        decoding="async"
+                        class="h-full w-full object-contain transition duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <div class="mt-2 flex items-center justify-between gap-2 border-t border-neutral-100 pt-2">
+                      <span class="truncate text-xs font-bold text-neutral-900">{{ prod.equipo }}</span>
+                      <span class="shrink-0 text-xs font-black text-brand-teal">{{ prod.precio | arsCurrency }}</span>
+                    </div>
+                  </a>
+                }
               }
             </div>
           </div>
@@ -164,8 +175,12 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
               class="flex items-center gap-3 rounded-2xl border border-brand-mint/40 bg-brand-mint/10 px-3.5 py-3 text-left text-brand-mint transition hover:bg-brand-mint hover:text-brand-dark"
             >
               <img
-                src="assets/ligas/selecciones.png"
+                src="assets/ligas/selecciones.webp"
                 alt="Selecciones"
+                loading="lazy"
+                decoding="async"
+                width="44"
+                height="44"
                 class="h-11 w-11 shrink-0 object-contain"
               />
               <div class="min-w-0">
@@ -185,6 +200,10 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
                 <img
                   [src]="liga.imagen"
                   [alt]="liga.titulo"
+                  loading="lazy"
+                  decoding="async"
+                  width="44"
+                  height="44"
                   class="h-11 w-11 shrink-0 object-contain"
                 />
                 <div class="min-w-0">
@@ -221,8 +240,18 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
       </div>
 
       <div class="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        @for (producto of destacadasGrilla(); track producto.id) {
-          <app-producto-card [producto]="producto" />
+        @if (catalogo.cargando() && destacadasGrilla().length === 0) {
+          @for (n of [1, 2, 3, 4]; track n) {
+            <div class="overflow-hidden rounded-2xl bg-white p-4">
+              <div class="aspect-square animate-pulse rounded-xl bg-neutral-200"></div>
+              <div class="mt-3 h-4 w-3/4 animate-pulse rounded bg-neutral-200"></div>
+              <div class="mt-2 h-4 w-1/2 animate-pulse rounded bg-neutral-100"></div>
+            </div>
+          }
+        } @else {
+          @for (producto of destacadasGrilla(); track producto.id) {
+            <app-producto-card [producto]="producto" />
+          }
         }
       </div>
     </section>
@@ -324,7 +353,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
                     @for (op of opcionesSimulador; track op.label) {
                       <button
                         type="button"
-                        (click)="simPrecioBase.set(op.precio); simLabel.set(op.label)"
+                        (click)="seleccionarOpcionSimulador(op)"
                         [class]="
                           simLabel() === op.label
                             ? 'rounded-xl border-2 border-brand-dark bg-brand-dark px-3 py-2.5 text-left text-xs font-bold text-brand-mint'
@@ -340,32 +369,42 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
 
                 <div>
                   <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                    2. Dorsal y/o Parche (+$5.000 total, solo camisetas actuales)
+                    2. Dorsal / Número y/o Parche (+$5.000 total)
                   </p>
-                  <div class="mt-2 flex flex-wrap gap-2">
-                    <button
-                      type="button"
-                      (click)="simConDorsal.set(!simConDorsal())"
-                      [class]="
-                        simConDorsal()
-                          ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
-                          : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
-                      "
-                    >
-                      {{ simConDorsal() ? '✓ Con dorsal' : '+ Dorsal' }}
-                    </button>
-                    <button
-                      type="button"
-                      (click)="simConParche.set(!simConParche())"
-                      [class]="
-                        simConParche()
-                          ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
-                          : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
-                      "
-                    >
-                      {{ simConParche() ? '✓ Con parche' : '+ Parche' }}
-                    </button>
-                  </div>
+                  @if (opcionSimuladorActiva().permiteDorsal || opcionSimuladorActiva().permiteParche) {
+                    <div class="mt-2 flex flex-wrap gap-2">
+                      @if (opcionSimuladorActiva().permiteDorsal) {
+                        <button
+                          type="button"
+                          (click)="simConDorsal.set(!simConDorsal())"
+                          [class]="
+                            simConDorsal()
+                              ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
+                              : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
+                          "
+                        >
+                          {{ simConDorsal() ? '✓ Con dorsal' : '+ Dorsal' }}
+                        </button>
+                      }
+                      @if (opcionSimuladorActiva().permiteParche) {
+                        <button
+                          type="button"
+                          (click)="simConParche.set(!simConParche())"
+                          [class]="
+                            simConParche()
+                              ? 'rounded-full bg-brand-teal px-3.5 py-1.5 text-xs font-bold text-brand-dark'
+                              : 'rounded-full border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-700'
+                          "
+                        >
+                          {{ simConParche() ? '✓ Con parche' : '+ Parche' }}
+                        </button>
+                      }
+                    </div>
+                  } @else {
+                    <p class="mt-2 text-xs text-neutral-500">
+                      Esta categoría se entrega lisa (sin dorsal ni parche).
+                    </p>
+                  }
                 </div>
 
                 <div>
@@ -431,7 +470,7 @@ import { ProductoCardComponent } from '../home/components/producto-card/producto
   `,
 })
 export class InicioComponent {
-  private readonly catalogo = inject(CatalogoService);
+  protected readonly catalogo = inject(CatalogoService);
 
   protected readonly pasoActivo = signal<number>(1);
 
@@ -451,6 +490,7 @@ export class InicioComponent {
       .slice(0, 4)
       .map((s) => this.catalogo.obtenerPorSlug(s))
       .filter((p): p is NonNullable<typeof p> => Boolean(p && p.imagenes.frente));
+    if (this.catalogo.cargando()) return [];
     return elegidas.length === 4
       ? elegidas
       : this.catalogo.productos().filter((p) => p.imagenes.frente).slice(0, 4);
@@ -461,6 +501,7 @@ export class InicioComponent {
       .slice(4, 8)
       .map((s) => this.catalogo.obtenerPorSlug(s))
       .filter((p): p is NonNullable<typeof p> => Boolean(p && p.imagenes.frente));
+    if (this.catalogo.cargando()) return [];
     return elegidas.length === 4
       ? elegidas
       : this.catalogo.productos().filter((p) => p.imagenes.frente).slice(4, 8);
@@ -508,13 +549,14 @@ export class InicioComponent {
   ];
 
   protected readonly opcionesSimulador = [
-    { label: 'Aficionado / ICONS', precio: 55000 },
-    { label: 'Jugador', precio: 60000 },
-    { label: 'Manga Larga', precio: 65000 },
-    { label: 'Retro', precio: 65000 },
-    { label: 'Short', precio: 45000 },
-    { label: 'Buzo Entren.', precio: 75000 },
-    { label: 'Campera', precio: 80000 },
+    { label: 'Aficionado', precio: 55000, permiteDorsal: true, permiteParche: true },
+    { label: 'ICONS', precio: 55000, permiteDorsal: false, permiteParche: false },
+    { label: 'Jugador', precio: 60000, permiteDorsal: true, permiteParche: true },
+    { label: 'Manga Larga', precio: 65000, permiteDorsal: true, permiteParche: true },
+    { label: 'Retro', precio: 65000, permiteDorsal: false, permiteParche: false },
+    { label: 'Short', precio: 45000, permiteDorsal: true, permiteParche: false },
+    { label: 'Buzo Entren.', precio: 75000, permiteDorsal: false, permiteParche: false },
+    { label: 'Campera', precio: 80000, permiteDorsal: false, permiteParche: false },
   ];
 
   protected readonly simLabel = signal('Jugador');
@@ -522,6 +564,22 @@ export class InicioComponent {
   protected readonly simConDorsal = signal(false);
   protected readonly simConParche = signal(false);
   protected readonly simEnvioDomicilio = signal(false);
+
+  protected readonly opcionSimuladorActiva = computed(
+    () => this.opcionesSimulador.find((o) => o.label === this.simLabel()) ?? this.opcionesSimulador[2]
+  );
+
+  seleccionarOpcionSimulador(op: {
+    label: string;
+    precio: number;
+    permiteDorsal: boolean;
+    permiteParche: boolean;
+  }): void {
+    this.simLabel.set(op.label);
+    this.simPrecioBase.set(op.precio);
+    if (!op.permiteDorsal) this.simConDorsal.set(false);
+    if (!op.permiteParche) this.simConParche.set(false);
+  }
 
   protected readonly simTotalPrenda = computed(
     () =>
@@ -573,14 +631,14 @@ export class InicioComponent {
   ];
 
   protected readonly ligasCards = computed(() => [
-    { slug: 'liga-argentina', titulo: 'Liga Argentina', subtitulo: 'Argentina', imagen: 'assets/ligas/liga-argentina.png' },
-    { slug: 'brasileirao', titulo: 'Brasileirão', subtitulo: 'Brasil', imagen: 'assets/ligas/brasileirao.png' },
-    { slug: 'premier-league', titulo: 'Premier League', subtitulo: 'Inglaterra', imagen: 'assets/ligas/premier-league.png' },
-    { slug: 'laliga', titulo: 'LaLiga', subtitulo: 'España', imagen: 'assets/ligas/laliga.png' },
-    { slug: 'serie-a', titulo: 'Serie A', subtitulo: 'Italia', imagen: 'assets/ligas/serie-a.png' },
-    { slug: 'bundesliga', titulo: 'Bundesliga', subtitulo: 'Alemania', imagen: 'assets/ligas/bundesliga.png' },
-    { slug: 'ligue-1', titulo: 'Ligue 1', subtitulo: 'Francia', imagen: 'assets/ligas/ligue-1.png' },
-    { slug: 'icons', titulo: 'Edición ICONS', subtitulo: 'Especiales', imagen: 'assets/ligas/icons.png' },
-    { slug: 'otras-ligas', titulo: 'Otras Ligas', subtitulo: 'Europa', imagen: 'assets/ligas/otras-ligas.png' },
+    { slug: 'liga-argentina', titulo: 'Liga Argentina', subtitulo: 'Argentina', imagen: 'assets/ligas/liga-argentina.webp' },
+    { slug: 'brasileirao', titulo: 'Brasileirão', subtitulo: 'Brasil', imagen: 'assets/ligas/brasileirao.webp' },
+    { slug: 'premier-league', titulo: 'Premier League', subtitulo: 'Inglaterra', imagen: 'assets/ligas/premier-league.webp' },
+    { slug: 'laliga', titulo: 'LaLiga', subtitulo: 'España', imagen: 'assets/ligas/laliga.webp' },
+    { slug: 'serie-a', titulo: 'Serie A', subtitulo: 'Italia', imagen: 'assets/ligas/serie-a.webp' },
+    { slug: 'bundesliga', titulo: 'Bundesliga', subtitulo: 'Alemania', imagen: 'assets/ligas/bundesliga.webp' },
+    { slug: 'ligue-1', titulo: 'Ligue 1', subtitulo: 'Francia', imagen: 'assets/ligas/ligue-1.webp' },
+    { slug: 'icons', titulo: 'Edición ICONS', subtitulo: 'Especiales', imagen: 'assets/ligas/icons.webp' },
+    { slug: 'otras-ligas', titulo: 'Otras Ligas', subtitulo: 'Europa', imagen: 'assets/ligas/otras-ligas.webp' },
   ]);
 }

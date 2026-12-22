@@ -17,7 +17,7 @@ Aplicación web de e-commerce para **Offside Club**, desarrollada con **Angular 
   - Paginación progresiva (`24` productos por página).
 - **Detalle de producto (`/camiseta/:slug`):**
   - Selector de talle y **Guía de Talles diferenciada por versión** (Aficionado, Jugador / Manga Larga, Retro y Short).
-  - Personalización estilo **JerseyFut**: dorsal con nombre (máx. 12 caracteres) y número (`00` a `99`), más selector visual de parches oficiales por competición (`+$5.000` único por dorsal y/o parche).
+  - Personalización de dorsal (nombre máx. 12 caracteres y número `00` a `99`), más selector visual de parches oficiales por competición (`+$5.000` único por dorsal y/o parche en camisetas actuales).
   - Cálculo transparente de **seña (70%)** y saldo restante.
 - **Checkout lateral hacia WhatsApp:**
   - Selector de entrega: encuentro presencial sin cargo (`$0`) en **Lima, Zárate o Campana**, o **envío a domicilio** a todo el país (sumado al pago inicial).

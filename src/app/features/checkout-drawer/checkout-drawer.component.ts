@@ -1,6 +1,7 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TipoAccionWhatsApp, ZonaEntrega } from '../../core/models/checkout.model';
+import { formatearVersion } from '../../core/models/producto.model';
 import { CarritoService } from '../../core/services/carrito.service';
 import { WhatsappService } from '../../core/services/whatsapp.service';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
@@ -53,7 +54,7 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
                       <div>
                         <p class="text-sm font-bold text-neutral-900">{{ item.nombre }}</p>
                         <p class="text-xs text-neutral-500">
-                          Talle {{ item.talle }} · {{ item.version }} ·
+                          Talle {{ item.talle }} · {{ formatearVersion(item.version) }} ·
                           {{ item.modalidad === 'STOCK' ? 'Stock' : 'Encargue' }}
                           @if (item.dorsal) { · Dorsal: {{ item.dorsal }} }
                           @if (item.parche) { · {{ item.parche }} }
@@ -220,6 +221,7 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
 export class CheckoutDrawerComponent {
   protected readonly carrito = inject(CarritoService);
   private readonly whatsapp = inject(WhatsappService);
+  protected readonly formatearVersion = formatearVersion;
 
   protected readonly notaCliente = signal('');
 
