@@ -1,7 +1,6 @@
 import { Injectable, signal } from '@angular/core';
 import { ICONS_STOCK } from '../data/icons-stock';
 import { PRODUCTOS_ENCARGUE_DESTACADOS } from '../data/productos.mock';
-import { STOCK_INMEDIATO_CSV } from '../data/stock-inmediato';
 import {
   CategoriaCamiseta,
   LigaClub,
@@ -25,16 +24,9 @@ const normalizarTexto = (valor: string): string =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '');
 
-@Injectable({ providedIn: 'root' })
-export class CatalogoService {
-  readonly productos = signal<Producto[]>([
-    ...ICONS_STOCK,
-    ...STOCK_INMEDIATO_CSV,
-    ...PRODUCTOS_ENCARGUE_DESTACADOS,
-  ]);
-
-  private readonly indiceBusqueda = new Map<string, string>(
-    this.productos().map((p) => [
+function construirIndice(lista: Producto[]): Map<string, string> {
+  return new Map<string, string>(
+    lista.map((p) => [
       p.id,
       normalizarTexto(
         [
@@ -46,6 +38,37 @@ export class CatalogoService {
       ),
     ])
   );
+}
+
+@Injectable({ providedIn: 'root' })
+export class CatalogoService {
+  private readonly baseInicial: Producto[] = [
+    ...ICONS_STOCK,
+    ...PRODUCTOS_ENCARGUE_DESTACADOS,
+  ];
+
+  readonly productos = signal<Producto[]>(this.baseInicial);
+  readonly cargando = signal<boolean>(true);
+  private indiceBusqueda = construirIndice(this.baseInicial);
+
+  constructor() {
+    this.cargarStockInmediato();
+  }
+
+  private async cargarStockInmediato(): Promise<void> {
+    try {
+      const { STOCK_INMEDIATO_CSV } = await import('../data/stock-inmediato');
+      const completos: Producto[] = [
+        ...ICONS_STOCK,
+        ...STOCK_INMEDIATO_CSV,
+        ...PRODUCTOS_ENCARGUE_DESTACADOS,
+      ];
+      this.indiceBusqueda = construirIndice(completos);
+      this.productos.set(completos);
+    } finally {
+      this.cargando.set(false);
+    }
+  }
 
   obtenerPorSlug(slug: string): Producto | undefined {
     return this.productos().find((p) => p.slug === slug);

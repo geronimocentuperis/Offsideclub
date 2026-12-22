@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { CheckoutPayload } from '../models/checkout.model';
+import { Producto, Talle } from '../models/producto.model';
 
 const formatearPesos = (valor: number): string =>
   new Intl.NumberFormat('es-AR', {
@@ -116,5 +117,32 @@ export class WhatsappService {
   generarUrl(payload: CheckoutPayload, numeroTienda = this.NUMERO_TIENDA): string {
     const mensaje = this.construirMensaje(payload);
     return `https://api.whatsapp.com/send?phone=${numeroTienda}&text=${encodeURIComponent(mensaje)}`;
+  }
+
+  generarUrlConsultaProducto(
+    producto: Producto,
+    opciones?: { talle?: Talle | null; dorsal?: string; parche?: string; precioFinal?: number },
+    numeroTienda = this.NUMERO_TIENDA
+  ): string {
+    const version = producto.version === 'MANGA_LARGA' ? 'Manga Larga' : producto.version;
+    const extras = [
+      opciones?.talle ? `Talle: ${opciones.talle}` : null,
+      opciones?.dorsal ? `Dorsal: ${opciones.dorsal}` : null,
+      opciones?.parche ? opciones.parche : null,
+    ].filter(Boolean);
+    const precio = opciones?.precioFinal ?? producto.precio;
+
+    const lineas = [
+      '\u{1F44B} ¡Hola! Quiero hacer una *CONSULTA* por esta prenda:',
+      '',
+      `\u{1F455} *${producto.nombre}*`,
+      `• Versión: ${version} | ${producto.modalidad === 'STOCK' ? 'Stock inmediato (entrega en la semana)' : 'Por encargue'}`,
+      `• Precio: ${formatearPesos(precio)}`,
+      extras.length ? `• ${extras.join(' | ')}` : null,
+      '',
+      '¿Me confirmás disponibilidad y si tenés fotos reales?',
+    ].filter((l): l is string => l !== null);
+
+    return `https://api.whatsapp.com/send?phone=${numeroTienda}&text=${encodeURIComponent(lineas.join('\n'))}`;
   }
 }

@@ -1,21 +1,57 @@
-import { Injectable, computed, signal } from '@angular/core';
+import { Injectable, computed, effect, signal } from '@angular/core';
 import { DatosEntrega, ItemCarrito, ZonaEntrega } from '../models/checkout.model';
 import { Producto, Talle } from '../models/producto.model';
+
+const STORAGE_ITEMS_KEY = 'offsideclub_carrito_v1';
+const STORAGE_ENTREGA_KEY = 'offsideclub_entrega_v1';
+
+const ENTREGA_DEFAULT: DatosEntrega = {
+  zona: 'CAMPANA',
+  localidadDestino: '',
+  codigoPostal: '',
+  direccion: '',
+  costoEnvio: 0,
+};
+
+function leerStorage<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return fallback;
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
+}
 
 @Injectable({ providedIn: 'root' })
 export class CarritoService {
   readonly TARIFA_ENVIO_DOMICILIO = 7500;
 
-  readonly items = signal<ItemCarrito[]>([]);
+  readonly items = signal<ItemCarrito[]>(leerStorage<ItemCarrito[]>(STORAGE_ITEMS_KEY, []));
   readonly drawerAbierto = signal<boolean>(false);
 
   readonly entrega = signal<DatosEntrega>({
-    zona: 'CAMPANA',
-    localidadDestino: '',
-    codigoPostal: '',
-    direccion: '',
-    costoEnvio: 0,
+    ...ENTREGA_DEFAULT,
+    ...leerStorage<Partial<DatosEntrega>>(STORAGE_ENTREGA_KEY, {}),
   });
+
+  constructor() {
+    effect(() => {
+      try {
+        localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(this.items()));
+      } catch {
+        // Ignora errores de cuota o navegación privada.
+      }
+    });
+
+    effect(() => {
+      try {
+        localStorage.setItem(STORAGE_ENTREGA_KEY, JSON.stringify(this.entrega()));
+      } catch {
+        // Ignora errores de cuota o navegación privada.
+      }
+    });
+  }
 
   readonly cantidadTotalItems = computed(() =>
     this.items().reduce((acc, item) => acc + item.cantidad, 0)

@@ -6,9 +6,11 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { LigaClub, Talle, VarianteDorsal } from '../../core/models/producto.model';
 import { CarritoService } from '../../core/services/carrito.service';
 import { CatalogoService } from '../../core/services/catalogo.service';
+import { WhatsappService } from '../../core/services/whatsapp.service';
 import { BadgeModalidadComponent } from '../../shared/components/badge-modalidad/badge-modalidad.component';
 import { GuiaTallesModalComponent } from '../../shared/components/guia-talles-modal/guia-talles-modal.component';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
+import { ProductoCardComponent } from '../home/components/producto-card/producto-card.component';
 
 const ADICIONAL_PERSONALIZACION = 5000;
 
@@ -88,7 +90,14 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 @Component({
   selector: 'app-producto-detalle',
   standalone: true,
-  imports: [FormsModule, RouterLink, BadgeModalidadComponent, GuiaTallesModalComponent, ArsCurrencyPipe],
+  imports: [
+    FormsModule,
+    RouterLink,
+    BadgeModalidadComponent,
+    GuiaTallesModalComponent,
+    ArsCurrencyPipe,
+    ProductoCardComponent,
+  ],
   template: `
     <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <button
@@ -484,7 +493,36 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                 Seleccioná un talle para continuar
               }
             </button>
+
+            <a
+              [href]="urlConsultaWhatsapp()"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white px-6 py-3 text-xs font-bold uppercase tracking-[0.16em] text-neutral-800 transition hover:border-brand-dark hover:bg-neutral-50"
+            >
+              <span>Consultar por WhatsApp</span>
+            </a>
           </div>
+        </div>
+
+        @if (relacionadas().length > 0) {
+          <section class="mt-16 border-t border-neutral-200 pt-12">
+            <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-brand-teal">
+              Seguí mirando
+            </p>
+            <h2 class="mt-1.5 text-2xl font-black tracking-tight text-neutral-900">
+              También te puede interesar
+            </h2>
+            <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              @for (rel of relacionadas(); track rel.id) {
+                <app-producto-card [producto]="rel" />
+              }
+            </div>
+          </section>
+        }
+      } @else if (catalogo.cargando()) {
+        <div class="mt-12 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
+          <p class="text-sm font-semibold text-neutral-600">Cargando prenda...</p>
         </div>
       } @else {
         <div class="mt-12 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
@@ -510,11 +548,60 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 export class ProductoDetalleComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly location = inject(Location);
-  private readonly catalogo = inject(CatalogoService);
+  protected readonly catalogo = inject(CatalogoService);
   private readonly carrito = inject(CarritoService);
+  private readonly whatsapp = inject(WhatsappService);
 
   private readonly slug = signal(this.route.snapshot.paramMap.get('slug') ?? '');
   protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug()));
+
+  protected readonly relacionadas = computed(() => {
+    const prod = this.producto();
+    if (!prod) return [];
+    const candidatos = this.catalogo
+      .productos()
+      .filter((p) => p.id !== prod.id && Boolean(p.imagenes.frente));
+
+    const mismoEquipo = candidatos.filter((p) => p.equipo === prod.equipo);
+    const mismaLigaYCat = candidatos.filter(
+      (p) => p.equipo !== prod.equipo && p.liga === prod.liga && p.categoria === prod.categoria
+    );
+    const mismaLiga = candidatos.filter(
+      (p) => p.equipo !== prod.equipo && p.liga === prod.liga && p.categoria !== prod.categoria
+    );
+    const mismaCat = candidatos.filter(
+      (p) => p.equipo !== prod.equipo && p.liga !== prod.liga && p.categoria === prod.categoria
+    );
+
+    const ordenados = [...mismoEquipo, ...mismaLigaYCat, ...mismaLiga, ...mismaCat];
+    const unicos: typeof candidatos = [];
+    const vistos = new Set<string>();
+    for (const item of ordenados) {
+      if (!vistos.has(item.id)) {
+        vistos.add(item.id);
+        unicos.push(item);
+      }
+      if (unicos.length === 4) break;
+    }
+    return unicos;
+  });
+
+  protected readonly urlConsultaWhatsapp = computed(() => {
+    const prod = this.producto();
+    if (!prod) return '#';
+    const dorsal = this.usarDorsalCustom()
+      ? [this.dorsalNombreCustom().trim().toUpperCase(), this.dorsalNumeroCustom() ?? '']
+          .filter(Boolean)
+          .join(' ') || 'Personalizado'
+      : this.dorsalActivo()?.dorsal;
+
+    return this.whatsapp.generarUrlConsultaProducto(prod, {
+      talle: this.talleSeleccionado(),
+      dorsal: dorsal && !this.esSinDorsal(dorsal) ? dorsal : undefined,
+      parche: this.parcheSeleccionado() || undefined,
+      precioFinal: this.precioFinal(),
+    });
+  });
 
   constructor() {
     this.route.paramMap.pipe(takeUntilDestroyed()).subscribe((params) => {

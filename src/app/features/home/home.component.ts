@@ -101,6 +101,10 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
             </button>
           </div>
         }
+      } @else if (catalogo.cargando()) {
+        <div class="mt-10 rounded-2xl border border-neutral-200 bg-white p-12 text-center">
+          <p class="text-sm font-semibold text-neutral-600">Cargando catálogo...</p>
+        </div>
       } @else {
         <div class="mt-10 rounded-2xl border border-dashed border-neutral-300 bg-white p-12 text-center">
           <p class="text-sm font-semibold text-neutral-800">
@@ -119,7 +123,7 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
   `,
 })
 export class HomeComponent implements OnDestroy {
-  private readonly catalogo = inject(CatalogoService);
+  protected readonly catalogo = inject(CatalogoService);
   private readonly navegacion = inject(NavegacionService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
