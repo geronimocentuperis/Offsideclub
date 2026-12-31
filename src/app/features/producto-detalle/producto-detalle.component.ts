@@ -6,7 +6,6 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { LigaClub, Talle, VarianteDorsal, formatearVersion } from '../../core/models/producto.model';
 import { CarritoService } from '../../core/services/carrito.service';
 import { CatalogoService } from '../../core/services/catalogo.service';
-import { WhatsappService } from '../../core/services/whatsapp.service';
 import { BadgeModalidadComponent } from '../../shared/components/badge-modalidad/badge-modalidad.component';
 import { GuiaTallesModalComponent } from '../../shared/components/guia-talles-modal/guia-talles-modal.component';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
@@ -498,14 +497,17 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
               }
             </button>
 
-            <a
-              [href]="urlConsultaWhatsapp()"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white px-6 py-3 text-xs font-bold uppercase tracking-[0.16em] text-neutral-800 transition hover:border-brand-dark hover:bg-neutral-50"
-            >
-              <span>Consultar por WhatsApp</span>
-            </a>
+            <p class="mt-3 text-center text-xs text-neutral-500">
+              ¿Tenés dudas sobre talle o stock? Consultanos por
+              <a
+                href="https://www.instagram.com/offsideclub.arg/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-neutral-800 underline underline-offset-2 hover:text-brand-teal"
+              >
+                Instagram &#64;offsideclub.arg
+              </a>
+            </p>
           </div>
         </div>
 
@@ -566,7 +568,6 @@ export class ProductoDetalleComponent {
   private readonly location = inject(Location);
   protected readonly catalogo = inject(CatalogoService);
   private readonly carrito = inject(CarritoService);
-  private readonly whatsapp = inject(WhatsappService);
 
   private readonly slug = signal(this.route.snapshot.paramMap.get('slug') ?? '');
   protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug()));
@@ -600,23 +601,6 @@ export class ProductoDetalleComponent {
       if (unicos.length === 4) break;
     }
     return unicos;
-  });
-
-  protected readonly urlConsultaWhatsapp = computed(() => {
-    const prod = this.producto();
-    if (!prod) return '#';
-    const dorsal = this.usarDorsalCustom()
-      ? [this.dorsalNombreCustom().trim().toUpperCase(), this.dorsalNumeroCustom() ?? '']
-          .filter(Boolean)
-          .join(' ') || 'Personalizado'
-      : this.dorsalActivo()?.dorsal;
-
-    return this.whatsapp.generarUrlConsultaProducto(prod, {
-      talle: this.talleSeleccionado(),
-      dorsal: dorsal && !this.esSinDorsal(dorsal) ? dorsal : undefined,
-      parche: this.parcheSeleccionado() || undefined,
-      precioFinal: this.precioFinal(),
-    });
   });
 
   constructor() {

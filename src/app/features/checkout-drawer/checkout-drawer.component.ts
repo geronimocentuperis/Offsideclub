@@ -2,7 +2,7 @@ import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TipoAccionWhatsApp, ZonaEntrega } from '../../core/models/checkout.model';
 import { formatearVersion } from '../../core/models/producto.model';
-import { CarritoService } from '../../core/services/carrito.service';
+import { CarritoService, TARIFA_ENVIO_DOMICILIO } from '../../core/services/carrito.service';
 import { WhatsappService } from '../../core/services/whatsapp.service';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
 
@@ -50,47 +50,69 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
               <div class="space-y-3">
                 @for (item of carrito.items(); track item.productoId + '-' + item.talle + '-' + (item.dorsal ?? '') + '-' + (item.parche ?? '')) {
                   <div class="rounded-2xl border border-neutral-200 bg-white p-4">
-                    <div class="flex items-start justify-between gap-3">
-                      <div>
-                        <p class="text-sm font-bold text-neutral-900">{{ item.nombre }}</p>
-                        <p class="text-xs text-neutral-500">
+                    <div class="flex items-start gap-3">
+                      <div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white p-1">
+                        @if (item.imagen) {
+                          <img
+                            [src]="item.imagen"
+                            [alt]="item.nombre"
+                            loading="lazy"
+                            decoding="async"
+                            width="64"
+                            height="64"
+                            class="h-full w-full object-contain"
+                          />
+                        } @else {
+                          <div class="flex h-full w-full items-center justify-center rounded-lg bg-brand-dark text-[9px] font-bold uppercase text-brand-mint">
+                            Sin foto
+                          </div>
+                        }
+                      </div>
+
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-start justify-between gap-2">
+                          <p class="text-sm font-bold leading-snug text-neutral-900">{{ item.nombre }}</p>
+                          <button
+                            type="button"
+                            (click)="carrito.quitarItem(item.productoId, item.talle, item.dorsal, item.parche)"
+                            class="shrink-0 text-xs text-neutral-400 hover:text-red-600"
+                          >
+                            Quitar
+                          </button>
+                        </div>
+                        <p class="mt-0.5 text-xs text-neutral-500">
                           Talle {{ item.talle }} · {{ formatearVersion(item.version) }} ·
                           {{ item.modalidad === 'STOCK' ? 'Stock' : 'Encargue' }}
                           @if (item.dorsal) { · Dorsal: {{ item.dorsal }} }
                           @if (item.parche) { · {{ item.parche }} }
                         </p>
-                        <p class="mt-1 text-xs text-neutral-600">
-                          {{ item.precioUnitario * item.cantidad | arsCurrency }}
-                          <span class="text-neutral-400">|</span>
-                          Seña (70%): <strong>{{ item.seniaUnitaria * item.cantidad | arsCurrency }}</strong>
-                        </p>
+                        <div class="mt-2.5 flex items-center justify-between gap-2">
+                          <p class="text-xs text-neutral-600">
+                            {{ item.precioUnitario * item.cantidad | arsCurrency }}
+                            <span class="text-neutral-400">|</span>
+                            Seña 70%: <strong>{{ item.seniaUnitaria * item.cantidad | arsCurrency }}</strong>
+                          </p>
+                          <div class="flex shrink-0 items-center gap-1.5">
+                            <button
+                              type="button"
+                              aria-label="Restar cantidad"
+                              (click)="carrito.actualizarCantidad(item.productoId, item.talle, -1, item.dorsal, item.parche)"
+                              class="h-7 w-7 rounded-full border border-neutral-300 text-xs font-bold hover:border-neutral-900"
+                            >
+                              -
+                            </button>
+                            <span class="min-w-[20px] text-center text-xs font-bold">{{ item.cantidad }}</span>
+                            <button
+                              type="button"
+                              aria-label="Sumar cantidad"
+                              (click)="carrito.actualizarCantidad(item.productoId, item.talle, 1, item.dorsal, item.parche)"
+                              class="h-7 w-7 rounded-full border border-neutral-300 text-xs font-bold hover:border-neutral-900"
+                            >
+                              +
+                            </button>
+                          </div>
+                        </div>
                       </div>
-
-                      <button
-                        type="button"
-                        (click)="carrito.quitarItem(item.productoId, item.talle, item.dorsal, item.parche)"
-                        class="text-xs text-neutral-400 hover:text-red-600"
-                      >
-                        Quitar
-                      </button>
-                    </div>
-
-                    <div class="mt-3 flex items-center gap-2">
-                      <button
-                        type="button"
-                        (click)="carrito.actualizarCantidad(item.productoId, item.talle, -1, item.dorsal, item.parche)"
-                        class="h-7 w-7 rounded-full border border-neutral-300 text-xs font-bold hover:border-neutral-900"
-                      >
-                        -
-                      </button>
-                      <span class="min-w-[20px] text-center text-xs font-bold">{{ item.cantidad }}</span>
-                      <button
-                        type="button"
-                        (click)="carrito.actualizarCantidad(item.productoId, item.talle, 1, item.dorsal, item.parche)"
-                        class="h-7 w-7 rounded-full border border-neutral-300 text-xs font-bold hover:border-neutral-900"
-                      >
-                        +
-                      </button>
                     </div>
                   </div>
                 }
@@ -195,21 +217,25 @@ import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
                 </p>
               }
 
-              <div class="mt-4 grid gap-2">
+              <div class="mt-4 space-y-2.5">
                 <button
                   type="button"
                   (click)="abrirWhatsApp('PEDIDO')"
-                  class="w-full rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-5 py-3 text-xs font-bold uppercase tracking-[0.18em] text-brand-dark transition hover:opacity-90"
+                  class="w-full rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-5 py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-brand-dark transition hover:opacity-90"
                 >
-                  Enviar pedido por WhatsApp
+                  Confirmar pedido por WhatsApp
                 </button>
-                <button
-                  type="button"
-                  (click)="abrirWhatsApp('CONSULTA')"
-                  class="w-full rounded-full border border-neutral-300 bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-800 transition hover:border-neutral-900"
-                >
-                  Hacer una consulta primero
-                </button>
+                <p class="text-center text-[11px] text-neutral-500">
+                  ¿Dudas antes de pedir? Escribinos por
+                  <a
+                    href="https://www.instagram.com/offsideclub.arg/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-semibold text-neutral-800 underline underline-offset-2 hover:text-brand-teal"
+                  >
+                    Instagram &#64;offsideclub.arg
+                  </a>
+                </p>
               </div>
             </div>
           }
@@ -232,7 +258,7 @@ export class CheckoutDrawerComponent {
     {
       valor: 'ENVIO_DOMICILIO',
       etiqueta: 'Envío a domicilio',
-      subtitulo: 'Fuera de zona',
+      subtitulo: `$${TARIFA_ENVIO_DOMICILIO.toLocaleString('es-AR')} estimado`,
     },
   ];
 

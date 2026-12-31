@@ -102,12 +102,12 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
           }
         </form>
 
-        <nav class="flex shrink-0 items-center gap-4 sm:gap-6">
+        <nav class="flex shrink-0 items-center gap-2.5 sm:gap-5">
           <a
             routerLink="/"
             routerLinkActive="text-brand-mint font-semibold"
             [routerLinkActiveOptions]="{ exact: true }"
-            class="text-xs uppercase tracking-[0.16em] text-neutral-300 transition hover:text-brand-mint"
+            class="hidden text-xs uppercase tracking-[0.16em] text-neutral-300 transition hover:text-brand-mint md:inline"
           >
             Inicio
           </a>
@@ -212,8 +212,8 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
 
           <a
             routerLink="/como-comprar"
-            routerLinkActive="text-brand-mint font-semibold"
-            class="hidden text-xs uppercase tracking-[0.16em] text-neutral-300 transition hover:text-brand-mint sm:inline"
+            routerLinkActive="ring-2 ring-white/80"
+            class="inline-flex items-center whitespace-nowrap rounded-full bg-amber-400 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.12em] text-brand-dark shadow-md shadow-amber-400/20 transition hover:bg-amber-300 sm:px-3.5 sm:py-2 sm:text-xs sm:tracking-[0.14em]"
           >
             Cómo comprar
           </a>
