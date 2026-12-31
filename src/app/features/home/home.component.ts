@@ -27,6 +27,46 @@ const SLUG_A_LIGA: Record<string, { liga: LigaClub; nombre: string }> = {
   'otras-ligas': { liga: 'OTRAS_LIGAS', nombre: 'Otras Ligas' },
 };
 
+const LIGA_NOMBRES: Record<LigaClub, string> = {
+  SELECCIONES: 'Selecciones',
+  LIGA_ARGENTINA: 'Liga Argentina',
+  BRASILEIRAO: 'Brasileirão',
+  PREMIER_LEAGUE: 'Premier League',
+  LALIGA: 'LaLiga',
+  SERIE_A: 'Serie A',
+  BUNDESLIGA: 'Bundesliga',
+  LIGUE_1: 'Ligue 1',
+  ICONS: 'Edición ICONS',
+  OTRAS_LIGAS: 'Otras Ligas',
+};
+
+const CATEGORIA_TITULOS: Record<CategoriaCamiseta, { titulo: string; subtitulo: string }> = {
+  CAMISETAS: {
+    titulo: 'Camisetas',
+    subtitulo: 'Selecciones y clubes actuales (Aficionado, Jugador y Manga Larga)',
+  },
+  SHORTS: {
+    titulo: 'Shorts Versión Jugador',
+    subtitulo: 'Shorts oficiales de selecciones y clubes ($45.000)',
+  },
+  ENTRENAMIENTO: {
+    titulo: 'Ropa de entrenamiento',
+    subtitulo: 'Remeras y shorts de entrenamiento',
+  },
+  BUZOS: {
+    titulo: 'Buzos de entrenamiento',
+    subtitulo: 'Buzos oficiales de clubes y selecciones ($75.000)',
+  },
+  CAMPERAS: {
+    titulo: 'Camperas',
+    subtitulo: 'Camperas deportivas y rompevientos ($80.000)',
+  },
+  RETRO: {
+    titulo: 'Camisetas Retro',
+    subtitulo: 'Ediciones históricas de colección ($65.000)',
+  },
+};
+
 const CATEGORIAS_VALIDAS = new Set<CategoriaCamiseta>([
   'CAMISETAS',
   'SHORTS',
@@ -59,24 +99,30 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
     <section class="border-b border-white/10 bg-brand-dark py-8 text-white">
       <div class="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-4 px-4 sm:px-6">
         <div>
-          <a
-            routerLink="/"
-            class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-brand-mint hover:underline"
-          >
-            ← Volver al inicio
-          </a>
+          <nav aria-label="Migas de pan" class="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-neutral-400">
+            <a routerLink="/" class="text-brand-mint hover:underline">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-neutral-200">{{ tituloPagina() }}</span>
+          </nav>
           <h1 class="mt-2 text-3xl font-black tracking-tight sm:text-4xl">
             {{ tituloPagina() }}
           </h1>
           <p class="mt-1 text-sm text-neutral-300">{{ subtituloPagina() }}</p>
         </div>
         <p class="text-xs text-neutral-400">
-          Mostrando {{ productosVisibles().length }} de {{ productosFiltrados().length }} resultado(s)
+          Mostrando {{ productosVisibles().length }} de {{ productosFiltrados().length }}
+          {{ productosFiltrados().length === 1 ? 'resultado' : 'resultados' }}
         </p>
       </div>
     </section>
 
     <section id="catalogo" class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      @if (ligaInvalida()) {
+        <div class="mb-4 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3 text-xs text-amber-900">
+          No encontramos esa liga; te mostramos el catálogo completo para que elijas la que buscás.
+        </div>
+      }
+
       <app-filtros-barra
         [filtros]="filtros()"
         [equiposDisponibles]="equiposDisponibles()"
@@ -135,7 +181,7 @@ const TALLES_VALIDOS = new Set<Talle>(['S', 'M', 'L', 'XL', 'XXL']);
       } @else {
         <div class="mt-10 rounded-2xl border border-dashed border-neutral-300 bg-white p-12 text-center">
           <p class="text-sm font-semibold text-neutral-800">
-            No encontramos productos con esos filtros.
+            No encontramos prendas con esos filtros.
           </p>
           <button
             type="button"
@@ -155,8 +201,7 @@ export class HomeComponent implements OnDestroy {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
 
-  protected readonly tituloPagina = signal('Catálogo');
-  protected readonly subtituloPagina = signal('Todas las prendas disponibles');
+  protected readonly ligaInvalida = signal(false);
 
   protected readonly filtros = signal<FiltrosCatalogo>({
     busqueda: '',
@@ -173,16 +218,46 @@ export class HomeComponent implements OnDestroy {
     this.catalogo.obtenerEquiposPorLiga(this.filtros().liga)
   );
 
+  protected readonly tituloPagina = computed(() => {
+    const f = this.filtros();
+    if (f.equipo !== 'TODOS') return f.equipo;
+    if (f.liga !== 'TODAS') return LIGA_NOMBRES[f.liga];
+    if (f.categoria !== 'TODAS') return CATEGORIA_TITULOS[f.categoria].titulo;
+    if (f.busqueda.trim()) return `Resultados para "${f.busqueda.trim()}"`;
+    return 'Catálogo completo';
+  });
+
+  protected readonly subtituloPagina = computed(() => {
+    const f = this.filtros();
+    if (f.liga === 'ICONS') return 'Prendas edición especial ICONS ($55.000)';
+    if (f.liga !== 'TODAS') {
+      return `Todas las prendas disponibles de ${LIGA_NOMBRES[f.liga]}`;
+    }
+    if (f.categoria !== 'TODAS') return CATEGORIA_TITULOS[f.categoria].subtitulo;
+    return 'Todas las prendas disponibles en stock inmediato y por encargue';
+  });
+
   constructor() {
     let restauracion = this.navegacion.consumirRestauracion();
 
     effect(() => this.navegacion.registrar(this, this.limiteVisible()));
+
+    // Si cambia el catálogo (ej. carga lazy) y había un equipo incompatible, limpiarlo.
+    effect(() => {
+      const f = this.filtros();
+      if (this.catalogo.cargando() || f.equipo === 'TODOS') return;
+      const disponibles = this.equiposDisponibles();
+      if (disponibles.length > 0 && !disponibles.includes(f.equipo)) {
+        this.actualizarFiltros({ ...f, equipo: 'TODOS' });
+      }
+    });
 
     combineLatest([this.route.data, this.route.params, this.route.queryParams])
       .pipe(takeUntilDestroyed())
       .subscribe(([data, params, query]) => {
         const ligaSlug = params['liga'] as string | undefined;
         const ligaInfo = ligaSlug ? SLUG_A_LIGA[ligaSlug] : undefined;
+        this.ligaInvalida.set(Boolean(ligaSlug && !ligaInfo));
 
         const catData = data['categoria'] as CategoriaCamiseta | undefined;
         const catQuery = query['categoria'] as CategoriaCamiseta | undefined;
@@ -215,15 +290,6 @@ export class HomeComponent implements OnDestroy {
         const equipoQuery = (query['equipo'] as string | undefined) || 'TODOS';
         const busquedaQuery = (query['q'] as string | undefined) || '';
 
-        this.tituloPagina.set(
-          ligaInfo ? `Clubes · ${ligaInfo.nombre}` : (data['titulo'] as string) ?? 'Catálogo'
-        );
-        this.subtituloPagina.set(
-          ligaInfo
-            ? `Camisetas, shorts y retro de ${ligaInfo.nombre}`
-            : (data['subtitulo'] as string) ?? 'Todas las prendas disponibles'
-        );
-
         this.filtros.set({
           busqueda: busquedaQuery,
           categoria,
@@ -244,7 +310,6 @@ export class HomeComponent implements OnDestroy {
     this.navegacion.liberar(this);
   }
 
-  /** Reintenta hasta que la lista renderizada sea lo bastante alta para llegar a la posición guardada. */
   private restaurarScroll(y: number): void {
     let intentos = 0;
     const intentar = () => {

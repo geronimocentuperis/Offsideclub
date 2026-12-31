@@ -20,6 +20,7 @@ export class NavegacionService {
   private duenio: object | null = null;
   private limiteActual: number | null = null;
   private restauracionPendiente: VistaCatalogo | null = null;
+  private navegaciones = 0;
 
   constructor() {
     this.router.events.subscribe((evento) => {
@@ -34,8 +35,13 @@ export class NavegacionService {
           evento.navigationTrigger === 'popstate' ? (this.vistas.get(evento.url) ?? null) : null;
       } else if (evento instanceof NavigationEnd) {
         this.urlActual = evento.urlAfterRedirects;
+        this.navegaciones++;
       }
     });
+  }
+
+  tieneHistorialInterno(): boolean {
+    return this.navegaciones > 1;
   }
 
   registrar(duenio: object, limite: number): void {

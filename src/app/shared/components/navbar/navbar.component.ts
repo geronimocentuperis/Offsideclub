@@ -37,6 +37,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
             <input
               type="search"
               name="busquedaNavbar"
+              aria-label="Buscar club, selección o año"
               [ngModel]="busqueda()"
               (ngModelChange)="alEscribir($event)"
               (focus)="busquedaAbierta.set(true)"
@@ -91,7 +92,11 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
                   (click)="buscarEnCatalogo()"
                   class="w-full border-t border-white/10 bg-brand-dark/80 px-4 py-2.5 text-center text-[11px] font-bold uppercase tracking-[0.15em] text-brand-cyan transition hover:bg-brand-dark hover:text-brand-mint"
                 >
-                  Ver los {{ totalCoincidencias() }} resultados en el catálogo →
+                  {{
+                    totalCoincidencias() === 1
+                      ? 'Ver el resultado en el catálogo →'
+                      : 'Ver los ' + totalCoincidencias() + ' resultados en el catálogo →'
+                  }}
                 </button>
               } @else {
                 <div class="px-4 py-3 text-xs text-neutral-300">
@@ -116,9 +121,12 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
             class="relative"
             (mouseenter)="menuAbierto.set(true)"
             (mouseleave)="menuAbierto.set(false)"
+            (focusout)="onMenuFocusOut($event)"
           >
             <button
               type="button"
+              aria-haspopup="true"
+              [attr.aria-expanded]="menuAbierto()"
               (click)="toggleMenu($event)"
               class="inline-flex items-center gap-1 py-2 text-xs uppercase tracking-[0.16em] text-neutral-300 transition hover:text-brand-mint"
             >
@@ -313,6 +321,14 @@ export class NavbarComponent implements OnDestroy {
     event.stopPropagation();
     this.menuAbierto.update((v) => !v);
     this.busquedaAbierta.set(false);
+  }
+
+  onMenuFocusOut(event: FocusEvent): void {
+    const contenedor = event.currentTarget as HTMLElement | null;
+    const siguiente = event.relatedTarget as Node | null;
+    if (contenedor && siguiente && !contenedor.contains(siguiente)) {
+      this.menuAbierto.set(false);
+    }
   }
 
   alEscribir(valor: string): void {

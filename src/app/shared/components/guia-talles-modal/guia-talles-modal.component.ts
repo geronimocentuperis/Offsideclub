@@ -1,4 +1,4 @@
-import { Component, computed, effect, input, output, signal } from '@angular/core';
+import { Component, HostListener, OnDestroy, OnInit, computed, effect, input, output, signal } from '@angular/core';
 import { VersionCamiseta } from '../../../core/models/producto.model';
 
 type TabTalle = 'HINCHA' | 'JUGADOR' | 'RETRO' | 'SHORT';
@@ -75,6 +75,9 @@ const TABLAS_POR_VERSION: Record<TabTalle, TablaTalle> = {
       (click)="cerrar.emit()"
     >
       <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="guia-talles-titulo"
         class="w-full max-w-xl rounded-2xl bg-white p-6 shadow-2xl"
         (click)="$event.stopPropagation()"
       >
@@ -83,12 +86,13 @@ const TABLAS_POR_VERSION: Record<TabTalle, TablaTalle> = {
             <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-teal">
               Medidas aproximadas por versión
             </p>
-            <h3 class="text-lg font-black text-neutral-900">Guía de Talles (cm)</h3>
+            <h3 id="guia-talles-titulo" class="text-lg font-black text-neutral-900">Guía de talles (cm)</h3>
           </div>
           <button
             type="button"
+            aria-label="Cerrar guía de talles"
             (click)="cerrar.emit()"
-            class="rounded-full px-3 py-1 text-sm text-neutral-500 hover:bg-neutral-100 hover:text-neutral-900"
+            class="flex h-9 w-9 items-center justify-center rounded-full text-sm text-neutral-500 hover:bg-neutral-100 hover:text-neutral-900"
           >
             ✕
           </button>
@@ -139,9 +143,22 @@ const TABLAS_POR_VERSION: Record<TabTalle, TablaTalle> = {
     </div>
   `,
 })
-export class GuiaTallesModalComponent {
+export class GuiaTallesModalComponent implements OnInit, OnDestroy {
   readonly versionInicial = input<VersionCamiseta>('HINCHA');
   readonly cerrar = output<void>();
+
+  ngOnInit(): void {
+    document.body.style.overflow = 'hidden';
+  }
+
+  ngOnDestroy(): void {
+    document.body.style.overflow = '';
+  }
+
+  @HostListener('document:keydown.escape')
+  onEscape(): void {
+    this.cerrar.emit();
+  }
 
   protected readonly tabs: { id: TabTalle; label: string }[] = [
     { id: 'HINCHA', label: 'Aficionado' },

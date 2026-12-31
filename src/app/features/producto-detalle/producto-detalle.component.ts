@@ -2,10 +2,11 @@ import { Location } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { LigaClub, Talle, VarianteDorsal, formatearVersion } from '../../core/models/producto.model';
 import { CarritoService } from '../../core/services/carrito.service';
 import { CatalogoService } from '../../core/services/catalogo.service';
+import { NavegacionService } from '../../core/services/navegacion.service';
 import { BadgeModalidadComponent } from '../../shared/components/badge-modalidad/badge-modalidad.component';
 import { GuiaTallesModalComponent } from '../../shared/components/guia-talles-modal/guia-talles-modal.component';
 import { ArsCurrencyPipe } from '../../shared/pipes/ars-currency.pipe';
@@ -98,14 +99,28 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
     ProductoCardComponent,
   ],
   template: `
-    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <button
-        type="button"
-        (click)="volver()"
-        class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-600 hover:text-neutral-900"
-      >
-        ← Volver al catálogo
-      </button>
+    <div class="mx-auto max-w-6xl px-4 pb-28 pt-8 sm:px-6 lg:pb-12">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <button
+          type="button"
+          (click)="volver()"
+          class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-600 hover:text-neutral-900"
+        >
+          ← Volver al catálogo
+        </button>
+
+        @if (producto(); as prod) {
+          <nav aria-label="Migas de pan" class="flex flex-wrap items-center gap-1.5 text-[11px] text-neutral-500">
+            <a routerLink="/" class="hover:text-neutral-900 hover:underline">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <a [routerLink]="rutaMiga().ruta" class="hover:text-neutral-900 hover:underline">
+              {{ rutaMiga().label }}
+            </a>
+            <span aria-hidden="true">/</span>
+            <span class="max-w-[200px] truncate font-semibold text-neutral-800">{{ prod.nombre }}</span>
+          </nav>
+        }
+      </div>
 
       @if (producto(); as prod) {
         <div class="mt-8 grid gap-10 lg:grid-cols-12">
@@ -117,6 +132,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     <button
                       type="button"
                       (click)="seleccionarDorsal(variante)"
+                      [attr.aria-label]="'Ver ' + variante.dorsal"
                       [class]="
                         !usarDorsalCustom() && dorsalActivo()?.dorsal === variante.dorsal
                           ? 'aspect-square w-16 overflow-hidden rounded-xl border-2 border-brand-dark bg-white p-1 sm:w-full'
@@ -125,7 +141,11 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     >
                       <img
                         [src]="variante.imagen"
-                        [alt]="variante.dorsal"
+                        [alt]="prod.nombre + ' - ' + variante.dorsal"
+                        loading="lazy"
+                        decoding="async"
+                        width="80"
+                        height="80"
                         class="h-full w-full object-contain"
                       />
                     </button>
@@ -137,6 +157,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     <button
                       type="button"
                       (click)="seleccionarImagen(img.url)"
+                      [attr.aria-label]="'Ver vista ' + img.label"
                       [class]="
                         imagenActiva() === img.url
                           ? 'aspect-square w-16 overflow-hidden rounded-xl border-2 border-brand-dark bg-white p-1 sm:w-full'
@@ -145,7 +166,11 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     >
                       <img
                         [src]="img.url"
-                        [alt]="img.label"
+                        [alt]="prod.nombre + ' - ' + img.label"
+                        loading="lazy"
+                        decoding="async"
+                        width="80"
+                        height="80"
                         class="h-full w-full object-contain"
                       />
                     </button>
@@ -164,6 +189,8 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                   <img
                     [src]="imagenActiva()"
                     [alt]="prod.nombre"
+                    fetchpriority="high"
+                    decoding="async"
                     (error)="imagenConError.set(true)"
                     [style.transform-origin]="zoomOrigin()"
                     [class]="
@@ -182,7 +209,7 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                     </span>
                     <span class="mt-2 text-2xl font-black text-white">{{ prod.nombre }}</span>
                     <span class="mt-2 text-xs text-neutral-400">
-                      Consultá fotos reales por WhatsApp
+                      Consultá fotos reales por Instagram &#64;offsideclub.arg
                     </span>
                   </div>
                 }
@@ -294,18 +321,26 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 
                 @if (usarDorsalCustom()) {
                   <div class="rounded-2xl border border-neutral-200 bg-white p-4">
-                    <label class="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                    <label for="short-dorsal-numero" class="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
                       Número personalizado (00-99)
                     </label>
                     <input
+                      id="short-dorsal-numero"
                       type="number"
                       min="0"
                       max="99"
+                      step="1"
+                      inputmode="numeric"
                       [ngModel]="dorsalNumeroCustom()"
-                      (ngModelChange)="dorsalNumeroCustom.set($event)"
+                      (ngModelChange)="onNumeroDorsalChange($event)"
                       placeholder="Ej: 10"
                       class="w-36 rounded-xl border border-neutral-300 px-3 py-2 text-xs focus:border-brand-teal focus:outline-none"
                     />
+                    @if (dorsalCustomError()) {
+                      <p role="alert" class="mt-1.5 text-[11px] font-medium text-red-600">
+                        {{ dorsalCustomError() }}
+                      </p>
+                    }
                   </div>
                 }
               </div>
@@ -380,26 +415,45 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                       Personalizá tu dorsal
                     </p>
                     <div class="mt-2.5 grid gap-2.5 sm:grid-cols-3">
-                      <input
-                        type="text"
-                        maxlength="12"
-                        [ngModel]="dorsalNombreCustom()"
-                        (ngModelChange)="dorsalNombreCustom.set($event)"
-                        placeholder="Nombre (máx. 12 letras)"
-                        class="rounded-xl border border-neutral-300 px-3 py-2 text-xs uppercase focus:border-brand-teal focus:outline-none sm:col-span-2"
-                      />
-                      <input
-                        type="number"
-                        min="0"
-                        max="99"
-                        [ngModel]="dorsalNumeroCustom()"
-                        (ngModelChange)="dorsalNumeroCustom.set($event)"
-                        placeholder="N° (00-99)"
-                        class="rounded-xl border border-neutral-300 px-3 py-2 text-xs focus:border-brand-teal focus:outline-none"
-                      />
+                      <div class="sm:col-span-2">
+                        <label for="dorsal-nombre" class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-neutral-500">
+                          Nombre (máx. 12 letras)
+                        </label>
+                        <input
+                          id="dorsal-nombre"
+                          type="text"
+                          maxlength="12"
+                          [ngModel]="dorsalNombreCustom()"
+                          (ngModelChange)="onNombreDorsalChange($event)"
+                          placeholder="Ej: MESSI"
+                          class="w-full rounded-xl border border-neutral-300 px-3 py-2 text-xs uppercase focus:border-brand-teal focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label for="dorsal-numero" class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-neutral-500">
+                          N° (00-99)
+                        </label>
+                        <input
+                          id="dorsal-numero"
+                          type="number"
+                          min="0"
+                          max="99"
+                          step="1"
+                          inputmode="numeric"
+                          [ngModel]="dorsalNumeroCustom()"
+                          (ngModelChange)="onNumeroDorsalChange($event)"
+                          placeholder="Ej: 10"
+                          class="w-full rounded-xl border border-neutral-300 px-3 py-2 text-xs focus:border-brand-teal focus:outline-none"
+                        />
+                      </div>
                     </div>
+                    @if (dorsalCustomError()) {
+                      <p role="alert" class="mt-2 text-[11px] font-medium text-red-600">
+                        {{ dorsalCustomError() }}
+                      </p>
+                    }
                     <p class="mt-2 text-[11px] text-neutral-500">
-                      Solo letras estándar y número entre 00 y 99. En prendas personalizadas no se admiten cambios por error de talle o texto.
+                      Solo letras y número entero entre 00 y 99. En prendas personalizadas no se admiten cambios por error de talle o texto.
                     </p>
                   </div>
                 }
@@ -471,11 +525,12 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
                 @for (talle of prod.tallesDisponibles; track talle) {
                   <button
                     type="button"
+                    [attr.aria-pressed]="talleSeleccionado() === talle"
                     (click)="talleSeleccionado.set(talle)"
                     [class]="
                       talleSeleccionado() === talle
-                        ? 'h-11 min-w-[48px] rounded-xl border-2 border-brand-dark bg-brand-dark px-4 text-sm font-bold text-brand-mint'
-                        : 'h-11 min-w-[48px] rounded-xl border border-neutral-300 bg-white px-4 text-sm font-semibold text-neutral-800 hover:border-brand-dark'
+                        ? 'h-11 min-w-[52px] rounded-xl border-2 border-brand-dark bg-brand-dark px-4 text-sm font-bold text-brand-mint'
+                        : 'h-11 min-w-[52px] rounded-xl border border-neutral-300 bg-white px-4 text-sm font-semibold text-neutral-800 hover:border-brand-dark'
                     "
                   >
                     {{ talle }}
@@ -486,28 +541,50 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 
             <button
               type="button"
-              [disabled]="!talleSeleccionado()"
+              [disabled]="!puedeAgregar()"
               (click)="agregarAlCarrito()"
               class="mt-8 w-full rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-6 py-4 text-xs font-bold uppercase tracking-[0.2em] text-brand-dark transition hover:opacity-90 disabled:cursor-not-allowed disabled:bg-none disabled:bg-neutral-300 disabled:text-neutral-500"
             >
-              @if (talleSeleccionado()) {
-                Agregar al pedido · {{ precioFinal() | arsCurrency }}
-              } @else {
+              @if (!talleSeleccionado()) {
                 Seleccioná un talle para continuar
+              } @else if (dorsalCustomError()) {
+                Completá el dorsal para continuar
+              } @else {
+                Agregar al pedido · {{ precioFinal() | arsCurrency }}
               }
             </button>
 
-            <p class="mt-3 text-center text-xs text-neutral-500">
-              ¿Tenés dudas sobre talle o stock? Consultanos por
+            <p class="mt-3 text-center text-[11px] text-neutral-500">
+              Encuentro $0 en Lima, Zárate y Campana · Envíos a todo el país ·
               <a
                 href="https://www.instagram.com/offsideclub.arg/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="font-semibold text-neutral-800 underline underline-offset-2 hover:text-brand-teal"
               >
-                Instagram &#64;offsideclub.arg
+                Dudas por Instagram &#64;offsideclub.arg
               </a>
             </p>
+          </div>
+        </div>
+
+        <!-- Barra de compra fija en mobile -->
+        <div class="fixed inset-x-0 bottom-0 z-30 border-t border-neutral-200 bg-white/95 px-4 py-3 shadow-lg backdrop-blur-md lg:hidden">
+          <div class="mx-auto flex max-w-6xl items-center justify-between gap-3">
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-neutral-500">
+                {{ talleSeleccionado() ? 'Talle ' + talleSeleccionado() : 'Elegí tu talle' }}
+              </p>
+              <p class="text-base font-black text-neutral-900">{{ precioFinal() | arsCurrency }}</p>
+            </div>
+            <button
+              type="button"
+              [disabled]="!puedeAgregar()"
+              (click)="agregarAlCarrito()"
+              class="rounded-full bg-gradient-to-r from-brand-mint via-brand-teal to-brand-cyan px-6 py-3 text-xs font-extrabold uppercase tracking-[0.14em] text-brand-dark disabled:cursor-not-allowed disabled:bg-none disabled:bg-neutral-300 disabled:text-neutral-500"
+            >
+              {{ !talleSeleccionado() ? 'Elegí talle' : 'Agregar al pedido' }}
+            </button>
           </div>
         </div>
 
@@ -565,12 +642,26 @@ const PARCHES_POR_LIGA: Record<LigaClub, ParcheOpcion[]> = {
 })
 export class ProductoDetalleComponent {
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   private readonly location = inject(Location);
+  private readonly navegacion = inject(NavegacionService);
   protected readonly catalogo = inject(CatalogoService);
   private readonly carrito = inject(CarritoService);
 
   private readonly slug = signal(this.route.snapshot.paramMap.get('slug') ?? '');
   protected readonly producto = computed(() => this.catalogo.obtenerPorSlug(this.slug()));
+
+  protected readonly rutaMiga = computed(() => {
+    const prod = this.producto();
+    if (!prod) return { ruta: ['/catalogo'], label: 'Catálogo' };
+    if (prod.categoria === 'RETRO') return { ruta: ['/retro'], label: 'Retro' };
+    if (prod.categoria === 'SHORTS') return { ruta: ['/shorts'], label: 'Shorts' };
+    if (prod.categoria === 'BUZOS') return { ruta: ['/buzos'], label: 'Buzos' };
+    if (prod.categoria === 'CAMPERAS') return { ruta: ['/camperas'], label: 'Camperas' };
+    if (prod.categoria === 'ENTRENAMIENTO') return { ruta: ['/entrenamiento'], label: 'Entrenamiento' };
+    if (prod.liga === 'SELECCIONES') return { ruta: ['/selecciones'], label: 'Selecciones' };
+    return { ruta: ['/camisetas'], label: 'Camisetas' };
+  });
 
   protected readonly relacionadas = computed(() => {
     const prod = this.producto();
@@ -715,10 +806,42 @@ export class ProductoDetalleComponent {
     return 'Parche';
   });
 
+  protected readonly dorsalCustomValido = computed(() => {
+    if (!this.usarDorsalCustom()) return true;
+    const prod = this.producto();
+    const nom = this.dorsalNombreCustom().trim();
+    const num = this.dorsalNumeroCustom();
+    const numValido = num !== null && Number.isInteger(num) && num >= 0 && num <= 99;
+    if (prod?.categoria === 'SHORTS') {
+      return numValido;
+    }
+    if (num !== null && !numValido) return false;
+    return nom.length > 0 || numValido;
+  });
+
+  protected readonly dorsalCustomError = computed(() => {
+    if (!this.usarDorsalCustom()) return '';
+    const prod = this.producto();
+    const num = this.dorsalNumeroCustom();
+    if (num !== null && (!Number.isInteger(num) || num < 0 || num > 99)) {
+      return 'Ingresá un número entero entre 0 y 99.';
+    }
+    if (!this.dorsalCustomValido()) {
+      return prod?.categoria === 'SHORTS'
+        ? 'Ingresá el número (00-99) para personalizar el short.'
+        : 'Ingresá un nombre, un número (00-99) o desactivá la personalización.';
+    }
+    return '';
+  });
+
+  protected readonly puedeAgregar = computed(
+    () => Boolean(this.talleSeleccionado()) && !this.dorsalCustomError()
+  );
+
   protected readonly adicionalTotal = computed(() => {
     const dorsal = this.dorsalActivo();
     const tieneDorsal =
-      this.usarDorsalCustom() ||
+      (this.usarDorsalCustom() && this.dorsalCustomValido()) ||
       (dorsal !== null && !this.esSinDorsal(dorsal.dorsal));
     const tieneParche = Boolean(this.parcheSeleccionado());
     return tieneDorsal || tieneParche ? ADICIONAL_PERSONALIZACION : 0;
@@ -739,7 +862,25 @@ export class ProductoDetalleComponent {
   protected readonly montoSaldo = computed(() => this.precioFinal() - this.montoSenia());
 
   volver(): void {
-    this.location.back();
+    if (this.navegacion.tieneHistorialInterno()) {
+      this.location.back();
+    } else {
+      this.router.navigate(['/catalogo']);
+    }
+  }
+
+  onNombreDorsalChange(valor: string): void {
+    const limpio = valor.replace(/[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]/g, '').slice(0, 12);
+    this.dorsalNombreCustom.set(limpio);
+  }
+
+  onNumeroDorsalChange(valor: number | string | null): void {
+    if (valor === null || valor === '' || valor === undefined) {
+      this.dorsalNumeroCustom.set(null);
+      return;
+    }
+    const n = Number(valor);
+    this.dorsalNumeroCustom.set(Number.isNaN(n) ? null : n);
   }
 
   esSinDorsal(nombreDorsal: string): boolean {
@@ -748,6 +889,7 @@ export class ProductoDetalleComponent {
   }
 
   seleccionarDorsal(variante: VarianteDorsal): void {
+    this.zoomActivo.set(false);
     this.imagenConError.set(false);
     this.usarDorsalCustom.set(false);
     this.dorsalSeleccionado.set(variante);
@@ -755,7 +897,11 @@ export class ProductoDetalleComponent {
   }
 
   activarDorsalCustom(): void {
+    this.zoomActivo.set(false);
+    this.imagenConError.set(false);
     this.usarDorsalCustom.set(true);
+    const frente = this.producto()?.imagenes.frente;
+    if (frente) this.imagenPersonalizada.set(frente);
   }
 
   toggleZoom(event: MouseEvent): void {
@@ -778,6 +924,7 @@ export class ProductoDetalleComponent {
   }
 
   seleccionarImagen(url: string): void {
+    this.zoomActivo.set(false);
     this.imagenConError.set(false);
     this.imagenPersonalizada.set(url);
   }
@@ -785,7 +932,7 @@ export class ProductoDetalleComponent {
   agregarAlCarrito(): void {
     const prod = this.producto();
     const talle = this.talleSeleccionado();
-    if (!prod || !talle) return;
+    if (!prod || !talle || this.dorsalCustomError()) return;
 
     let dorsalFinal: string | undefined;
     if (this.usarDorsalCustom()) {
