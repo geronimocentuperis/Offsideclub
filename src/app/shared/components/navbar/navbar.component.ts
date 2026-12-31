@@ -118,7 +118,7 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
           </a>
 
           <div
-            class="relative"
+            class="md:relative"
             (mouseenter)="menuAbierto.set(true)"
             (mouseleave)="menuAbierto.set(false)"
             (focusout)="onMenuFocusOut($event)"
@@ -135,8 +135,8 @@ import { ArsCurrencyPipe } from '../../pipes/ars-currency.pipe';
             </button>
 
             @if (menuAbierto()) {
-              <div class="absolute right-0 top-full z-50 w-80 pt-1">
-                <div class="rounded-2xl border border-white/15 bg-brand-surface p-4 shadow-2xl">
+              <div class="absolute inset-x-3 top-full z-[60] pt-1 md:inset-x-auto md:right-0 md:w-80">
+                <div class="max-h-[calc(100vh-140px)] overflow-y-auto rounded-2xl border border-white/15 bg-brand-surface p-4 shadow-2xl">
                   <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-mint">
                     Tipo de prenda
                   </p>
